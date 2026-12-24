@@ -1,0 +1,62 @@
+#stage{display:flex;flex-direction:row-reverse;align-items:stretch;padding:0;gap:0;background:radial-gradient(ellipse at center,#0a2e40,#030b13 74%)}
+#stage #map{position:relative;flex:1;min-height:0;min-width:0;inset:auto;height:auto;width:auto}
+#stage #card[hidden],#stat,#hint,#oldtime{display:none!important}
+#stage #card{width:min(var(--panel,360px),64%);height:auto;align-self:stretch;max-height:none;min-height:0;margin:10px 0 10px 10px;overflow:hidden;display:flex;flex-direction:column;border-radius:16px}
+#stage .cardTop{flex-shrink:0;padding:0 12px}
+#stage .copy{overflow:auto;overscroll-behavior:contain;flex:1;padding:15px}
+#dismiss{font-size:19px;color:white}
+#grip{position:absolute;inset:0 0 0 auto;z-index:5;width:14px;cursor:ew-resize;touch-action:none}
+#grip:after{content:'';width:4px;height:46px;border-radius:9px;background:#7897a9}
+#map #routes{bottom:auto;top:12px;left:12px;transform:none;border-radius:13px;height:39px;font-size:14px;padding:0 14px}
+#map #controls{top:12px;right:10px;bottom:auto;transform:none}
+#map #filters{left:12px;top:58px;right:auto}
+#map #filter{height:36px;border-radius:12px}
+#map #controls button{height:38px;width:38px}
+#chrono{background:#061419;display:flex;align-items:center;gap:14px;padding:12px max(4vw,16px) max(12px,env(safe-area-inset-bottom));height:auto;min-height:84px;flex-shrink:0;border-top:1px solid #24404a}
+#chrono #play{height:42px;width:42px;color:#05252a;background:#77f5d6;flex-shrink:0}
+#stamp{width:125px;flex-shrink:0}
+#year{font-size:25px;letter-spacing:-1px;font-weight:800;white-space:nowrap;color:white;padding:0;line-height:1.15}
+#total{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#7af1d4;font-weight:750}
+#ruler{position:relative;flex:1;min-width:0;padding-top:6px}
+#ruler:before{content:'';position:absolute;top:0;left:9px;right:9px;height:13px;background:repeating-linear-gradient(90deg,#92bdbb 0 1px,transparent 1px 5%),repeating-linear-gradient(90deg,#517275 0 1px,transparent 1px 5px) top/100% 6px no-repeat}
+#axis{display:block;appearance:none;-webkit-appearance:none;touch-action:none;height:34px;width:100%;margin:0;cursor:pointer;background:linear-gradient(90deg,#78f1cd var(--pos),#334c57 var(--pos)) center/100% 3px no-repeat}
+#axis::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;border-radius:50%;width:19px;height:19px;background:#7dfbd7;border:3px solid #10353a;box-shadow:0 0 13px #44dfbf80}
+#axis::-moz-range-thumb{background:#7dfbd7;border:3px solid #10353a;border-radius:50%;width:16px;height:16px}
+#ticks{height:16px;margin:0 9px;display:flex;justify-content:space-between;font-size:12px;color:#aec1c8}
+#ticks span{width:0;display:flex;justify-content:center;white-space:nowrap}
+#ticks span:first-child{justify-content:flex-start}#ticks span:last-child{justify-content:flex-end}
+@media(max-width:760px) and (orientation:portrait){
+ #stage{flex-direction:column}
+ #stage #card{margin:0 9px 6px;width:auto;height:min(var(--sheet,32dvh),64%);max-height:none}
+ #stage #grip{position:relative;inset:auto;width:100%;height:20px;flex-shrink:0;cursor:ns-resize}
+ #grip:after{width:48px;height:4px}
+ #stage .cardTop{height:33px;padding-bottom:5px}
+ #stage .copy{padding:10px 13px 16px}
+ #stage #card .copy h1{font-size:21px}
+ #stage #map #routes{top:9px;left:9px;height:36px;padding:0 10px}
+ #map #filters{top:auto;bottom:8px;left:9px}
+ #map #controls{top:9px;right:8px}
+ #map #controls button{height:35px;width:35px}
+}
+@media(max-width:760px),(max-height:500px){
+ #chrono{gap:7px;padding:9px 12px max(9px,env(safe-area-inset-bottom));min-height:0}
+ #chrono #play{width:36px;height:36px}
+ #year{font-size:21px}
+ #year.bce{font-size:15px}
+ #stamp{width:73px}
+ #total{font-size:9px;letter-spacing:.03em}
+ #ticks{font-size:10px}
+ #ticks span:nth-child(2){visibility:hidden}
+}
+@media(max-height:500px){#chrono{padding:3px 17px}#ruler{padding-top:1px}#ruler:before{height:8px}#map #controls button{height:32px}#stage .cardTop{height:38px}#stage #card .copy p{display:block}}
+#grip{display:flex;align-items:center;justify-content:center}
+#stage #card .cardTop{background:#0b1b28}
+#map{container-type:size}
+@container (height < 282px) and (width < 400px){
+ #map #routes{font-size:0!important;width:37px;padding:0!important}
+ #map #routes:before{content:"♫";font-size:18px}
+ #map #ft{display:none}
+ #map #filter{width:37px;padding:0;justify-content:center}
+ #map #controls button{height:30px}
+}
+@container (height < 165px){#map #controls{grid-template-columns:auto auto}}

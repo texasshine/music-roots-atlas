@@ -21,3 +21,7 @@ Dates may indicate the age of an object, a session, documentation or recognition
 - [The Met Open Access](https://github.com/metmuseum/openaccess), CC0. Country markers represent catalog geography.
 - [National Jukebox](https://data.labs.loc.gov/jukebox/), Library of Congress. Excerpts from 00:08 to 00:28, faded and encoded as MP3. See audio-sources.tsv. Review territorial rights before public distribution.
 - Natural Earth and WebGL Earth terrain. Font and software notices in the engine folder.
+
+## Globe and timeline
+
+The slider shows cumulative evidence through the selected year. The scale gives more space to recent centuries. Arrow keys move by one year, play advances by evidence dates, and tapping the year restores 2026. Approximate dates and ranges use a representative year or approximate start for filtering. Maintain chronology.json by record ID when editing world.json. Layout controls and styles live in layout.js and layout.css. A record link opens the information panel. Drag its handle to resize or close with X.
