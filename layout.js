@@ -53,6 +53,7 @@ function seek(y){
  until=y;period=-1;refresh()
 }
 function timeline(){
+ $("listen").onclick=()=>{stop();until=2026;period=-1;layer='';refresh();browse(rows.filter(r=>clips[r.id]));document.querySelector('.topbar h2').textContent='Listen · Archive recordings'}
  if(!selected){opened=false;homePosition()}
  $('expand').onclick=()=>{if(opened)hideCard();else if(activeRows.length)pick(activeRows[0]);else layers()}
  $('globe').onclick=()=>{hideCard();homePosition()}

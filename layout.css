@@ -60,3 +60,44 @@
  #map #controls button{height:30px}
 }
 @container (height < 165px){#map #controls{grid-template-columns:auto auto}}
+/* Music Roots */
+html{--a:#ffcb83;--fg:#fff4dc;--dim:#d8c4b7;--b:#543943;--warm:#ffa88f;color-scheme:dark}
+body,header,#chrono{background:#1c101a}
+header,#chrono{border-color:#583740}
+#stage{background:radial-gradient(ellipse at 50% 47%,#693838 0%,#341726 49%,#160c16 83%)}
+#sky{display:none}
+.brand span,.brand em,.copy h1,#stage .copy h1,.topbar h2,#year{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.035em}
+.brand span{font-size:clamp(24px,2.6vw,38px)}
+.brand img{width:44px;height:44px}
+.brand em{font-style:italic;color:#ffca83}
+#map #routes,#search,#controls,#filter,#clear,dialog,.input,.quiet,#tip,#stage #card,.topbar,#stage .cardTop,#jump,select,kbd{background:#2a1722;border-color:#68444a;color:#f8e6cf}
+#map #routes,#jump,#year,#jump small,.listen,#total,.tag{color:#ffcd88}
+#stage #card,.topbar{background:linear-gradient(135deg,#361d28,#21121e)}
+#card .copy p,.body p,.row small,.meta{color:#e5d0c3}
+#grip:after{background:#d6a376}
+#controls button:hover,.row:hover,#map #routes:hover,#jump:hover,.quiet:hover{background:#4e2b34}
+#chrono #play,.primary{background:#ffca7c;color:#301522}
+#chrono #play{border-color:#ffda9a}
+#axis{background:linear-gradient(90deg,#ffc57f var(--pos),#65454e var(--pos)) center/100% 3px no-repeat}
+#axis::-webkit-slider-thumb{background:#ffda93;border-color:#623240;box-shadow:0 0 10px #ffa65070}
+#axis::-moz-range-thumb{background:#ffda93;border-color:#623240}
+#ticks{color:#dfc2af}
+#ruler:before{background:repeating-linear-gradient(90deg,#ffcd8644 0 1px,transparent 1px 5%),repeating-linear-gradient(90deg,#cf9870 0 2px,transparent 2px 4px);height:16px;top:-3px;mask-image:var(--wave);mask-size:100% 100%}
+#year{font-variant-numeric:lining-nums}
+#jump{border-color:#67434a}
+#stage #card .copy h1{font-size:29px;line-height:1.08}
+#listen svg{display:block;width:17px}
+nav button{gap:6px}
+@media(max-width:1100px){nav button{font-size:14px}nav svg{display:none}#listen svg{display:none}}
+@media(max-width:760px){.brand img{height:35px;width:35px}.brand span{font-size:25px}nav button{font-size:13px}#stage #card .copy h1{font-size:23px}#year.bce{font-size:15px}}
+@media(max-height:500px){.brand span{font-size:20px}.brand img{height:29px;width:29px}#ruler:before{height:10px;top:0}}
+@media(max-width:365px){nav button{font-size:12px}.brand span{font-size:24px}}
+#stage #card .cardTop{background:#301823;color:#f7e5d3}
+#stage #card .cardTop .micro,#stage #card .listen{color:#ffcc88}
+#stage #card .sideNav,#stage #card .tag{color:#dec0a3}
+#stage #card .copy{scrollbar-color:#775049 transparent}
+#dialog .row{border-color:#513541}
+#dialog .body p,#dialog .row small{color:#e2cabb}
+#dialog .body a{color:#ffd493}
+#dialog .row:hover,#dialog .quiet:hover{background:#55303a}
+#map #routes,#map #filter{background:#291521ed}
