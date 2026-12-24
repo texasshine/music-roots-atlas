@@ -1,18 +1,19 @@
-const families=['Strings','Winds','Brass & lip reeds','Percussion','Keyboards']
+const families=['Strings','Winds','Brass & lip reeds','Percussion','Keyboards','Electronic']
 let collection=null
 function directory(start=''){
  const all=rows.filter(r=>families.includes(r.layer))
- modal('Instruments','<p>Trace a name through time. Object dates tell us when a particular instrument was made. A performance documents use by that year. Neither establishes who invented it.</p><div id="families"></div><input class="input" id="iname" type="search" placeholder="Try harpsichord, lute, trumpet…" aria-label="Instrument name"><select id="evidence" aria-label="Evidence type"><option>All evidence</option><option>History & design</option><option>Objects</option><option>Performances</option></select><button class="primary" id="mapList"></button><div id="iline"></div>')
+ modal('Instruments','<button class="quiet" id="az">A–Z catalogue · dates & connections →</button><div id="families"></div><input class="input" id="iname" type="search" placeholder="Try harpsichord, lute, trumpet…" aria-label="Instrument name"><select id="evidence" aria-label="Evidence type"><option>All evidence</option><option>History & design</option><option>Objects</option><option>Performances</option></select><button class="primary" id="mapList"></button><div id="iline"></div>')
  let f='',result=[],limit=40
+ $('az').onclick=()=>catalogue($('iname').value)
  $('iname').value=start
  $('families').innerHTML=['All',...families].map(v=>'<button class="quiet">'+v+'</button>').join('')
  const normalize=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
  function draw(){
-  const q=normalize($('iname').value.trim()),k=$('evidence').selectedIndex,exact=q&&all.some(r=>normalize(r.tags[0])===q)
+  const q=normalize($('iname').value.trim()),k=$('evidence').selectedIndex,exact=q&&all.some(r=>namesOf(r).some(n=>fold(n)===q))
   result=all.filter(r=>{
    const kind=r.status==='Object date'?2:['Performance record','Recorded','Musical use'].includes(r.status)?3:1
    const multi=r.status==='Performance record'
-   return (!k||kind===k)&&(!f||r.layer===f||(multi&&r.tags.includes(f)))&&(!q||(exact?(multi?r.tags:[r.tags[0]]).some(t=>normalize(t)===q):normalize(r.title+' '+r.tags[0]).split(/[^a-z0-9]+/).some((_,i,a)=>a.slice(i).join(' ').startsWith(q))))
+   return (!k||kind===k)&&(!f||r.layer===f||(multi&&r.tags.includes(f)))&&(!q||(exact?namesOf(r).some(t=>normalize(t)===q):normalize(r.title+' '+r.tags[0]).split(/[^a-z0-9]+/).some((_,i,a)=>a.slice(i).join(' ').startsWith(q))))
   })
   for(let b of $('families').children)b.setAttribute('aria-pressed',b.textContent===(f||'All'))
   $('mapList').textContent='Map '+fmt(result.length)+' records →';$('mapList').disabled=!result.length
@@ -121,4 +122,70 @@ function timeline(){
  $('expand').innerHTML=icon('info');$('expand').title='Information';$('expand').ariaLabel='Information'
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!dialog.open&&opened)hideCard()})
  icons();refresh(true)
+ $("files").textContent="A–Z";$("files").onclick=()=>catalogue();if(wantIndex)catalogue()
+}
+
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim()
+const namesOf=r=>r.status==='Performance record'?[r.tags[0],...r.tags.slice(1,-3).filter((_,i)=>i%2===1)]:[r.tags[0]]
+const story=r=>!['Performance record','Object date'].includes(r.status)
+const paths=[
+ ['Oud','Lute','Pipa'],['Harpsichord','Piano'],['Tuba','Ophicleide','Trumpet'],['Tabla','Sitar','Sarod'],['Theremin','Synthesizer'],['Shamisen','Sanxian','Koto'],['Guitar','Steel guitar'],['Clarinet','Saxophone','Oboe','Flute'],['Violin','Viola','Cello','Double bass'],['Steelpan','Angklung','Marimba']
+]
+const wantIndex=location.hash==='#catalogue'
+let dictionary
+function catalogue(start=''){
+ if(!dictionary){
+  const datesByName=new Map()
+  for(const r of rows.filter(r=>families.includes(r.layer)))for(const n of new Set(namesOf(r))){
+   const k=fold(n)
+   if(!datesByName.has(k))datesByName.set(k,[])
+   datesByName.get(k).push(r)
+  }
+  dictionary=indexTerms.map(([n,alt,f,path,id,type,codes])=>{
+   const group=type==='Classification'||type==='Parts'?type:'Names'
+   const key=fold(n)
+   const records=group==='Names'&&id!=='m3933'?datesByName.get(key)||[]:[]
+   const family=/idiophone|membranophone|percussion/i.test(f)?'Percussion':/string|chordophone/i.test(f)?'Strings':/wind|aerophone/i.test(f)?'Winds':/brass/i.test(f)?'Brass':/keyboard/i.test(f)?'Keyboards':/electro/i.test(f)?'Electronic':'Other'
+   const url=id.startsWith('https:')?id:'https://vocabulary.mimo-international.com/'+(id[0]==='m'?'InstrumentsKeywords':'HornbostelAndSachs')+'/en/page/'+id.slice(1)
+   return {n,key,alt,f,path,codes,url,type,group,family,records,stories:records.filter(story),search:fold([n,...alt,...codes].join(' '))}
+  })
+ }
+ modal('Instrument catalogue',`<div id="shelf"><input class="input" id="term" type="search" placeholder="Name, translation or class number" aria-label="Find an instrument">
+ <div class="pair"><select aria-label="Catalogue" id="kind"><option>Names</option><option>Parts</option><option>Classification</option></select><select id="coverage" aria-label="Coverage"><option>All entries</option><option>Dated records</option><option>History & use</option><option>Needs dates</option></select>
+ <select id="family" aria-label="Family"><option>All families</option><option>Strings</option><option>Winds</option><option>Brass</option><option>Percussion</option><option>Keyboards</option><option>Electronic</option><option>Other</option></select><select id="letter" aria-label="Initial"><option>A–Z</option>${Array.from('ABCDEFGHIJKLMNOPQRSTUVWXYZ',x=>'<option>'+x+'</option>').join('')}</select></div>
+ <p id="catCount"></p><div id="entries"></div></div>`)
+ $('term').value=start
+ let limit=35,found=[]
+ function draw(){
+  const q=fold($('term').value),k=$('coverage').selectedIndex
+  found=dictionary.filter(x=>x.group===$('kind').value&&(!k||(k===1?x.records.length:k===2?x.stories.length:!x.records.length))&&(!$('letter').selectedIndex||x.key.startsWith($('letter').value.toLowerCase()))&&(!$('family').selectedIndex||x.family===$('family').value)&&x.search.includes(q))
+  if(q){const score=x=>x.key===q?0:x.alt.some(s=>fold(s)===q)?1:x.key.startsWith(q)?2:3;found.sort((a,b)=>score(a)-score(b))}
+  const num=found.filter(x=>x.records.length).length
+  $('catCount').textContent=fmt(found.length)+' entries'+($('kind').selectedIndex?' · Reference terms':' · '+fmt(num)+' with dated matches. Dates identify evidence. Names can overlap across traditions.')
+  $('entries').innerHTML=found.slice(0,limit).map((x,i)=>`<details><summary>${esc(x.n)}<small>${esc([x.f,x.path].filter(Boolean).join(' · '))}</small>${x.records.length?'<small class="gold">'+esc(x.records[0].date)+' · '+fmt(x.records.length)+(x.records.length===1?' record':' records')+'</small>':''}</summary><div data-i="${i}"></div></details>`).join('')+(found.length>limit?'<button id="nextTerms" class="quiet">Show more</button>':'')
+  if($('nextTerms'))$('nextTerms').onclick=()=>{limit+=40;draw()}
+  for(const d of $('entries').querySelectorAll('details'))d.ontoggle=()=>{
+   let box=d.lastElementChild,x=found[+box.dataset.i]
+   if(!d.open||box.childElementCount||!x)return
+   const a=x.records
+   let samples=[...new Set([a[0],...x.stories.slice(0,3),a.find(r=>r.status==='Performance record'),a.at(-1)].filter(Boolean))].sort((a,b)=>dates[a.id]-dates[b.id])
+   const manual=paths.find(p=>p.includes(x.n))
+   const near=dictionary.filter(y=>y.n!==x.n&&y.records.length&&x.group==='Names'&&x.path&&x.path===y.path&&x.f===y.f).sort((b,c)=>c.stories.length-b.stories.length||c.records.length-b.records.length)
+   const links=manual||near.slice(0,3).map(y=>y.n)
+   const lead=near.find(y=>y.stories.length)
+   const context=(!x.stories.length&&lead)?'<p>In the same museum category · '+esc(x.path)+'</p><button class="row" data-id="'+lead.stories[0].id+'"><span><small>'+esc(lead.n+' · '+lead.stories[0].date)+'</small>'+esc(lead.stories[0].summary)+'</span></button>':''
+   box.innerHTML=(a.length?'<button class="primary" data-go="'+esc(x.n)+'">Trace '+fmt(a.length)+(a.length===1?' record':' records')+' →</button>'+samples.map(r=>'<button class="row" data-id="'+esc(r.id)+'"><span><small>'+esc(r.status+' · '+r.date)+'</small><strong>'+esc(r.title)+'</strong>'+esc(r.summary)+'</span></button>').join(''):x.group==='Names'?'<p>No dated match yet.</p>':'')+
+    context+(links.length?'<p>Compare instruments</p>'+links.filter(n=>n!==x.n).map(n=>'<button class="quiet" data-compare="'+esc(n)+'">'+esc(n)+'</button>').join(''):'')+
+    (x.alt.length?'<p>Other labels · '+esc(x.alt.join(' · '))+'</p>':'')+(x.codes.length?'<p>'+esc(x.codes.join(' · '))+'</p>':'')+'<p><a target="_blank" rel="noopener noreferrer" href="'+esc(x.url)+'">'+({Supplement:'Wikipedia contributors',Atlas:'Atlas source',Classification:'Hornbostel–Sachs'}[x.type]||'MIMO')+' ↗</a></p>'
+   box.onclick=e=>{
+    const b=e.target.closest('button')?.dataset
+    if(b?.go)directory(b.go)
+    if(b?.compare)catalogue(b.compare)
+    if(b?.id){dialog.close();hideCard();collection=null;layer='';period=-1;until=2026;refresh();pick(rows.find(r=>r.id===b.id))}
+   }
+  }
+  if(start&&found[0]?.key===fold(start))$('entries').firstElementChild.open=true
+ }
+ for(let id of ['term','kind','letter','family','coverage'])$(id).oninput=()=>{start='';limit=35;if(id==='kind'){$('coverage').selectedIndex=0;$('coverage').disabled=!!$('kind').selectedIndex;$('family').selectedIndex=0;$('term').value='';$('letter').selectedIndex=0}draw()}
+ draw()
 }

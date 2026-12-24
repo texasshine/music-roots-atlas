@@ -7147,6 +7147,56 @@
    ]
   },
   {
+   "id": "oboe1601",
+   "title": "The oboe appears in France",
+   "date": "France · 17th century",
+   "point": [
+    2,
+    47
+   ],
+   "periods": [
+    4
+   ],
+   "layer": "Winds",
+   "summary": "The oboe emerged in France. German designs later spread across Europe, setting the stage for rival approaches to the instrument’s keywork.",
+   "status": "Musical history",
+   "precision": "Regional reference point",
+   "tags": [
+    "Oboe"
+   ],
+   "sources": [
+    {
+     "url": "https://www.yamaha.com/en/musical_instrument_guide/oboe/structure/",
+     "label": "www.yamaha.com · Oboe"
+    }
+   ]
+  },
+  {
+   "id": "edobamboo",
+   "title": "From meditation to city music",
+   "date": "Japan · Edo period, 1615–1868",
+   "point": [
+    139.7,
+    35.68
+   ],
+   "periods": [
+    4
+   ],
+   "layer": "Winds",
+   "summary": "Wandering komusō monks used a bamboo flute for solo meditation. As players brought the shakuhachi into the music of Edo, they adapted the instrument itself. Today it appears both alone and in ensembles.",
+   "status": "Musical history",
+   "precision": "Regional reference point",
+   "tags": [
+    "Shakuhachi"
+   ],
+   "sources": [
+    {
+     "url": "https://www.metmuseum.org/art/collection/search/503063",
+     "label": "www.metmuseum.org · Shakuhachi"
+    }
+   ]
+  },
+  {
    "id": "met505004",
    "title": "Muselar Virginal",
    "layer": "Keyboards",
@@ -10493,6 +10543,81 @@
     {
      "url": "https://www.metmuseum.org/essays/the-spanish-guitar",
      "label": "www.metmuseum.org · Guitar"
+    }
+   ]
+  },
+  {
+   "id": "northTabla",
+   "title": "Two hands, two drums",
+   "date": "Northern India · 18th to early 19th century",
+   "point": [
+    78,
+    27
+   ],
+   "periods": [
+    5
+   ],
+   "layer": "Percussion",
+   "summary": "The right hand plays a wooden drum and the left a kettle drum. Changes in how players used this pair coincided with the development of the sitar and sarod.",
+   "status": "Musical history",
+   "precision": "Regional reference point",
+   "tags": [
+    "Tabla"
+   ],
+   "sources": [
+    {
+     "url": "https://www.metmuseum.org/art/collection/search/504453",
+     "label": "www.metmuseum.org · Tabla"
+    }
+   ]
+  },
+  {
+   "id": "northSitar",
+   "title": "Melody and rhythm in northern India",
+   "date": "Northern India · 18th to early 19th century",
+   "point": [
+    78,
+    27
+   ],
+   "periods": [
+    5
+   ],
+   "layer": "Strings",
+   "summary": "The Met places the development of the sitar alongside changes in tabla technique. Follow the tabla to see how two contrasting drum bodies divide the work between the player’s hands.",
+   "status": "Musical history",
+   "precision": "Regional reference point",
+   "tags": [
+    "Sitar"
+   ],
+   "sources": [
+    {
+     "url": "https://www.metmuseum.org/art/collection/search/504453",
+     "label": "www.metmuseum.org · Sitar"
+    }
+   ]
+  },
+  {
+   "id": "northSarod",
+   "title": "A shared period of change",
+   "date": "Northern India · 18th to early 19th century",
+   "point": [
+    78,
+    27
+   ],
+   "periods": [
+    5
+   ],
+   "layer": "Strings",
+   "summary": "The sarod and sitar developed in the same period that northern Indian drummers were refining the tabla pair. Their overlapping histories connect the study of string playing with that of percussion.",
+   "status": "Musical history",
+   "precision": "Regional reference point",
+   "tags": [
+    "Sarod"
+   ],
+   "sources": [
+    {
+     "url": "https://www.metmuseum.org/art/collection/search/504453",
+     "label": "www.metmuseum.org · Sarod"
     }
    ]
   },
@@ -44829,6 +44954,31 @@
    ]
   },
   {
+   "id": "sangen",
+   "title": "One lute across several stages",
+   "date": "Japan · 19th century",
+   "point": [
+    138,
+    36
+   ],
+   "periods": [
+    6
+   ],
+   "layer": "Strings",
+   "summary": "A descendant of the Chinese sanxian, the shamisen accompanies puppet theatre, Kabuki and narrative singing. In chamber music with the koto it takes the name sangen. The century dates this museum example.",
+   "status": "Object and context",
+   "precision": "Regional reference point",
+   "tags": [
+    "Shamisen"
+   ],
+   "sources": [
+    {
+     "url": "https://www.metmuseum.org/art/collection/search/503799",
+     "label": "www.metmuseum.org · Shamisen"
+    }
+   ]
+  },
+  {
    "id": "met501593",
    "title": "Guitar",
    "date": "Naples, Italy · 1802",
@@ -46099,6 +46249,31 @@
     {
      "url": "https://www.metmuseum.org/art/collection/search/503531",
      "label": "The Met · 2001.364a, b"
+    }
+   ]
+  },
+  {
+   "id": "trumpetvalve",
+   "title": "Valves open up the orchestra",
+   "date": "Central Europe · 1814",
+   "point": [
+    10,
+    51
+   ],
+   "periods": [
+    6
+   ],
+   "layer": "Brass & lip reeds",
+   "summary": "Heinrich Stölzel’s valve let players change the length of the air column. The Philharmonia links the development to more frequent orchestral use of the trumpet. Compare the later valved bass tuba.",
+   "status": "Musical history",
+   "precision": "Regional reference point",
+   "tags": [
+    "Trumpet"
+   ],
+   "sources": [
+    {
+     "url": "https://philharmonia.co.uk/resources/instruments/trumpet/",
+     "label": "philharmonia.co.uk · Trumpet"
     }
    ]
   },
@@ -83228,6 +83403,31 @@
    ]
   },
   {
+   "id": "oboe1890",
+   "title": "A French mechanism gains ground",
+   "date": "France · Late 19th century",
+   "point": [
+    2,
+    47
+   ],
+   "periods": [
+    7
+   ],
+   "layer": "Winds",
+   "summary": "French makers changed the key mechanism while German and French instruments still competed. The French conservatoire design became the basis of the mainstream modern oboe.",
+   "status": "Musical history",
+   "precision": "Regional reference point",
+   "tags": [
+    "Oboe"
+   ],
+   "sources": [
+    {
+     "url": "https://www.yamaha.com/en/musical_instrument_guide/oboe/structure/",
+     "label": "www.yamaha.com · Oboe"
+    }
+   ]
+  },
+  {
    "id": "met503053",
    "title": "Biwa",
    "date": "Kyoto, Japan · ca. 1891",
@@ -94905,6 +95105,31 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/main/cldf/songs.csv",
      "label": "Global Jukebox · song_id 3617"
+    }
+   ]
+  },
+  {
+   "id": "rockmore",
+   "title": "Clara Rockmore makes a concert instrument",
+   "date": "United States · 1930s and 1940s",
+   "point": [
+    -98,
+    39
+   ],
+   "periods": [
+    9
+   ],
+   "layer": "Electronic",
+   "summary": "Rockmore developed a precise performance technique for the touchless theremin. Another player and builder, a teenage Robert Moog, learned to make one from magazine plans.",
+   "status": "Musical history",
+   "precision": "Regional reference point",
+   "tags": [
+    "Theremin"
+   ],
+   "sources": [
+    {
+     "url": "https://www.smithsonianmag.com/smart-news/theremin-100-years-anniversary-instrument-music-history-180976437/",
+     "label": "www.smithsonianmag.com · Theremin"
     }
    ]
   },
@@ -130834,6 +131059,31 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/main/cldf/songs.csv",
      "label": "Global Jukebox · song_id 4153"
+    }
+   ]
+  },
+  {
+   "id": "moogsynth",
+   "title": "From home-built theremins to synthesizers",
+   "date": "United States · 1964",
+   "point": [
+    -98,
+    39
+   ],
+   "periods": [
+    12
+   ],
+   "layer": "Electronic",
+   "summary": "Robert Moog introduced a commercial synthesizer after learning electronics through building theremins. The connection follows a maker across two instruments with very different ways of controlling pitch.",
+   "status": "Musical history",
+   "precision": "Regional reference point",
+   "tags": [
+    "Synthesizer"
+   ],
+   "sources": [
+    {
+     "url": "https://www.smithsonianmag.com/smart-news/theremin-100-years-anniversary-instrument-music-history-180976437/",
+     "label": "www.smithsonianmag.com · Synthesizer"
     }
    ]
   },

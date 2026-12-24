@@ -113,3 +113,14 @@ nav button{gap:6px}
 #iline .row small:first-child{color:#ffc783}
 @media(max-width:760px) and (orientation:portrait){#instruments{left:111px;top:9px;height:36px;font-size:13px}}
 @container (width < 310px){#instruments{left:8px;top:58px;padding:4px;font-size:11px}}
+#az,#term{width:100%;min-height:44px}
+#shelf .pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
+#shelf select{width:100%;min-width:0;font-size:14px;padding:8px 4px;height:42px}
+#shelf p,#entries .row{font-size:14px;line-height:1.45}
+#entries details{border-top:1px solid #6b4353;overflow-wrap:anywhere}
+#entries summary{font:600 19px Georgia,serif;padding:13px 0;cursor:pointer}
+#entries summary small{display:block;font:13px/1.45 DM,sans-serif;color:#ddbfbb;margin:4px 0 0 19px}
+#entries summary .gold,#entries details[open] summary{color:#ffca7c}
+#entries .quiet{padding:8px;margin:3px}
+#entries .row span{white-space:normal;display:block}
+#entries details[open]{background:#ffca7c09;padding:0 8px}
