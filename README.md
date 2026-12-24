@@ -1,27 +1,24 @@
 # Music Roots Atlas
 
-How did music move, mix and change across cultures and time?
+[Explore the globe](https://texasshine.github.io/music-roots-atlas/)
 
-Download index.html and open it in a browser. The globe, 405 records, 13 guided journeys and 15 archival excerpts work offline. Citations open online.
+Choose Instruments, then a family, name or evidence type. Select a row to open that record or Map to isolate the results. The arrows move in chronological order. Drag the year scale to reveal records cumulatively. Use the X beside Filtered to restore the globe.
 
-## Rebuild
+The atlas contains 5,341 entries, including 15 archival audio excerpts. An entry can be a dated object, a performance, a documentary reference or a design milestone. Multiple examples can share a place, date or name. None of those facts alone establishes the first invention or cultural transmission. The catalog is selective and geographically uneven.
 
-With Python 3.10 or later, run these commands from the repository root.
+## Evidence
+
+- [The Met Open Access](https://github.com/metmuseum/openaccess), CC0 object data. Distinct accession numbers can describe similar objects. Country or region anchors are approximate. The displayed date takes priority over the sorting year. Early, mid and late centuries use approximate anchors.
+- Wood et al., [Global Jukebox Cantometrics](https://github.com/theglobaljukebox/cantometrics/blob/main/cldf/songs.csv), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Selected and shortened catalog records with rounded coordinates. Look up song_id in the source. Multiple instruments may share a performance. Recording metadata does not grant rights to reuse audio.
+- [GeoNames](https://www.geonames.org/), CC BY 4.0, via geonamescache. CountryInfo regional reference coordinates. Locations represent catalog associations and approximate geography.
+- [National Jukebox](https://data.labs.loc.gov/jukebox/), Library of Congress. Excerpts from 00:08 through 00:28, faded and re-encoded as MP3. See audio-sources.tsv.
+- Individual citations accompany the historical notes. Keyboard instruments are grouped by playing interface. Brass includes lip-vibrated instruments regardless of material. Family labels and name grouping are partly automated and subject to correction.
+
+## Build
+
+Download the repository. Run the following from its root with Python 3.10 or later.
 
     python3 -m zipfile -e assets.zip .
     python3 build_atlas.py
 
-Edit world.json for records and trail.js for journeys. The asset archive holds engine files, licenses and the clips. Update the embedded count labels if the number of tours or recordings changes. The evidence ledger stays outside this repository.
-
-## Sources and scope
-
-Dates may indicate the age of an object, a session, documentation or recognition. Map anchors can be approximate. Comparison does not establish descent. Coverage is selective.
-
-- Wood et al., [Global Jukebox Cantometrics](https://github.com/theglobaljukebox/cantometrics), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Selected records, adapted labels and rounded coordinates.
-- [The Met Open Access](https://github.com/metmuseum/openaccess), CC0. Country markers represent catalog geography.
-- [National Jukebox](https://data.labs.loc.gov/jukebox/), Library of Congress. Excerpts from 00:08 to 00:28, faded and encoded as MP3. See audio-sources.tsv. Review territorial rights before public distribution.
-- Natural Earth and WebGL Earth terrain. Font and software notices in the engine folder.
-
-## Globe and timeline
-
-The slider shows cumulative evidence through the selected year. The scale gives more space to recent centuries. Arrow keys move by one year, play advances by evidence dates, and tapping the year restores 2026. Approximate dates and ranges use a representative year or approximate start for filtering. Maintain chronology.json by record ID when editing world.json. Layout controls and styles live in layout.js and layout.css. A record link opens the information panel. Drag its handle to resize or close with X.
+Open index.html in a browser. Sources open online. The globe and audio work locally. Keep world.json and chronology.json synchronized by ID. Instrument records use their family as layer and their instrument name as the first tag. Edit layout.js and layout.css for the responsive panel, timeline and directory. Edit trail.js for guided listening. Engine files and license notices are inside assets.zip.

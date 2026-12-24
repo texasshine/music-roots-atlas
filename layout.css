@@ -101,3 +101,15 @@ nav button{gap:6px}
 #dialog .body a{color:#ffd493}
 #dialog .row:hover,#dialog .quiet:hover{background:#55303a}
 #map #routes,#map #filter{background:#291521ed}
+#instruments{position:absolute;top:12px;left:130px;height:39px;background:#291521ed;border:1px solid #805444;border-radius:13px;padding:0 13px;font-size:14px;color:#ffcd88}
+#families{display:flex;flex-wrap:wrap;gap:5px;margin:12px 0}
+#families button{padding:6px 10px;font-size:13px;height:auto;min-height:34px}
+#families [aria-pressed=true]{background:#ffca7c;color:#341722}
+#iname,#evidence,#mapList,#trace{width:100%;margin:4px 0;min-height:40px}
+#trace{color:#ffcd88;height:auto;white-space:normal;padding:9px}
+#iline strong,#iline small{overflow-wrap:anywhere}
+#mapList{position:sticky;top:0;z-index:1}
+#mapList:disabled{opacity:.55}
+#iline .row small:first-child{color:#ffc783}
+@media(max-width:760px) and (orientation:portrait){#instruments{left:111px;top:9px;height:36px;font-size:13px}}
+@container (width < 310px){#instruments{left:8px;top:58px;padding:4px;font-size:11px}}
