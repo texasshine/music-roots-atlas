@@ -1,4 +1,4 @@
-# Music Roots Atlas · Discovery release 2
+# Music Roots Atlas · Discovery release 2 / Data repair 002
 
 [Explore the globe](https://texasshine.github.io/music-roots-atlas/)
 
@@ -6,6 +6,10 @@ Choose Instruments, then a family, name or evidence type. Select a row to open t
 
 This development release preserves 5,351 entries, the 4,602-entry instrument catalogue, and 15 existing archival audio excerpts. It adds 13 institution-hosted listening references (28 total), 26 typed historical relationships, 18 guided journeys, 11 maker records, chronological comparison and an experimental cross-atlas export. No new sound files were downloaded or embedded. An entry can be a dated object, a performance, a documentary reference or a design milestone. Multiple examples can share a place, date or name. None of those facts alone establishes the first invention or cultural transmission. The catalog is selective and geographically uneven.
 
+
+## Foundational data repair 002
+
+The 2026-12-24 repair retains all 5,351 record IDs and coordinates, all 4,602 catalogue entries, 26 relationships, 11 makers, and 28 listening references. It includes 864 logged field changes across 701 existing records, including chronology, indexing, citation and evidence corrections. Read [REPAIR-002.md](REPAIR-002.md) for scope, provenance, verification limits, and remaining work; [repair-002-audit.zip](repair-002-audit.zip) contains the full machine-readable ledger and validation results. No application code or new media changed.
 
 ## Discovery release
 
@@ -21,7 +25,6 @@ This development release preserves 5,351 entries, the 4,602-entry instrument cat
 The archive is a self-contained source package. From its root:
 
     python3 -m zipfile -e assets.zip .
-    python3 release_data.py
     python3 manifest.py
     python3 build_atlas.py
     node smoke_release.cjs
