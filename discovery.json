@@ -1,0 +1,1034 @@
+{
+  "schema": "aiatlas.music.discovery/2",
+  "namespace": "music-roots",
+  "date_convention": "Signed CE/BCE sorting anchors; no year zero. Dates are evidence anchors, not invention or lifetime claims.",
+  "relationships": [
+    {
+      "id": "pipa--clay",
+      "source": "pipa",
+      "target": "clay",
+      "kind": "design history",
+      "claim": "Images document a change in how the pipa was held; not a separate ancestry claim.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/the-pipa",
+          "label": "metmuseum.org · How to hold a pipa"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "oud--lute",
+      "source": "oud",
+      "target": "lute",
+      "kind": "design history",
+      "claim": "The European lute developed in relation to the Arab oud; the later images distinguish their forms.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/the-lute",
+          "label": "metmuseum.org · Recognizing the European lute"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "pipa--oud",
+      "source": "pipa",
+      "target": "oud",
+      "kind": "comparison",
+      "claim": "Both histories concern plucked lutes; this is not evidence that either descended from the other.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/the-pipa",
+          "label": "metmuseum.org · The pipa travels east"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "fussen--venlute",
+      "source": "fussen",
+      "target": "venlute",
+      "kind": "migration",
+      "claim": "Bavarian lute-making families carried their craft south to northern Italy.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/the-lute",
+          "label": "www.metmuseum.org · Lute"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "lute--fussen",
+      "source": "lute",
+      "target": "fussen",
+      "kind": "craft history",
+      "claim": "The later Füssen guild documents specialized lute making in a European instrument tradition.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/the-lute",
+          "label": "www.metmuseum.org · Lute"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "poll--muller",
+      "source": "poll",
+      "target": "muller",
+      "kind": "design history",
+      "claim": "A written keyboard claim precedes a surviving harpsichord example; no direct maker lineage is established.",
+      "sources": [
+        {
+          "url": "https://www.cambridge.org/core/books/cambridge-companion-to-the-harpsichord/history-and-construction-of-the-harpsichord/3A52A2F5D80CF9382932EF6E1024EA02",
+          "label": "www.cambridge.org · Harpsichord"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "muller--cristofori",
+      "source": "muller",
+      "target": "cristofori",
+      "kind": "mechanical contrast",
+      "claim": "The piano used hammers where a harpsichord used plucking. This is a contrast between keyboard mechanisms, not direct workshop descent.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/the-piano-the-pianofortes-of-bartolomeo-cristofori-1655-1731",
+          "label": "www.metmuseum.org · Piano"
+        },
+        {
+          "label": "Met: Grand Piano materials",
+          "url": "https://archived.metmuseum.org/art/online-features/metkids/explore/501788/Bartolomeo-Cristofori-Grand-Piano"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "cristofori--giustini",
+      "source": "cristofori",
+      "target": "giustini",
+      "kind": "repertoire",
+      "claim": "Giustini specified a hammer keyboard in his 1732 sonatas.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/the-piano-the-pianofortes-of-bartolomeo-cristofori-1655-1731",
+          "label": "www.metmuseum.org · Piano"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "muller--bachkeys",
+      "source": "muller",
+      "target": "bachkeys",
+      "kind": "repertoire",
+      "claim": "The later concerto documents a prominent solo use for the harpsichord.",
+      "sources": [
+        {
+          "url": "https://www.bachvereniging.nl/nl/bwv/bwv-1050a",
+          "label": "www.bachvereniging.nl · Harpsichord"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "cremona--amatiplayed",
+      "source": "cremona",
+      "target": "amatiplayed",
+      "kind": "surviving object",
+      "claim": "A violin made by Andrea Amati around 1559 was recorded at the Met in 2010.",
+      "sources": [
+        {
+          "url": "https://blog.metmuseum.org/guitarheroes/violin-ca-1559/",
+          "label": "blog.metmuseum.org · Violin"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "oboe1601--reed",
+      "source": "oboe1601",
+      "target": "reed",
+      "kind": "design history",
+      "claim": "French makers modified the earlier shawm to create an oboe design.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/503673",
+          "label": "www.metmuseum.org · Oboe"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "reed--oboe1890",
+      "source": "reed",
+      "target": "oboe1890",
+      "kind": "design history",
+      "claim": "French oboe making later incorporated keywork refinements.",
+      "sources": [
+        {
+          "url": "https://www.yamaha.com/en/musical_instrument_guide/oboe/structure/",
+          "label": "www.yamaha.com · Oboe"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "ophicleide--tubapatent",
+      "source": "ophicleide",
+      "target": "tubapatent",
+      "kind": "mechanical contrast",
+      "claim": "These bass brass instruments used different mechanisms for pitch. The evidence does not establish a direct maker lineage.",
+      "sources": [
+        {
+          "url": "https://www.yamaha.com/en/musical_instrument_guide/tuba/structure/",
+          "label": "www.yamaha.com · Tuba"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "banjo--plantation",
+      "source": "banjo",
+      "target": "plantation",
+      "kind": "migration",
+      "claim": "Caribbean banjo accounts precede documented North American plantation banjos; the specific route is schematic.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/pt/perspectives/recent-acquisition-banjo",
+          "label": "metmuseum.org · Banjos on plantations"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "plantation--260844",
+      "source": "plantation",
+      "target": "260844",
+      "kind": "recorded use",
+      "claim": "A 1912 commercial banjo recording demonstrates a later context for the instrument.",
+      "sources": [
+        {
+          "url": "https://www.loc.gov/item/jukebox-260844/",
+          "label": "Library of Congress · 260844"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "laie--133091",
+      "source": "laie",
+      "target": "133091",
+      "kind": "recorded use",
+      "claim": "The 1913 recording documents steel guitar. It does not prove a particular teaching route.",
+      "sources": [
+        {
+          "label": "Library of Congress • 133091",
+          "url": "https://www.loc.gov/item/jukebox-133091/"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "laie--moe",
+      "source": "laie",
+      "target": "moe",
+      "kind": "testimony",
+      "claim": "A historian records testimony about Tau Moe playing Hawaiian guitar in Kolkata; no direct personal lineage from Kekuku is asserted.",
+      "sources": [
+        {
+          "url": "https://oro.open.ac.uk/2704/2/Clayton_2001_IndianGuitar_Draft2.pdf#page=13",
+          "label": "oro.open.ac.uk · Tau Moe in Kolkata"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "jazz--chicago",
+      "source": "jazz",
+      "target": "chicago",
+      "kind": "migration",
+      "claim": "King Oliver recruited Louis Armstrong from New Orleans to Chicago in 1922.",
+      "sources": [
+        {
+          "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/HotFiveHotSevenRecordings.pdf#page=1",
+          "label": "loc.gov · A second cornet in Chicago"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "chicago--hot",
+      "source": "chicago",
+      "target": "hot",
+      "kind": "recorded use",
+      "claim": "Armstrong went on to record the Hot Five and Hot Seven sessions in Chicago.",
+      "sources": [
+        {
+          "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/HotFiveHotSevenRecordings.pdf#page=1",
+          "label": "loc.gov · The Hot Five and Hot Seven"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "bahia--rio",
+      "source": "bahia",
+      "target": "rio",
+      "kind": "migration",
+      "claim": "UNESCO describes migrants carrying samba traditions from Bahia to Rio. The later date is recognition, not migration date.",
+      "sources": [
+        {
+          "url": "https://ich.unesco.org/en/RL/samba-de-roda-of-the-reconcavo-of-bahia-00101",
+          "label": "UNESCO · Samba moves to Rio"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "northTabla--northSitar",
+      "source": "northTabla",
+      "target": "northSitar",
+      "kind": "contemporaneous",
+      "claim": "The Met describes overlapping development of tabla technique and sitar in northern India.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/504453",
+          "label": "www.metmuseum.org · Sitar"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "northSitar--northSarod",
+      "source": "northSitar",
+      "target": "northSarod",
+      "kind": "contemporaneous",
+      "claim": "The Met describes development during the same broad era, not a direct line of descent.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/504453",
+          "label": "www.metmuseum.org · Sarod"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "oud--oudnow",
+      "source": "oud",
+      "target": "oudnow",
+      "kind": "living tradition",
+      "claim": "The later UNESCO listing documents continued oud making and playing; it does not date the origin.",
+      "sources": [
+        {
+          "url": "https://ich.unesco.org/en/RL/crafting-and-playing-the-oud-01867?RL=01867",
+          "label": "UNESCO · Crafting and playing the oud"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "edison--209656",
+      "source": "edison",
+      "target": "209656",
+      "kind": "mechanical contrast",
+      "claim": "The early disc recording illustrates a different recording medium from Edison’s cylinder.",
+      "sources": [
+        {
+          "url": "https://www.loc.gov/item/jukebox-209656/",
+          "label": "Library of Congress · 209656"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "15050--15111",
+      "source": "15050",
+      "target": "15111",
+      "kind": "recorded use",
+      "claim": "The same duo recorded both pieces six days apart.",
+      "sources": [
+        {
+          "label": "Library of Congress • 15111",
+          "url": "https://www.loc.gov/item/jukebox-15111/"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    },
+    {
+      "id": "15111--15113",
+      "source": "15111",
+      "target": "15113",
+      "kind": "recorded use",
+      "claim": "Two takes from the same session supply performance comparison.",
+      "sources": [
+        {
+          "label": "Library of Congress • 15113",
+          "url": "https://www.loc.gov/item/jukebox-15113/"
+        }
+      ],
+      "basis": "Atlas source; specific relationship stated in historical account"
+    }
+  ],
+  "makers": [
+    {
+      "record": "muller",
+      "maker": "Hans Müller",
+      "instrument": "Harpsichord",
+      "place": "Leipzig",
+      "description": "Thin-walled construction; compare regional keyboard designs.",
+      "sources": [
+        {
+          "url": "https://www.cambridge.org/core/books/cambridge-companion-to-the-harpsichord/history-and-construction-of-the-harpsichord/3A52A2F5D80CF9382932EF6E1024EA02",
+          "label": "www.cambridge.org · Harpsichord"
+        }
+      ]
+    },
+    {
+      "record": "cremona",
+      "maker": "Andrea Amati",
+      "instrument": "Violin",
+      "place": "Cremona",
+      "description": "Early Cremonese violin making. The surviving ca. 1559 example uses spruce, maple and ebony.",
+      "sources": [
+        {
+          "url": "https://blog.metmuseum.org/guitarheroes/violin-ca-1559/",
+          "label": "blog.metmuseum.org · Violin"
+        },
+        {
+          "label": "Met: surviving Amati violin",
+          "url": "https://blog.metmuseum.org/guitarheroes/violin-ca-1559/"
+        }
+      ]
+    },
+    {
+      "record": "fussen",
+      "maker": "Füssen lute makers",
+      "instrument": "Lute",
+      "place": "Füssen",
+      "description": "Organized lute-making craft and guild.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/the-lute",
+          "label": "www.metmuseum.org · Lute"
+        }
+      ]
+    },
+    {
+      "record": "venlute",
+      "maker": "Bavarian lute makers in Italy",
+      "instrument": "Lute",
+      "place": "Venice",
+      "description": "Trade supplied hardwoods including ebony and rosewood.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/the-lute",
+          "label": "www.metmuseum.org · Lute"
+        }
+      ]
+    },
+    {
+      "record": "cristofori",
+      "maker": "Bartolomeo Cristofori",
+      "instrument": "Piano",
+      "place": "Florence",
+      "description": "Hammer mechanism; surviving 1720 piano uses cypress, boxwood, paint, leather and fir.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/essays/the-piano-the-pianofortes-of-bartolomeo-cristofori-1655-1731",
+          "label": "www.metmuseum.org · Piano"
+        },
+        {
+          "label": "Met: Grand Piano materials",
+          "url": "https://archived.metmuseum.org/art/online-features/metkids/explore/501788/Bartolomeo-Cristofori-Grand-Piano"
+        }
+      ]
+    },
+    {
+      "record": "denner",
+      "maker": "Johann Christoph Denner (attributed)",
+      "instrument": "Clarinet",
+      "place": "German region",
+      "description": "Early two-key clarinet design; attribution is not absolute priority.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/506724",
+          "label": "www.metmuseum.org · Clarinet"
+        }
+      ]
+    },
+    {
+      "record": "tubapatent",
+      "maker": "Wilhelm Wieprecht and Johann Moritz",
+      "instrument": "Tuba",
+      "place": "Prussia",
+      "description": "Valved bass design, documented patent application.",
+      "sources": [
+        {
+          "url": "https://www.yamaha.com/en/musical_instrument_guide/tuba/structure/",
+          "label": "www.yamaha.com · Tuba"
+        }
+      ]
+    },
+    {
+      "record": "saxpatent",
+      "maker": "Adolphe Sax",
+      "instrument": "Saxophone",
+      "place": "France",
+      "description": "Patent evidence for saxophone design.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/exhibitions/listings/2014/celebrating-sax",
+          "label": "www.metmuseum.org · Saxophone"
+        }
+      ]
+    },
+    {
+      "record": "boehm",
+      "maker": "Theobald Boehm",
+      "instrument": "Flute",
+      "place": "Europe",
+      "description": "Bore, key mechanism and tone-hole changes.",
+      "sources": [
+        {
+          "url": "https://www.metmuseum.org/art/collection/search/503510",
+          "label": "www.metmuseum.org · Flute"
+        }
+      ]
+    },
+    {
+      "record": "oudnow",
+      "maker": "Oud makers and players",
+      "instrument": "Oud",
+      "place": "Syria and Iran",
+      "description": "Wooden bowl built from strips; fretless neck.",
+      "sources": [
+        {
+          "url": "https://ich.unesco.org/en/RL/crafting-and-playing-the-oud-01867?RL=01867",
+          "label": "UNESCO · Crafting and playing the oud"
+        }
+      ]
+    },
+    {
+      "record": "mbira",
+      "maker": "Mbira/Sansi makers and players",
+      "instrument": "Mbira",
+      "place": "Malawi and Zimbabwe",
+      "description": "Flexible metal keys mounted on wood.",
+      "sources": [
+        {
+          "url": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541?RL=01541",
+          "label": "UNESCO · Mbira and sansi"
+        }
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "archive-117558",
+      "record": "117558",
+      "title": "Habanera",
+      "kind": "A",
+      "represented_year": 1903,
+      "represented": "New York · 1903-05-17",
+      "recorded": "1903-05-17",
+      "performer": "Zélie de Lussan",
+      "instrument": "See original session description",
+      "note": "Zélie de Lussan sings Bizet with piano accompaniment. A stage number becomes a voice-and-piano record.",
+      "source": {
+        "url": "https://www.loc.gov/item/jukebox-117558/",
+        "label": "Library of Congress · 117558"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "archive-11913",
+      "record": "11913",
+      "title": "Indiana march",
+      "kind": "A",
+      "represented_year": 1914,
+      "represented": "Camden · 22 Dec 1914",
+      "recorded": "22 Dec 1914",
+      "performer": "Pale K. Lua and David K. Kaili",
+      "instrument": "See original session description",
+      "note": "Pale K. Lua and David K. Kaili play a guitar duet. Try following the steady pulse beneath the tune. The catalog identifies both instruments simply as guitars.",
+      "source": {
+        "label": "Library of Congress • 11913",
+        "url": "https://www.loc.gov/item/jukebox-11913/"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "archive-126684",
+      "record": "126684",
+      "title": "Virginia two-step",
+      "kind": "A",
+      "represented_year": 1908,
+      "represented": "Camden · 1908-09-15",
+      "recorded": "1908-09-15",
+      "performer": "Arthur Pryor’s Band",
+      "instrument": "See original session description",
+      "note": "Arthur Pryor’s Band performs Justin Ring’s two-step. Compare the accents with the same band’s ragtime session two days later.",
+      "source": {
+        "url": "https://www.loc.gov/item/jukebox-126684/",
+        "label": "Library of Congress · 126684"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "archive-126696",
+      "record": "126696",
+      "title": "Ragtime two-step",
+      "kind": "A",
+      "represented_year": 1908,
+      "represented": "Camden · 1908-09-17",
+      "recorded": "1908-09-17",
+      "performer": "Arthur Pryor’s Band",
+      "instrument": "See original session description",
+      "note": "Arthur Pryor’s Band plays a dance number. Listen for accents that pull against the marching pulse.",
+      "source": {
+        "url": "https://www.loc.gov/item/jukebox-126696/",
+        "label": "Library of Congress · 126696"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "archive-127835",
+      "record": "127835",
+      "title": "Polka scherzo",
+      "kind": "A",
+      "represented_year": 1909,
+      "represented": "New York · 1909-09-21",
+      "recorded": "1909-09-21",
+      "performer": "Roy Butin and W. Eugene Page",
+      "instrument": "See original session description",
+      "note": "Roy Butin and W. Eugene Page pair harp-guitar with mandolin. Follow the change in register between the plucked parts.",
+      "source": {
+        "url": "https://www.loc.gov/item/jukebox-127835/",
+        "label": "Library of Congress · 127835"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "archive-128743",
+      "record": "128743",
+      "title": "An operatic rag",
+      "kind": "A",
+      "represented_year": 1910,
+      "represented": "New York · 1910-04-15",
+      "recorded": "1910-04-15",
+      "performer": "Pietro Frosini",
+      "instrument": "See original session description",
+      "note": "Pietro Frosini brings an operatic reference into ragtime on solo accordion.",
+      "source": {
+        "url": "https://www.loc.gov/item/jukebox-128743/",
+        "label": "Library of Congress · 128743"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "archive-132887",
+      "record": "132887",
+      "title": "Jupiter symphony",
+      "kind": "A",
+      "represented_year": 1915,
+      "represented": "Camden · 1915-01-27",
+      "recorded": "1915-01-27",
+      "performer": "Walter B. Rogers (conductor)",
+      "instrument": "See original session description",
+      "note": "Walter B. Rogers conducts an arrangement of Mozart by Theodore Moses Tobani. Listen for the full ensemble compressed into an early disc recording.",
+      "source": {
+        "url": "https://www.loc.gov/item/jukebox-132887/",
+        "label": "Library of Congress · 132887"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "archive-133016",
+      "record": "133016",
+      "title": "Highland schottische",
+      "kind": "A",
+      "represented_year": 1913,
+      "represented": "Camden · 1913-04-01",
+      "recorded": "1913-04-01",
+      "performer": "Arthur Pryor / Victor Military Band",
+      "instrument": "See original session description",
+      "note": "Arthur Pryor conducts the Victor Military Band in a schottische. Listen for repeated rhythmic figures.",
+      "source": {
+        "url": "https://www.loc.gov/item/jukebox-133016/",
+        "label": "Library of Congress · 133016"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "archive-133091",
+      "record": "133091",
+      "title": "Tomi tomi",
+      "kind": "A",
+      "represented_year": 1913,
+      "represented": "Camden · 11 Apr 1913",
+      "recorded": "11 Apr 1913",
+      "performer": "Walter Kolomoku and Hawaiian Quintette",
+      "instrument": "See original session description",
+      "note": "Walter Kolomoku plays steel guitar with the Hawaiian Quintette. Listen for a sliding pitch among the voices and plucked strings. The marker shows the recording city.",
+      "source": {
+        "label": "Library of Congress • 133091",
+        "url": "https://www.loc.gov/item/jukebox-133091/"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "archive-15050",
+      "record": "15050",
+      "title": "Moe uhane waltz",
+      "kind": "A",
+      "represented_year": 1915,
+      "represented": "New York · 5 Oct 1915",
+      "recorded": "5 Oct 1915",
+      "performer": "Helen Louise and Frank Ferera",
+      "instrument": "See original session description",
+      "note": "Helen Louise and Frank Ferera take up a waltz. Count in threes, then compare the same duo playing a medley six days later.",
+      "source": {
+        "label": "Library of Congress • 15050",
+        "url": "https://www.loc.gov/item/jukebox-15050/"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "archive-15111",
+      "record": "15111",
+      "title": "On the beach at Waikiki · Take 1",
+      "kind": "A",
+      "represented_year": 1915,
+      "represented": "New York · 11 Oct 1915",
+      "recorded": "11 Oct 1915",
+      "performer": "Helen Louise and Frank Ferera",
+      "instrument": "See original session description",
+      "note": "Helen Louise and Frank Ferera recorded this medley in New York. Waikiki is in the title. Compare takes 1 and 3 for changes in timing and phrasing.",
+      "source": {
+        "label": "Library of Congress • 15111",
+        "url": "https://www.loc.gov/item/jukebox-15111/"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "archive-15113",
+      "record": "15113",
+      "title": "On the beach at Waikiki · Take 3",
+      "kind": "A",
+      "represented_year": 1915,
+      "represented": "New York · 11 Oct 1915",
+      "recorded": "11 Oct 1915",
+      "performer": "Helen Louise and Frank Ferera",
+      "instrument": "See original session description",
+      "note": "Helen Louise and Frank Ferera recorded this medley in New York. Waikiki is in the title. Compare takes 1 and 3 for changes in timing and phrasing.",
+      "source": {
+        "label": "Library of Congress • 15113",
+        "url": "https://www.loc.gov/item/jukebox-15113/"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "archive-209656",
+      "record": "209656",
+      "title": "Vice-admiral quadrille",
+      "kind": "A",
+      "represented_year": 1905,
+      "represented": "Philadelphia · 1905-06-22",
+      "recorded": "1905-06-22",
+      "performer": "Victor Dance Orchestra",
+      "instrument": "See original session description",
+      "note": "Victor Dance Orchestra records a quadrille by Carl Millöcker. Listen for the regular phrases that support group dancing.",
+      "source": {
+        "url": "https://www.loc.gov/item/jukebox-209656/",
+        "label": "Library of Congress · 209656"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "archive-260844",
+      "record": "260844",
+      "title": "Maurice tango",
+      "kind": "A",
+      "represented_year": 1912,
+      "represented": "Camden · 1912-07-08",
+      "recorded": "1912-07-08",
+      "performer": "Fred Van Eps and orchestra",
+      "instrument": "See original session description",
+      "note": "Fred Van Eps plays banjo against an orchestra. Compare this American recording with the Río de la Plata tradition.",
+      "source": {
+        "url": "https://www.loc.gov/item/jukebox-260844/",
+        "label": "Library of Congress · 260844"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "archive-275361",
+      "record": "275361",
+      "title": "The Memphis blues",
+      "kind": "A",
+      "represented_year": 1914,
+      "represented": "Camden · 1914-07-15",
+      "recorded": "1914-07-15",
+      "performer": "Victor Military Band / Edward T. King",
+      "instrument": "See original session description",
+      "note": "The Victor Military Band interprets W. C. Handy’s composition under Edward T. King. The title names Memphis but the session took place in Camden.",
+      "source": {
+        "url": "https://www.loc.gov/item/jukebox-275361/",
+        "label": "Library of Congress · 275361"
+      },
+      "access": "local",
+      "rights": "Existing National Jukebox excerpt in supplied project; source record retains rights details."
+    },
+    {
+      "id": "ur-reconstruction",
+      "record": "ur",
+      "title": "Recreating the Gold Lyre of Ur",
+      "kind": "B",
+      "represented_year": -2500,
+      "represented": "3rd millennium BCE instrument",
+      "recorded": "2021 source publication; recording dates vary",
+      "performer": "Andy Lowings and Lyre Ensemble collaborators",
+      "instrument": "Playable replica of Gold Lyre of Ur",
+      "note": "University project discusses recordings and experiments with reconstruction. The original repertoire and exact sound are not recoverable.",
+      "source": {
+        "url": "https://alumniandfriends.uchicago.edu/s/uchicago-review-story/a4X1U000000HjbuUAC/recreating-the-gold-lyre-of-ur",
+        "label": "University of Chicago / Oriental Institute"
+      },
+      "access": "source",
+      "rights": "Rights retained by the source and its contributors; source-page link only."
+    },
+    {
+      "id": "orestes",
+      "record": "greece",
+      "title": "Recreating Euripides’ Orestes",
+      "kind": "B",
+      "represented_year": -408,
+      "represented": "408 BCE drama",
+      "recorded": "2017 project; recording date not specified",
+      "performer": "Armand D’Angour and collaborating performers",
+      "instrument": "Replica aulos and chorus",
+      "note": "Scholarly reconstruction of fragmentary notation and period instrument. Not an original ancient recording.",
+      "source": {
+        "url": "https://torch.ox.ac.uk/article/recreating-the-music-of-an-ancient-greek-chorus-euripides-orestes",
+        "label": "University of Oxford / TORCH"
+      },
+      "access": "source",
+      "rights": "Rights retained by the source and its contributors; source-page link only."
+    },
+    {
+      "id": "amati-performance",
+      "record": "cremona",
+      "title": "Andrea Amati violin, ca. 1559",
+      "kind": "C",
+      "represented_year": 1559,
+      "represented": "16th-century surviving violin; c. 1708 repertoire",
+      "recorded": "February 2010",
+      "performer": "Jörg-Michael Schwarz",
+      "instrument": "Andrea Amati violin",
+      "note": "Modern recording of a Nicola Cosimi prelude on the surviving instrument. Instrument and repertoire are from different dates.",
+      "source": {
+        "url": "https://blog.metmuseum.org/guitarheroes/violin-ca-1559/",
+        "label": "Metropolitan Museum of Art"
+      },
+      "access": "source",
+      "rights": "Rights retained by the source and its contributors; source-page link only."
+    },
+    {
+      "id": "cristofori-performance",
+      "record": "cristofori",
+      "title": "Handel on Cristofori’s 1720 piano",
+      "kind": "C",
+      "represented_year": 1720,
+      "represented": "Early 18th-century piano",
+      "recorded": "2023 publication; session date not stated",
+      "performer": "Anthony Roth Costanzo and Bryan Wagorn",
+      "instrument": "Surviving Cristofori piano, 1720",
+      "note": "Museum recording of Handel on the surviving piano.",
+      "source": {
+        "url": "https://www.metmuseum.org/es/perspectives/cristofori-piano-lascia-chio-panga",
+        "label": "Metropolitan Museum of Art"
+      },
+      "access": "source",
+      "rights": "Rights retained by the source and its contributors; source-page link only."
+    },
+    {
+      "id": "giustini-performance",
+      "record": "giustini",
+      "title": "Giustini on Cristofori’s 1720 piano",
+      "kind": "C",
+      "represented_year": 1732,
+      "represented": "1732 repertoire; 1720 instrument",
+      "recorded": "13 May 2013",
+      "performer": "Dongsok Shin",
+      "instrument": "Surviving Cristofori piano",
+      "note": "Giga from Sonata No. 6 in B-flat on the museum instrument.",
+      "source": {
+        "url": "https://www.metmuseum.org/es/perspectives/cristofori-grand-piano-art-explained",
+        "label": "Metropolitan Museum of Art"
+      },
+      "access": "source",
+      "rights": "Rights retained by the source and its contributors; source-page link only."
+    },
+    {
+      "id": "oud-documentary",
+      "record": "oudnow",
+      "title": "Crafting and playing the oud",
+      "kind": "D",
+      "represented_year": 2022,
+      "represented": "Living tradition; 2022 recognition",
+      "recorded": "2019 copyright date; session date unknown",
+      "performer": "Iranian Cultural Heritage organization and Syria Trust for Development (credit)",
+      "instrument": "Contemporary oud",
+      "note": "Documentary about the living tradition, not a ninth-century reconstruction.",
+      "source": {
+        "url": "https://ich.unesco.org/en/video/62273",
+        "label": "UNESCO ICH"
+      },
+      "access": "source",
+      "rights": "Rights retained by the source and its contributors; source-page link only."
+    },
+    {
+      "id": "qin-documentary",
+      "record": "qin",
+      "title": "Guqin and its music",
+      "kind": "D",
+      "represented_year": 2008,
+      "represented": "Living tradition; 2008 recognition",
+      "recorded": "Not stated",
+      "performer": "Not stated on source page",
+      "instrument": "Guqin",
+      "note": "Contemporary documentation; this does not reproduce the sound of ancient China.",
+      "source": {
+        "url": "https://ich.unesco.org/en/video/41491",
+        "label": "UNESCO ICH"
+      },
+      "access": "source",
+      "rights": "Rights retained by the source and its contributors; source-page link only."
+    },
+    {
+      "id": "duduk-documentary",
+      "record": "duduk",
+      "title": "Duduk and its music",
+      "kind": "D",
+      "represented_year": 2008,
+      "represented": "Living tradition; 2008 recognition",
+      "recorded": "2010 copyright date; session date unknown",
+      "performer": "Gevorg Dabaghyan (source copyright credit)",
+      "instrument": "Duduk",
+      "note": "Documentation of Armenian instrument practice, not an ancient recording.",
+      "source": {
+        "url": "https://ich.unesco.org/en/video/41405",
+        "label": "UNESCO ICH"
+      },
+      "access": "source",
+      "rights": "Rights retained by the source and its contributors; source-page link only."
+    },
+    {
+      "id": "gamelan-documentary",
+      "record": "gamelan",
+      "title": "Gamelan",
+      "kind": "D",
+      "represented_year": 2021,
+      "represented": "Living tradition; 2021 recognition",
+      "recorded": "2019 copyright date; session date unknown",
+      "performer": "Directorate of Heritage and Cultural Diplomacy, Indonesia (credit)",
+      "instrument": "Gamelan ensemble",
+      "note": "Modern documentation of an Indonesian ensemble tradition.",
+      "source": {
+        "url": "https://ich.unesco.org/en/video/59232",
+        "label": "UNESCO ICH"
+      },
+      "access": "source",
+      "rights": "Rights retained by the source and its contributors; source-page link only."
+    },
+    {
+      "id": "mbira-documentary",
+      "record": "mbira",
+      "title": "Making and playing mbira/sansi",
+      "kind": "D",
+      "represented_year": 2020,
+      "represented": "Living tradition; 2020 recognition",
+      "recorded": "2017 copyright date; session date unknown",
+      "performer": "Itwale Photographics and Communication / Zimbabwe Ministry (credits)",
+      "instrument": "Mbira and sansi",
+      "note": "Contemporary making and playing documentary.",
+      "source": {
+        "url": "https://ich.unesco.org/en/video/53359",
+        "label": "UNESCO ICH"
+      },
+      "access": "source",
+      "rights": "Rights retained by the source and its contributors; source-page link only."
+    },
+    {
+      "id": "pansori-documentary",
+      "record": "pansori",
+      "title": "Pansori epic chant",
+      "kind": "D",
+      "represented_year": 1601,
+      "represented": "Tradition documented from 17th century",
+      "recorded": "Not stated",
+      "performer": "Cultural Properties Administration, Republic of Korea (credit)",
+      "instrument": "Voice and barrel drum",
+      "note": "Living tradition; modern practice differs from historical performance.",
+      "source": {
+        "url": "https://ich.unesco.org/en/video/41628",
+        "label": "UNESCO ICH"
+      },
+      "access": "source",
+      "rights": "Rights retained by the source and its contributors; source-page link only."
+    },
+    {
+      "id": "samba-documentary",
+      "record": "bahia",
+      "title": "Samba de roda of Bahia",
+      "kind": "D",
+      "represented_year": 1601,
+      "represented": "Tradition documented from 17th century",
+      "recorded": "2004 copyright date; session date unknown",
+      "performer": "IPHAN (credit)",
+      "instrument": "Voice, dance and accompanying instruments",
+      "note": "Modern documentation of the Brazilian tradition; not a 17th-century performance.",
+      "source": {
+        "url": "https://ich.unesco.org/en/video/41475",
+        "label": "UNESCO ICH"
+      },
+      "access": "source",
+      "rights": "Rights retained by the source and its contributors; source-page link only."
+    },
+    {
+      "id": "morin-documentary",
+      "record": "horsehead",
+      "title": "Traditional music of the morin khuur",
+      "kind": "D",
+      "represented_year": 2008,
+      "represented": "Living tradition; 2008 recognition",
+      "recorded": "Not stated",
+      "performer": "Not stated on source page",
+      "instrument": "Morin khuur",
+      "note": "Modern tradition; horse-headed fiddle references precede this recording.",
+      "source": {
+        "url": "https://ich.unesco.org/en/video/41657",
+        "label": "UNESCO ICH"
+      },
+      "access": "source",
+      "rights": "Rights retained by the source and its contributors; source-page link only."
+    }
+  ]
+}

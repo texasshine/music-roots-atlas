@@ -173,12 +173,15 @@ function catalogue(start=''){
    const near=dictionary.filter(y=>y.n!==x.n&&y.records.length&&x.group==='Names'&&x.path&&x.path===y.path&&x.f===y.f).sort((b,c)=>c.stories.length-b.stories.length||c.records.length-b.records.length)
    const links=manual||near.slice(0,3).map(y=>y.n)
    const lead=near.find(y=>y.stories.length)
+   const connected=a.find(r=>edgeFor(r.id).length)
    const context=(!x.stories.length&&lead)?'<p>In the same museum category · '+esc(x.path)+'</p><button class="row" data-id="'+lead.stories[0].id+'"><span><small>'+esc(lead.n+' · '+lead.stories[0].date)+'</small>'+esc(lead.stories[0].summary)+'</span></button>':''
    box.innerHTML=(a.length?'<button class="primary" data-go="'+esc(x.n)+'">Trace '+fmt(a.length)+(a.length===1?' record':' records')+' →</button>'+samples.map(r=>'<button class="row" data-id="'+esc(r.id)+'"><span><small>'+esc(r.status+' · '+r.date)+'</small><strong>'+esc(r.title)+'</strong>'+esc(r.summary)+'</span></button>').join(''):x.group==='Names'?'<p>No dated match yet.</p>':'')+
     context+(links.length?'<p>Compare instruments</p>'+links.filter(n=>n!==x.n).map(n=>'<button class="quiet" data-compare="'+esc(n)+'">'+esc(n)+'</button>').join(''):'')+
     (x.alt.length?'<p>Other labels · '+esc(x.alt.join(' · '))+'</p>':'')+(x.codes.length?'<p>'+esc(x.codes.join(' · '))+'</p>':'')+'<p><a target="_blank" rel="noopener noreferrer" href="'+esc(x.url)+'">'+({Supplement:'Wikipedia contributors',Atlas:'Atlas source',Classification:'Hornbostel–Sachs'}[x.type]||'MIMO')+' ↗</a></p>'
+   if(connected)box.insertAdjacentHTML('beforeend','<button class="quiet" data-graph="'+esc(connected.id)+'">Sourced historical connections →</button>')
    box.onclick=e=>{
     const b=e.target.closest('button')?.dataset
+    if(b?.graph)connections(b.graph)
     if(b?.go)directory(b.go)
     if(b?.compare)catalogue(b.compare)
     if(b?.id){dialog.close();hideCard();collection=null;layer='';period=-1;until=2026;refresh();pick(rows.find(r=>r.id===b.id))}

@@ -1,0 +1,58 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const html=fs.readFileSync('index.html','utf8');
+const scripts=[...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(x=>x[1]);
+const noop=()=>{};
+for(const [clientWidth,clientHeight] of [[390,844],[844,390],[1366,800]]){
+ const elements={};
+ const ctx=new Proxy({createImageData:(w,h)=>({data:new Uint8ClampedArray(w*h*4)}),measureText:()=>({width:64}),createRadialGradient:()=>({addColorStop:noop})},{get:(o,k)=>o[k]||noop});
+ function element(id=''){
+  let str='',text='',val='';
+  const e={
+   id,clientWidth,clientHeight,offsetHeight:200,offsetWidth:250,getContext:()=>ctx,style:{setProperty:noop},classList:{remove:noop,toggle:noop,add:noop},value:'',dataset:{},hidden:false,open:false,focus:noop,addEventListener:noop,setAttribute:noop,close(){this.open=false},showModal(){this.open=true},pause:noop,remove:noop,
+   get innerHTML(){return str},set innerHTML(s){str=String(s);parse(str)},get textContent(){return text},set textContent(s){text=String(s)},
+   querySelector(q){if(q==='audio')return null;return element(q)},querySelectorAll(){return []},
+   insertAdjacentHTML(_,s){parse(s);str+=s}
+  };return e;
+ }
+ function parse(h){for(const m of h.matchAll(/\bid="([^"]+)"/g)){elements[m[1]]=element(m[1])};}
+ parse(html.split('<script>')[0]);
+ const el=id=>elements[id]??(elements[id]=element(id));
+ const c=vm.createContext({window:{addEventListener:noop},console,assert,document:{getElementById:el,createElement:element,querySelectorAll:()=>[],querySelector:()=>element(),addEventListener:noop},devicePixelRatio:1,matchMedia:()=>({matches:true}),ResizeObserver:class{observe(){}},Image:class{},requestAnimationFrame:noop,clearTimeout:noop,setTimeout:noop,clearInterval:noop,setInterval:noop,location:{hash:'',pathname:'/',search:''},history:{replaceState:noop},lucide:{createIcons:noop},performance:{now:()=>0}});
+ // D3, terrain and actual bundled globe/controller (skip only icon renderer).
+ for(let i=1;i<scripts.length;i++)vm.runInContext(scripts[i],c,{filename:'bundle-'+i});
+ vm.runInContext(`
+ assert.equal(rows.length,5351);
+ assert.equal(visible.length,5351);
+ assert.equal(tours.length,18);assert(tours.every(t=>t.ids.every(id=>record(id))));
+ assert.equal(discovery.relationships.length,26);
+ assert.equal(discovery.makers.length,11);
+ assert.equal(discovery.media.length,28);
+ draw();assert(regions.length>0);
+ beginWalk(tours.findIndex(w=>w.title==='From New Orleans to Chicago'));
+ assert.equal(selected.id,'jazz');assert.equal(visible.length,1);assert.equal(until,1895);
+ openStop(1);assert.equal(visible.length,2);assert.equal(selected.id,'chicago');assert.equal(until,1922);
+ let count=0;drawDiscoveryRoutes(()=>count++);assert.equal(count,1);
+ openStop(2);assert.equal(visible.length,3);assert.equal(selected.id,'hot');
+ resetFocus();assert.equal(visible.length,5351);assert(!guided);
+ beginWalk(tours.findIndex(w=>w.title==='The pipa and the oud'));openStop(4);
+ count=0;drawDiscoveryRoutes(()=>count++);assert.equal(count,0);
+ resetFocus();
+ radio();assert($('radioCount').textContent.includes('28 entries'));
+ for(const [k,n] of [['A',15],['B',2],['C',3],['D',8]]){
+  $('radioClass').value=k;$('radioClass').onchange();assert($('radioCount').textContent.startsWith(n+' entries'));
+ }
+ $('radioClass').value='All';$('radioClass').onchange();
+ $('radioSearch').value='Christofori';$('radioSearch').oninput();assert($('radioCount').textContent.startsWith('0 entries'));
+ $('radioSearch').value='Cristofori';$('radioSearch').oninput();assert($('radioCount').textContent.startsWith('2 entries'));
+ compareListening();$('compareA').value=0;$('compareB').value=1;$('compareA').onchange();
+ assert($('compareResult').innerHTML.includes('Represented:'));
+ simultaneous();$('sameYear').value='1750';$('sameSpan').value='25';$('sameType').value='All';$('sameYear').oninput();
+ assert($('sameStatus').textContent.includes('records around 1750'));$('sameMap').onclick();
+ assert(visible.length>0&&visible.every(r=>Math.abs(dates[r.id]-1750)<=25));resetFocus();
+ makers();$('makersMap').onclick();assert.equal(visible.length,11);resetFocus();
+ connections('cristofori');assert($('edgeList').innerHTML.includes('hammer keyboard'));
+ openRecord('cremona');assert.equal(selected.id,'cremona');
+ draw();
+ `,c);
+ console.log('PASS simulated controller + canvas '+clientWidth+'x'+clientHeight);
+}

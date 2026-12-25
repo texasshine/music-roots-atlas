@@ -1,0 +1,43 @@
+.discover-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:12px 0}
+.discover-grid button{min-height:42px;height:auto;white-space:normal;padding:9px 10px}
+.discover-grid button:first-child{grid-column:span 2}
+.discovery-intro{border-bottom:1px solid #69464c;margin-bottom:16px}
+.radio-inputs{display:grid;gap:8px;margin:10px 0}
+.radio-inputs input,.radio-inputs select,#edgeKind{width:100%;min-width:0;min-height:43px}
+.radio-inputs label{display:flex;flex-direction:column;gap:5px;font-size:13px;color:#e5d0c3}
+#radioMap,#sameMap,#makersMap{width:100%;min-height:42px;white-space:normal}
+.discovery-detail{border-bottom:1px solid #62444b;padding:10px 0}
+.discovery-detail summary{cursor:pointer;line-height:1.4}
+.discovery-detail summary strong,.discovery-detail summary small{display:block;margin:3px 0}
+.discovery-detail small,.edge-card small{font-size:12px;color:#d5bdb0;line-height:1.4}
+.discovery-detail p,.edge-card p{font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.evidence-tag{display:block;color:#ffca87!important;font-size:11px;font-weight:700;letter-spacing:.025em;line-height:1.5}
+.source-only{border-left:2px solid #c59469;padding-left:10px}
+.edge-card{border-top:1px solid #69464c;padding:14px 0;overflow-wrap:anywhere}
+.edge-card h3{margin:8px 0;font-size:18px}
+.edge-pair{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center;margin:8px 0}
+.edge-pair button{white-space:normal;min-height:40px;height:auto;padding:8px;overflow-wrap:anywhere}
+.guide-step,.listen-card{border:1px solid #79514f;border-radius:10px;padding:11px;margin:12px 0;background:#ffca7710}
+.route-progress{display:flex;gap:4px;margin:8px 0 10px}
+.route-progress span{height:4px;border-radius:4px;background:#6a4249;flex:1}
+.route-progress span.visited{background:#ffc57b}
+.guide-controls{display:flex;gap:6px}
+.guide-controls button{flex:1;font-size:12px;min-height:36px;height:auto;white-space:normal;padding:7px}
+#guideExit,.context-button{width:100%;white-space:normal;margin-top:7px;padding:8px;min-height:34px;height:auto}
+#modeBadge{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);max-width:78%;background:#291521f5;border:1px solid #81534f;border-radius:20px;color:#ffce92;padding:4px 5px 4px 12px;display:flex;gap:9px;align-items:center;z-index:3;font-size:12px}
+#modeBadge[hidden]{display:none}
+#modeBadge button{font-size:22px;line-height:1;width:28px;height:28px;flex-shrink:0}
+#modeBadge span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#map #routes{font-weight:700}
+#map #routes:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid #ffcf88;outline-offset:2px}
+button:disabled{opacity:.48;cursor:not-allowed}
+@media(max-width:760px) and (orientation:portrait){#modeBadge{bottom:9px;max-width:56%;left:55%;font-size:11px}}
+@media(max-height:500px){#modeBadge{bottom:5px}}
+#lineage{border:1px solid #79514f;border-radius:12px;padding:12px;margin:14px 0;background:#ffca7708}
+.lineage-label{text-align:center;color:#d6b69e;font-size:12px;margin:5px}
+.lineage-nodes{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.lineage-nodes .node{flex:1 1 130px;height:auto;white-space:normal;min-height:54px;padding:8px;font-weight:600}
+.lineage-nodes small,.lineage-root small{display:block;line-height:1.35;font-size:11px;color:#d7b8a2}
+.lineage-note{font-size:12px!important}
+.lineage-spine{height:15px;width:1px;background:#bb8759;margin:auto}
+.lineage-root{text-align:center;background:#674035;border:1px solid #e0a66e;border-radius:9px;padding:9px;color:#fff1d7;font-weight:700}
