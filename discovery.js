@@ -139,9 +139,15 @@ function connections(id=null){
  $('mapEdges').onclick=()=>mapSubset([...new Set(found.flatMap(e=>[record(e.source),record(e.target)]))],'Historical connections',id?record(id):null);
  $('edgeKind').onchange=draw;draw();
 }
+function timeEvidence(r){
+ if(r.status==='Object date')return 'Objects'
+ if(r.status==='Catalog year')return 'Catalogue years'
+ if(['Performance record','Recorded','Musical use'].includes(r.status))return 'Performances & recordings'
+ return 'Historical accounts & design'
+}
 function simultaneous(){
  sameBase=until;
- modal('Simultaneous history','<p>Compare dated evidence worldwide near a selected year. The displayed year is an evidence anchor, not necessarily the beginning or end of a tradition.</p><div class="radio-inputs compare-inputs"><label>Year (negative = BCE)<input id="sameYear" class="input" type="number" min="-3700" max="2026" step="1"></label><label>Evidence window<select id="sameSpan"><option value="10">±10 years</option><option value="25">±25 years</option><option value="100">±100 years</option><option value="250">±250 years</option></select></label><label>Evidence type<select id="sameType"><option>All</option><option>Historical accounts & design</option><option>Objects</option><option>Performances & recordings</option></select></label></div><p id="sameStatus" aria-live="polite"></p><button id="sameMap" class="primary">Map this time window</button><div id="sameRows"></div>');
+ modal('Simultaneous history','<p>Compare dated evidence worldwide near a selected year. The displayed year is an evidence anchor, not necessarily the beginning or end of a tradition.</p><div class="radio-inputs compare-inputs"><label>Year (negative = BCE)<input id="sameYear" class="input" type="number" min="-3700" max="2026" step="1"></label><label>Evidence window<select id="sameSpan"><option value="10">±10 years</option><option value="25">±25 years</option><option value="100">±100 years</option><option value="250">±250 years</option></select></label><label>Evidence type<select id="sameType"><option>All</option><option>Historical accounts & design</option><option>Objects</option><option>Performances & recordings</option><option>Catalogue years</option></select></label></div><p id="sameStatus" aria-live="polite"></p><button id="sameMap" class="primary">Map this time window</button><div id="sameRows"></div>');
  $('sameYear').value=sameBase;$('sameSpan').value=sameSpan;$('sameType').value=sameType;
  let found=[];
  function quadrant(r){if(!r.p)return 'Unmapped';let [x,y]=r.p;if(x<-30)return y>=0?'Americas · north':'Americas · south';if(x>=-30&&x<60)return y>=30?'Europe / nearby western Asia':y>=0?'Africa / western Asia · north':'Africa / western Indian Ocean · south';return y>=0?'Asia / Pacific · north':'Indian Ocean / Pacific · south'}
@@ -149,8 +155,9 @@ function simultaneous(){
   const n=Number($('sameYear').value);
   if(!n||n<-3700||n>2026||!Number.isInteger(n)){$('sameStatus').textContent='Enter a valid year from 3700 BCE to 2026 CE (no year zero).';$('sameMap').disabled=true;$('sameRows').innerHTML='';return;}
   sameBase=n;sameSpan=+$('sameSpan').value;sameType=$('sameType').value;
-  const eligible=r=>sameType==='All'||(sameType==='Objects'?r.status==='Object date':sameType==='Performances & recordings'?['Performance record','Recorded','Catalog year'].includes(r.status):!['Object date','Performance record','Recorded','Catalog year'].includes(r.status));
-  found=rows.filter(r=>Math.abs(dates[r.id]-n)<=sameSpan&&eligible(r)).sort((a,b)=>Math.abs(dates[a.id]-n)-Math.abs(dates[b.id]-n));
+  const eligible=r=>sameType==='All'||timeEvidence(r)===sameType;
+  const distance=r=>elapsedYears(dates[r.id],n);
+  found=rows.filter(r=>distance(r)<=sameSpan&&eligible(r)).sort((a,b)=>distance(a)-distance(b));
   const groups=new Map();for(const r of found){const k=quadrant(r);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(r)}
   $('sameStatus').textContent=fmt(found.length)+' records around '+shortYear(n)+' · '+groups.size+' approximate geographic bands';
   $('sameMap').disabled=!found.length;
@@ -158,7 +165,7 @@ function simultaneous(){
   $('sameRows').querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openRecord(b.dataset.open));
  }
  $('sameYear').oninput=$('sameSpan').onchange=$('sameType').onchange=draw;
- $('sameMap').onclick=()=>mapSubset(found,'Time window · '+shortYear(sameBase)+' ±'+sameSpan+'y',null,Math.min(2026,sameBase+sameSpan)||1);
+ $('sameMap').onclick=()=>mapSubset(found,'Time window · '+shortYear(sameBase)+' ±'+sameSpan+'y',null,Math.min(2026,fromIndex(yearIndex(sameBase)+sameSpan)));
  draw();
 }
 function makers(){
@@ -175,6 +182,9 @@ panel=(r,el)=>{
   if(i>=0){
    g.i=i;html+='<section class="guide-step"><small class="evidence-tag">'+esc(w.title)+' · '+(i+1)+' / '+w.ids.length+'</small><div class="route-progress" aria-hidden="true">'+w.ids.map((_,n)=>'<span class="'+(n<=i?'visited':'')+'"></span>').join('')+'</div><div class="guide-controls"><button class="quiet" id="guideBack" '+(i===0?'disabled':'')+'>Previous stop</button><button class="primary" id="guideNext" '+(i===w.ids.length-1?'disabled':'')+'>'+(i===w.ids.length-1?'Journey complete':'Next stop →')+'</button></div><button class="quiet" id="guideExit">Exit journey</button></section>';
   }
+ }
+ if(r.status==='Catalog year'||r.status==='Performance record'){
+  html+='<p class="evidence-tag">The year comes from the catalogue. The map shows an approximate locality. Neither establishes where or when this music began.</p>'
  }
  const aud=audioFor(r.id),edges=edgeFor(r.id);
  if(aud.length)html+='<section class="listen-card"><small class="evidence-tag">Listening evidence</small>'+aud.map((m,i)=>'<details class="discovery-detail" '+(m.access==='local'?'open':'')+'><summary><strong>'+esc(m.title)+'</strong><small>'+esc(classification[m.kind])+'</small></summary>'+mediaDetails(m)+'</details>').join('')+'</section>';

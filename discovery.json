@@ -226,14 +226,22 @@
    "source": "laie",
    "target": "133091",
    "kind": "recorded use",
-   "claim": "The 1913 recording documents steel guitar. It does not prove a particular teaching route.",
+   "claim": "The Hawaiian Quintette recorded Tomi Tomi on April 11, 1913. The recording date alone cannot establish how the musicians learned the steel guitar technique.",
    "sources": [
+    {
+     "label": "Smithsonian • John Troutman interview",
+     "url": "https://www.smithsonianmag.com/smithsonian-institution/how-hawaiian-steel-guitar-changed-american-music-180972028/"
+    },
     {
      "label": "Library of Congress • 133091",
      "url": "https://www.loc.gov/item/jukebox-133091/"
+    },
+    {
+     "label": "Amy K. Stillman, National Jukebox chronology",
+     "url": "https://amykstillman.wordpress.com/2017/10/05/hawaiian-recordings-in-the-national-jukebox-a-chronological-view/"
     }
    ],
-   "basis": "Atlas source; specific relationship stated in historical account"
+   "basis": "Partial. Confirm steel guitar and individual player credits on this specific recording."
   },
   {
    "id": "laie--moe",
@@ -338,42 +346,82 @@
    "source": "edison",
    "target": "209656",
    "kind": "mechanical contrast",
-   "claim": "The early disc recording illustrates a different recording medium from Edison’s cylinder.",
+   "claim": "Compare Edison’s cylinder with the Victor disc catalogue listing for Vice-Admiral Quadrille. The catalogue lists multiple figures of the dance.",
    "sources": [
+    {
+     "label": "National Park Service · 1877 phonograph",
+     "url": "https://npgallery.nps.gov/AssetDetail/5d010798-1dd8-b71b-0b71-8d5644c582ad"
+    },
+    {
+     "label": "Library of Congress · Cylinder history",
+     "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-sound-recordings/history-of-the-cylinder-phonograph/"
+    },
     {
      "url": "https://www.loc.gov/item/jukebox-209656/",
      "label": "Library of Congress · 209656"
+    },
+    {
+     "label": "1905 recording index",
+     "url": "https://strumsheets.com/records/1905"
+    },
+    {
+     "label": "Victor Records, May 1914, dance catalogue",
+     "url": "https://www.worldradiohistory.com/Archive-Early-Radio-Assorted/Victor-Records-1914-05.pdf#page=75"
     }
    ],
-   "basis": "Atlas source; specific relationship stated in historical account"
+   "basis": "Partial. Title and June 22, 1905 date corroborated. Match the exact excerpt to a matrix and figure before assigning a disc number."
   },
   {
    "id": "15050--15111",
    "source": "15050",
    "target": "15111",
    "kind": "recorded use",
-   "claim": "The same duo recorded both pieces six days apart.",
+   "claim": "Louise and Ferera recorded Moe Uhane Waltz on October 5 and On the Beach at Waikiki on October 11, 1915, six days apart.",
    "sources": [
+    {
+     "label": "Library of Congress • 15050",
+     "url": "https://www.loc.gov/item/jukebox-15050/"
+    },
     {
      "label": "Library of Congress • 15111",
      "url": "https://www.loc.gov/item/jukebox-15111/"
+    },
+    {
+     "label": "Amy K. Stillman, National Jukebox chronology",
+     "url": "https://amykstillman.wordpress.com/2017/10/05/hawaiian-recordings-in-the-national-jukebox-a-chronological-view/"
+    },
+    {
+     "label": "Victor 17880 A and B, numerical discography",
+     "url": "https://www.78discography.com/vic17500.html"
     }
    ],
-   "basis": "Atlas source; specific relationship stated in historical account"
+   "basis": "Confirmed dates and duo. Victor 17880 pairs matrices 16601 and 16633."
   },
   {
    "id": "15111--15113",
    "source": "15111",
    "target": "15113",
    "kind": "recorded use",
-   "claim": "Two takes from the same session supply performance comparison.",
+   "claim": "The discography identifies take 1. The second excerpt is labeled take 3 provisionally. Its session remains unconfirmed.",
    "sources": [
+    {
+     "label": "Library of Congress • 15111",
+     "url": "https://www.loc.gov/item/jukebox-15111/"
+    },
     {
      "label": "Library of Congress • 15113",
      "url": "https://www.loc.gov/item/jukebox-15113/"
+    },
+    {
+     "label": "Amy K. Stillman, National Jukebox chronology",
+     "url": "https://amykstillman.wordpress.com/2017/10/05/hawaiian-recordings-in-the-national-jukebox-a-chronological-view/"
+    },
+    {
+     "label": "Victor 17880 A and B, numerical discography",
+     "url": "https://www.78discography.com/vic17500.html"
     }
    ],
-   "basis": "Atlas source; specific relationship stated in historical account"
+   "basis": "Partial. Verify the take 3 matrix and session against the original ledger."
   }
  ],
  "makers": [
@@ -678,9 +726,9 @@
    "represented_year": 1913,
    "represented": "Camden · 11 Apr 1913",
    "recorded": "11 Apr 1913",
-   "performer": "Walter Kolomoku and Hawaiian Quintette",
+   "performer": "Hawaiian Quintette · individual credits pending",
    "instrument": "See original session description",
-   "note": "Walter Kolomoku plays steel guitar with the Hawaiian Quintette. Listen for a sliding pitch among the voices and plucked strings. The marker shows the recording city.",
+   "note": "The Hawaiian Quintette recorded Tomi Tomi in April 1913. The atlas attribution to Walter Kolomoku on steel guitar still needs confirmation from the session record.",
    "source": {
     "label": "Library of Congress • 133091",
     "url": "https://www.loc.gov/item/jukebox-133091/"
@@ -716,7 +764,7 @@
    "recorded": "11 Oct 1915",
    "performer": "Helen Louise and Frank Ferera",
    "instrument": "See original session description",
-   "note": "Helen Louise and Frank Ferera recorded this medley in New York. Waikiki is in the title. Compare takes 1 and 3 for changes in timing and phrasing.",
+   "note": "Helen Louise and Frank Ferera recorded this piece on October 11, 1915. Victor matrix 16633 documents take 1. The second excerpt in the atlas carries a provisional take number.",
    "source": {
     "label": "Library of Congress • 15111",
     "url": "https://www.loc.gov/item/jukebox-15111/"
@@ -727,14 +775,14 @@
   {
    "id": "archive-15113",
    "record": "15113",
-   "title": "On the beach at Waikiki · Take 3",
+   "title": "On the beach at Waikiki · reported take 3",
    "kind": "A",
    "represented_year": 1915,
    "represented": "New York · 11 Oct 1915",
-   "recorded": "11 Oct 1915",
+   "recorded": "Reported 11 Oct 1915 · session unconfirmed",
    "performer": "Helen Louise and Frank Ferera",
    "instrument": "See original session description",
-   "note": "Helen Louise and Frank Ferera recorded this medley in New York. Waikiki is in the title. Compare takes 1 and 3 for changes in timing and phrasing.",
+   "note": "The atlas identifies this as take 3 of the Louise and Ferera recording. The take number and session match remain unconfirmed.",
    "source": {
     "label": "Library of Congress • 15113",
     "url": "https://www.loc.gov/item/jukebox-15113/"

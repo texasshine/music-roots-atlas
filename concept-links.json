@@ -1,0 +1,259 @@
+{
+ "candidates": {
+  "atamo": [
+   "m3017",
+   "m5145"
+  ],
+  "calung": [
+   "m4920",
+   "m8402"
+  ],
+  "castanets": [
+   "m2420",
+   "m2423"
+  ],
+  "ching": [
+   "m2462",
+   "m6273"
+  ],
+  "cimta": [
+   "m4851",
+   "m6281"
+  ],
+  "clappers": [
+   "m2424",
+   "m2426"
+  ],
+  "cymbals": [
+   "m2451",
+   "m2471"
+  ],
+  "dibu dimbwa": [
+   "m2396",
+   "m3020"
+  ],
+  "drum set": [
+   "m5702",
+   "m5703"
+  ],
+  "duduk": [
+   "m3933",
+   "m6292"
+  ],
+  "dulcimer": [
+   "m3644",
+   "m3705"
+  ],
+  "gaita": [
+   "m3760",
+   "m4601"
+  ],
+  "gamelan": [
+   "m2805",
+   "m2806"
+  ],
+  "gubie": [
+   "m6974",
+   "m7079"
+  ],
+  "harp-guitar": [
+   "m3225",
+   "m3239"
+  ],
+  "kacapi": [
+   "m3658",
+   "m6036"
+  ],
+  "kara": [
+   "m2886",
+   "m3379"
+  ],
+  "kartal": [
+   "m2475",
+   "m6037"
+  ],
+  "komuz": [
+   "m3384",
+   "m6306"
+  ],
+  "kone": [
+   "m7041",
+   "m7058"
+  ],
+  "kundu": [
+   "m5470",
+   "m8358"
+  ],
+  "marimba": [
+   "m2937",
+   "m3079"
+  ],
+  "mechanical": [
+   "m4476",
+   "m4479"
+  ],
+  "mirlitons": [
+   "m2347",
+   "m2348"
+  ],
+  "ngombi": [
+   "m3296",
+   "m8336"
+  ],
+  "ngonfi": [
+   "m5656",
+   "m8400"
+  ],
+  "ngwomi": [
+   "m8330",
+   "m8401"
+  ],
+  "others": [
+   "m2355",
+   "m2988",
+   "m3555",
+   "m4309",
+   "m2270"
+  ],
+  "pianino": [
+   "m2292",
+   "m6705"
+  ],
+  "pututu": [
+   "m5326",
+   "m8409"
+  ],
+  "rabab": [
+   "m3198",
+   "m3429"
+  ],
+  "salamuri": [
+   "m4766",
+   "m5338"
+  ],
+  "shuvir": [
+   "m6338",
+   "m4657"
+  ],
+  "slentem": [
+   "m2976",
+   "m5504"
+  ],
+  "tajeraste": [
+   "m5367",
+   "m5368"
+  ],
+  "tamtam": [
+   "m2752",
+   "m4813"
+  ],
+  "tar": [
+   "m2760",
+   "m3471"
+  ],
+  "trutruka": [
+   "m4635",
+   "m8408"
+  ],
+  "washint": [
+   "m2419",
+   "m6809"
+  ],
+  "whip": [
+   "m2444",
+   "m8399"
+  ],
+  "zamr": [
+   "m4289",
+   "m6035"
+  ],
+  "zang": [
+   "m5639",
+   "m6364"
+  ],
+  "zeze": [
+   "m3721",
+   "m6833"
+  ]
+ },
+ "assignments": {
+  "dulcimer": {
+   "met501613": null,
+   "met501614": null,
+   "met505101": null,
+   "met501612": null,
+   "met502028": null,
+   "met504184": null,
+   "met504662": null,
+   "met504623": null,
+   "met504624": null,
+   "met500912": null,
+   "met501598": null,
+   "met505398": null,
+   "met503371": null,
+   "met503061": null,
+   "met692453": null,
+   "song3620": null,
+   "song2830": null,
+   "met504249": null
+  },
+  "rabab": {
+   "met500578": "m3198",
+   "met500716": null
+  },
+  "tar": {
+   "met501069": "m2760",
+   "met503994": "m2760",
+   "met500949": "m3471",
+   "met501073": "m2760",
+   "met501885": "m2760",
+   "met501925": "m2760",
+   "met502404": "m3471",
+   "met504838": "m3471",
+   "met502242": "m3471"
+  },
+  "ngombi": {
+   "met501160": "m3296",
+   "met504481": "m3296"
+  },
+  "kartal": {
+   "met505232": null,
+   "met505239": null
+  },
+  "ching": {
+   "met500833": "m2462"
+  },
+  "zeze": {
+   "met501047": "m3721"
+  },
+  "duduk": {
+   "met501056": "m3933",
+   "met501920": "m3933",
+   "duduk": "m6292"
+  },
+  "marimba": {
+   "met501282": "m3079",
+   "met502452": "m3079",
+   "song3221": null,
+   "song3048": null,
+   "song4407": null,
+   "song4408": null,
+   "met644524": "m3079",
+   "pacificmarimba": "m3079"
+  },
+  "calung": {
+   "met501378": "m4920"
+  },
+  "gaita": {
+   "met503472": null
+  },
+  "gamelan": {
+   "song3358": null,
+   "song3355": null,
+   "song3356": null,
+   "song1": null,
+   "song3353": null,
+   "gamelan": null
+  }
+ }
+}
