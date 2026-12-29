@@ -6,6 +6,8 @@ w=json.loads(P('world.json').read_text())
 aiatlas.validate(w)
 from evidence_gate import validate_bundle
 validate_bundle(w)
+from instrument_index import enrich
+enrich(w['records'],json.loads(P('evidence-metadata.json').read_text())['records'])
 audio={x.stem:data(x.read_bytes(),'audio/mpeg') for x in sorted(P('clips').glob('*.mp3'))}
 h=(e/'index.html').read_text().replace('{{TITLE}}',w['title']).replace('{{DESCRIPTION}}',w['description'])
 css=(e/'atlas.css').read_text()+''' audio{width:100%;height:36px;margin:7px 0} .listen{color:#85e8cf;font:600 11px system-ui;letter-spacing:1px;margin-top:12px} #jump{color:#90efcf;border:1px solid #385963;padding:9px;border-radius:12px;margin-top:8px;width:100%;font-size:13px} @media(max-width:720px){main #card{max-height:39dvh}}'''

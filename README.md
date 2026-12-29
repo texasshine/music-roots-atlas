@@ -1,12 +1,12 @@
-# Music Roots 008
-Open index.html for the atlas. For source builds, extract assets.zip here and create an audit directory. Use Python 3.10+ and Node 18+ from this directory.
+# Music Roots 010
+Open index.html for the atlas. For source builds extract assets.zip here and create an audit directory. The research tables are archived separately. Use Python 3.10+ and Node 18+ from this directory.
 
     python3 manifest.py
     python3 test_evidence.py
     python3 build_atlas.py
     node smoke_release.cjs
 
-For real browser tests install Playwright and Chromium and run python3 test_release.py with CHROMIUM_PATH set if necessary. Use a current browser. Edit the JSON sources directly, preserve IDs and update matching evidence. Do not run the legacy release_data.py generator. It overwrites reviewed data. Keep the audit package private pending rights and publication review.
+For real browser tests install Playwright and Chromium and run python3 test_release.py with CHROMIUM_PATH set if necessary. Use a current browser. Edit the JSON sources directly, preserve IDs and update matching evidence. Do not run the legacy release_data.py generator. It overwrites the reviewed data. Keep the audit package private pending rights and publication review.
 ## Evidence
 
 - [The Met Open Access](https://github.com/metmuseum/openaccess), CC0 object data. Distinct accession numbers can describe similar objects. Country or region anchors are approximate. The displayed date takes priority over the sorting year. Early, mid and late centuries use approximate anchors.
@@ -26,3 +26,11 @@ For real browser tests install Playwright and Chromium and run python3 test_rele
 ## Recording audit 008
 
 The standard build runs offline. To reproduce the source comparison, download the [pinned Global Jukebox CSV](https://github.com/theglobaljukebox/cantometrics/raw/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv) unchanged and run `python3 recording_audit.py /path/to/songs.csv` before regenerating the manifest and build. This refreshes the evidence, selected summaries and pair table. The script checks the Git blob ID first. The earlier audit_duplicates.py regenerates the historical 007 collision list only. See Music-Roots-Audit-008.md for interpretation. The full audit package remains separate from the public website.
+
+## Geography and rights 009
+
+See Music-Roots-Audit-009.md. The recording audit now writes audit/Recording-pairs-009.csv. Preserve the geography fields, raw catalogue attributions and streaming reviews when editing the metadata. The separate location ledger and before/after log are release snapshots.
+
+## Classification 010
+
+See Music-Roots-Audit-010.md. instrument_index.py derives explicit performance instruments and object subtypes at build time. Edit recognized_instruments in evidence-metadata.json together with the matching world tags. Shared-name assignments live in concept-links.json. Unresolved terms stay out of exact vocabulary matches. The new CSV files are snapshots of this audit.

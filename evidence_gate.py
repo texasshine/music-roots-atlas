@@ -1,6 +1,8 @@
 """Offline consistency checks for the Music Roots evidence bundle."""
 import json, hashlib
 from museum import label
+from instrument_index import validate_index
+from geography import check_location,DENIED
 from pathlib import Path
 
 def load(name):
@@ -22,6 +24,7 @@ def validate_bundle(world):
     song_ids=set()
     for key, row in rows.items():
         year = years[key]
+        validate_index(key,row,meta['records'][key],require)
         info = meta['records'][key]
         if info['source_type']=='met-object':
             credits = info['museum_credits']
@@ -39,7 +42,9 @@ def validate_bundle(world):
                 and item['display_name']==row['title'] and item['evidence']['sources']==row['sources']
                 and item['evidence']['status']==row['status']
                 and [item['geo']['longitude'],item['geo']['latitude']]==row['point'], 'Regenerate manifest for '+key)
+        check_location(key,info,row,item['geo'],require)
         if info['source_type']=='global-jukebox-song':
+            require(item['evidence'].get('streaming_review')==info.get('streaming_review'),'Export streaming mismatch '+key)
             from recording_audit import SOURCE, NOTES
             import re
             sid=info['source_id']
@@ -57,6 +62,7 @@ def validate_bundle(world):
                         and (not rec['duration'] or 'Listed duration '+rec['duration']+'.' in row['summary']), 'Recording display mismatch '+key)
             require(str(year)==str(info['source_year']), 'Field year mismatch '+key)
             require('catalog year documents use' not in row['summary'].lower(), 'Overstated date '+key)
+    require(not any(x['record'] in DENIED for x in graph['media']),'Restricted recording in player')
     for category in ('media','relationships','makers'):
         field = 'record' if category=='makers' else 'id'
         items = graph[category]
@@ -108,6 +114,13 @@ def validate_bundle(world):
             require(key in rows and (concept is None or concept in links['candidates'][name]), 'Invalid concept assignment '+key)
             labels=[i['name'] for i in meta['records'][key].get('recognized_instruments',[])] or rows[key]['tags'][:1]
             require(name in map(fold,labels), 'Name mismatch '+key)
+    for key,row in rows.items():
+        if row['layer'] not in ('Strings','Percussion','Winds','Brass & lip reeds','Keyboards','Electronic'):
+            continue
+        terms=[i['name'] for i in meta['records'][key].get('recognized_instruments',[])] or row['tags'][:1]
+        for name in map(fold,terms):
+            if name in links['candidates']:
+                require(key in links['assignments'].get(name,{}),'Missing ambiguity review '+key)
     clips={p.stem for p in Path('clips').glob('*.mp3')}
     require(clips=={x['record'] for x in graph['media'] if x['access']=='local'}, 'Unexpected or missing clips')
     require(len(load('catalogue'))==len(load('catalogue-identities')['concepts']), 'Catalogue size mismatch')

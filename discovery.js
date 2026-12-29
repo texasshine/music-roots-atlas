@@ -140,6 +140,8 @@ function connections(id=null){
  $('edgeKind').onchange=draw;draw();
 }
 function timeEvidence(r){
+ if(r.objectKind==='Depiction or document')return 'Depictions and documents'
+ if(r.objectKind)return 'Accessories, reproductions and toys'
  if(r.status==='Object date')return 'Objects'
  if(r.status==='Catalog year')return 'Catalogue years'
  if(['Performance record','Recorded','Musical use'].includes(r.status))return 'Performances & recordings'
@@ -147,7 +149,7 @@ function timeEvidence(r){
 }
 function simultaneous(){
  sameBase=until;
- modal('Simultaneous history','<p>Compare dated evidence worldwide near a selected year. The displayed year is an evidence anchor, not necessarily the beginning or end of a tradition.</p><div class="radio-inputs compare-inputs"><label>Year (negative = BCE)<input id="sameYear" class="input" type="number" min="-3700" max="2026" step="1"></label><label>Evidence window<select id="sameSpan"><option value="10">±10 years</option><option value="25">±25 years</option><option value="100">±100 years</option><option value="250">±250 years</option></select></label><label>Evidence type<select id="sameType"><option>All</option><option>Historical accounts & design</option><option>Objects</option><option>Performances & recordings</option><option>Catalogue years</option></select></label></div><p id="sameStatus" aria-live="polite"></p><button id="sameMap" class="primary">Map this time window</button><div id="sameRows"></div>');
+ modal('Simultaneous history','<p>Compare dated evidence worldwide near a selected year. The displayed year is an evidence anchor, not necessarily the beginning or end of a tradition.</p><div class="radio-inputs compare-inputs"><label>Year (negative = BCE)<input id="sameYear" class="input" type="number" min="-3700" max="2026" step="1"></label><label>Evidence window<select id="sameSpan"><option value="10">±10 years</option><option value="25">±25 years</option><option value="100">±100 years</option><option value="250">±250 years</option></select></label><label>Evidence type<select id="sameType"><option>All</option><option>Historical accounts & design</option><option>Objects</option><option>Depictions and documents</option><option>Accessories, reproductions and toys</option><option>Performances & recordings</option><option>Catalogue years</option></select></label></div><p id="sameStatus" aria-live="polite"></p><button id="sameMap" class="primary">Map this time window</button><div id="sameRows"></div>');
  $('sameYear').value=sameBase;$('sameSpan').value=sameSpan;$('sameType').value=sameType;
  let found=[];
  function quadrant(r){if(!r.p)return 'Unmapped';let [x,y]=r.p;if(x<-30)return y>=0?'Americas · north':'Americas · south';if(x>=-30&&x<60)return y>=30?'Europe / nearby western Asia':y>=0?'Africa / western Asia · north':'Africa / western Indian Ocean · south';return y>=0?'Asia / Pacific · north':'Indian Ocean / Pacific · south'}

@@ -8,7 +8,7 @@ for(const [clientWidth,clientHeight] of [[390,844],[844,390],[1366,800]]){
  function element(id=''){
   let str='',text='',val='';
   const e={
-   id,clientWidth,clientHeight,offsetHeight:200,offsetWidth:250,getContext:()=>ctx,style:{setProperty:noop},classList:{remove:noop,toggle:noop,add:noop},value:'',dataset:{},hidden:false,open:false,focus:noop,addEventListener:noop,setAttribute:noop,close(){this.open=false},showModal(){this.open=true},pause:noop,remove:noop,
+   id,clientWidth,clientHeight,offsetHeight:200,offsetWidth:250,getContext:()=>ctx,style:{setProperty:noop},classList:{remove:noop,toggle:noop,add:noop},value:'',children:[],dataset:{},hidden:false,open:false,focus:noop,addEventListener:noop,setAttribute:noop,close(){this.open=false},showModal(){this.open=true},pause:noop,remove:noop,
    get innerHTML(){return str},set innerHTML(s){str=String(s);parse(str)},get textContent(){return text},set textContent(s){text=String(s)},
    querySelector(q){if(q==='audio')return null;return element(q)},querySelectorAll(){return []},
    insertAdjacentHTML(_,s){parse(s);str+=s}
@@ -46,8 +46,23 @@ for(const [clientWidth,clientHeight] of [[390,844],[844,390],[1366,800]]){
  $('radioSearch').value='Cristofori';$('radioSearch').oninput();assert($('radioCount').textContent.startsWith('2 entries'));
  compareListening();$('compareA').value=0;$('compareB').value=1;$('compareA').onchange();
  assert($('compareResult').innerHTML.includes('Represented:'));
+ assert.equal(rows.filter(r=>timeEvidence(r)==='Depictions and documents').length,10);
+ assert.equal(rows.filter(r=>timeEvidence(r)==='Accessories, reproductions and toys').length,6);
+ assert.equal(rows.filter(r=>r.instruments).length,1173);
+ assert.equal(namesOf(record('song605')).join(','),'Banjo');
+ assert.equal(namesOf(record('song232'))[0],'Mbira');
+ assert(namesOf(record('song3605')).includes('Balafon'));
+ directory('Balafon');assert($('iline').innerHTML.includes('Song for a Rich Man'));
+ directory('Mbira');assert($('iline').innerHTML.includes('Mbira'));
+ directory('Accordion');$('evidence').selectedIndex=4;$('evidence').onchange();
+ assert($('iline').innerHTML.includes('daguerreotype'));
+ $('evidence').selectedIndex=2;$('evidence').onchange();assert(!$('iline').innerHTML.includes('daguerreotype'));
  catalogue('Tar');
  const conceptRows=(key,path)=>dictionary.find(x=>x.key===key&&x.path===path).records;
+ assert(conceptRows('marimba','Xylophones').some(r=>r.id==='song3221'));
+ assert(conceptRows('rabab','Lutes').some(r=>r.id==='met500716'));
+ assert(!dictionary.some(x=>x.key==='piano'&&x.records.some(r=>['song232','met501621','met501772','met504291'].includes(r.id))));
+ assert(!dictionary.some(x=>x.records.some(r=>r.id==='met504211')));
  assert.equal(conceptRows('tar','Drums').length,5);
  assert.equal(conceptRows('tar','Lutes').length,4);
  assert(conceptRows('tar','Lutes').every(x=>x.layer==='Strings'));

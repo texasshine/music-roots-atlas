@@ -79,8 +79,10 @@ def run(path):
             suffix+=' Archive reference '+x['archivalsource_id']+'.'
         if details(x)['duration']:
             suffix+=' Listed duration '+x['Duration']+'.'
-        row['summary']=base+suffix+(' '+NOTES[sid] if sid in NOTES else '')
-    with open('audit/Recording-pairs-008.csv','w',newline='',encoding='utf-8-sig') as f:
+        generated=base+suffix+(' '+NOTES[sid] if sid in NOTES else '')
+        if not row['summary'].startswith(generated):
+            row['summary']=generated
+    with open('audit/Recording-pairs-009.csv','w',newline='',encoding='utf-8-sig') as f:
         out=csv.writer(f)
         out.writerow('A B Trigger Title_A Title_B Reference_A Reference_B Duration_A Duration_B Performers_match Instruments_match Collector_match Notes_match Decision'.split())
         for (a,b),trigger in sorted(pairs.items()):

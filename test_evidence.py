@@ -30,6 +30,13 @@ with patch.object(gate,'load',cached):
     gate.validate_bundle(world)
     reject(cached('evidence-metadata')['records']['met503176']['museum_credits'][0],'role','Maker','Museum credit mismatch')
     entries=cached('evidence-metadata')['records']
+    reject(entries['song605']['recognized_instruments'][0],'name','Strings','Instrument index mismatch')
+    reject(entries['song232']['recognized_instruments'][0],'layer','Keyboards','Instrument index mismatch')
+    reject(entries['song4355'],'streaming_review','unverified','Streaming status mismatch')
+    reject(cached('discovery')['media'][0],'record','song30185','Restricted recording in player')
+    reject(entries['song2826']['geography'],'catalogue_point',[15.64,38.11],'Catalogue point mismatch')
+    reject(entries['met308943'],'source_culture','Peru','Attribution qualifier missing')
+    reject(next(x for x in world['records'] if x['id']=='song605'),'summary','Kentucky','Session conflict missing')
     reject(entries['song3095']['recording'],'audio_id','PENDING','Invalid audio reference')
     reject(entries['song3605']['recording'],'archive','T1636.4','Recording display mismatch')
     reject(entries['song2648']['recording'],'duration','0:01:46','Invalid duration')

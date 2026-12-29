@@ -41,6 +41,10 @@
     {
      "url": "https://www.metmuseum.org/essays/the-pipa",
      "label": "metmuseum.org · The pipa travels east"
+    },
+    {
+     "url": "https://www.metmuseum.org/essays/the-lute",
+     "label": "metmuseum.org · The oud reaches Iberia"
     }
    ],
    "basis": "Atlas source; specific relationship stated in historical account"
@@ -69,6 +73,10 @@
     {
      "url": "https://www.metmuseum.org/essays/the-lute",
      "label": "www.metmuseum.org · Lute"
+    },
+    {
+     "url": "https://www.stadt-fuessen.de/Kultur/Museen-und-Kunst/Museum-der-Stadt",
+     "label": "Füssen city museum · guild formation in 1562"
     }
    ],
    "basis": "Atlas source; specific relationship stated in historical account"
@@ -99,8 +107,8 @@
      "label": "www.metmuseum.org · Piano"
     },
     {
-     "label": "Met: Grand Piano materials",
-     "url": "https://archived.metmuseum.org/art/online-features/metkids/explore/501788/Bartolomeo-Cristofori-Grand-Piano"
+     "label": "The Met · Plucking and hammer actions",
+     "url": "https://www.metmuseum.org/perspectives/inventing-cristofori-piano"
     }
    ],
    "basis": "Atlas source; specific relationship stated in historical account"
@@ -293,7 +301,7 @@
    "claim": "UNESCO documents migration from Bahia to Rio and its influence on urban samba. No migration year is stated; 2008 is the Bahia tradition’s inscription year.",
    "sources": [
     {
-     "url": "https://ich.unesco.org/en/RL/samba-de-roda-of-the-reconcavo-of-bahia-00101",
+     "url": "https://ich.unesco.org/en/RL/samba-de-roda-of-reconcavo-of-bahia-00101",
      "label": "UNESCO · Samba moves to Rio"
     }
    ],
@@ -346,7 +354,7 @@
    "source": "edison",
    "target": "209656",
    "kind": "mechanical contrast",
-   "claim": "Compare Edison’s cylinder with the Victor disc catalogue listing for Vice-Admiral Quadrille. The catalogue lists multiple figures of the dance.",
+   "claim": "Compare the tinfoil cylinder with a later Victor disc. The quadrille appears in multiple figures. The exact session for this excerpt is open.",
    "sources": [
     {
      "label": "National Park Service · 1877 phonograph",
@@ -367,6 +375,10 @@
     {
      "label": "Victor Records, May 1914, dance catalogue",
      "url": "https://www.worldradiohistory.com/Archive-Early-Radio-Assorted/Victor-Records-1914-05.pdf#page=75"
+    },
+    {
+     "url": "https://adp-assets.library.ucsb.edu/BoligBlackLabelDiscography_12inch.pdf#page=41",
+     "label": "UCSB · Victor 12-inch discography, comparison only"
     }
    ],
    "basis": "Partial. Title and June 22, 1905 date corroborated. Match the exact excerpt to a matrix and figure before assigning a disc number."
@@ -419,6 +431,10 @@
     {
      "label": "Victor 17880 A and B, numerical discography",
      "url": "https://www.78discography.com/vic17500.html"
+    },
+    {
+     "url": "https://adp.library.ucsb.edu/index.php/mastertalent/detail/106996/Ferera_Frank",
+     "label": "UCSB · Victor matrix B-16633"
     }
    ],
    "basis": "Partial. Verify the take 3 matrix and session against the original ledger."
@@ -580,8 +596,8 @@
    "title": "Habanera",
    "kind": "A",
    "represented_year": 1903,
-   "represented": "New York · 1903-05-17",
-   "recorded": "1903-05-17",
+   "represented": "New York · reported 1903-05-17 · session unconfirmed",
+   "recorded": "Reported 1903-05-17 · session unconfirmed",
    "performer": "Zélie de Lussan",
    "instrument": "See original session description",
    "note": "Zélie de Lussan sings Bizet with piano accompaniment. A stage number becomes a voice-and-piano record.",
@@ -620,7 +636,7 @@
    "recorded": "1908-09-15",
    "performer": "Arthur Pryor’s Band",
    "instrument": "Band",
-   "note": "Arthur Pryor’s Band performs Justin Ring’s two-step. Compare the accents with the same band’s ragtime session two days later.",
+   "note": "Arthur Pryor’s Band recorded “Virginia Two-Step” on September 15, 1908. Compare the accents with “That Rag,” recorded two days later.",
    "source": {
     "url": "https://www.loc.gov/item/jukebox-126684/",
     "label": "Library of Congress · 126684"
@@ -631,7 +647,7 @@
   {
    "id": "archive-126696",
    "record": "126696",
-   "title": "Ragtime two-step",
+   "title": "That Rag · Ragtime Two-Step",
    "kind": "A",
    "represented_year": 1908,
    "represented": "Camden · 1908-09-17",
@@ -688,11 +704,11 @@
    "title": "Jupiter symphony",
    "kind": "A",
    "represented_year": 1915,
-   "represented": "Camden · 1915-01-27",
-   "recorded": "1915-01-27",
+   "represented": "Camden · reported 1915-01-27 · session unconfirmed",
+   "recorded": "Reported 1915-01-27 · session unconfirmed",
    "performer": "Walter B. Rogers (conductor)",
    "instrument": "See original session description",
-   "note": "Walter B. Rogers conducts an arrangement of Mozart by Theodore Moses Tobani. Listen for the full ensemble compressed into an early disc recording.",
+   "note": "The Victor catalogue credits Theodore Moses Tobani as arranger of this Mozart work. The excerpt has yet to be matched to a specific take.",
    "source": {
     "url": "https://www.loc.gov/item/jukebox-132887/",
     "label": "Library of Congress · 132887"
@@ -778,7 +794,7 @@
    "title": "On the beach at Waikiki · reported take 3",
    "kind": "A",
    "represented_year": 1915,
-   "represented": "New York · 11 Oct 1915",
+   "represented": "New York · reported 11 Oct 1915 · unconfirmed",
    "recorded": "Reported 11 Oct 1915 · session unconfirmed",
    "performer": "Helen Louise and Frank Ferera",
    "instrument": "See original session description",
@@ -796,11 +812,11 @@
    "title": "Vice-admiral quadrille",
    "kind": "A",
    "represented_year": 1905,
-   "represented": "Philadelphia · 1905-06-22",
-   "recorded": "1905-06-22",
+   "represented": "Philadelphia · reported 1905-06-22 · session unconfirmed",
+   "recorded": "Reported 1905-06-22 · session unconfirmed",
    "performer": "Victor Dance Orchestra",
    "instrument": "See original session description",
-   "note": "Victor Dance Orchestra records a quadrille by Carl Millöcker. Listen for the regular phrases that support group dancing.",
+   "note": "The atlas attributes this excerpt to the Victor Dance Orchestra. A discography also lists a 1904 performance of the first two figures. Which session and figures are heard here remains unresolved.",
    "source": {
     "url": "https://www.loc.gov/item/jukebox-209656/",
     "label": "Library of Congress · 209656"

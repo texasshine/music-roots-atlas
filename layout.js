@@ -1,8 +1,8 @@
 const families=['Strings','Winds','Brass & lip reeds','Percussion','Keyboards','Electronic']
 let collection=null
 function directory(start='',allowed=null){
- const all=rows.filter(r=>families.includes(r.layer)&&(!allowed||allowed.has(r.id)))
- modal('Instruments','<button class="quiet" id="az">A–Z catalogue · dates & connections →</button><div id="families"></div><input class="input" id="iname" type="search" placeholder="Try harpsichord, lute, trumpet…" aria-label="Instrument name"><select id="evidence" aria-label="Evidence type"><option>All evidence</option><option>History & design</option><option>Objects</option><option>Performances</option></select><button class="primary" id="mapList"></button><div id="iline"></div>')
+ const all=rows.filter(r=>(families.includes(r.layer)||r.layer==='Museum objects')&&(!allowed||allowed.has(r.id)))
+ modal('Instruments','<button class="quiet" id="az">A–Z catalogue · dates & connections →</button><div id="families"></div><input class="input" id="iname" type="search" placeholder="Try harpsichord, lute, trumpet…" aria-label="Instrument name"><select id="evidence" aria-label="Evidence type"><option>All evidence</option><option>History & design</option><option>Objects</option><option>Performances</option><option>Depictions and documents</option><option>Accessories, reproductions and toys</option></select><button class="primary" id="mapList"></button><div id="iline"></div>')
  let f='',result=[],limit=40
  $('az').onclick=()=>catalogue($('iname').value)
  $('iname').value=start
@@ -12,13 +12,13 @@ function directory(start='',allowed=null){
  function draw(){
   const q=normalize($('iname').value.trim()),k=$('evidence').selectedIndex,exact=q&&all.some(r=>namesOf(r).some(n=>fold(n)===q))
   result=all.filter(r=>{
-   const kind=r.status==='Object date'?2:['Performance record','Recorded','Musical use'].includes(r.status)?3:1
+   const kind=r.objectKind==='Depiction or document'?4:r.objectKind?5:r.status==='Object date'?2:['Performance record','Recorded','Musical use'].includes(r.status)?3:1
    const multi=r.status==='Performance record'
-   return (!k||kind===k)&&(!f||r.layer===f||(multi&&r.tags.includes(f)))&&(!q||(exact?namesOf(r).some(t=>normalize(t)===q):normalize(r.title+' '+r.tags[0]).split(/[^a-z0-9]+/).some((_,i,a)=>a.slice(i).join(' ').startsWith(q))))
+   return (!k||kind===k)&&(!f||r.layer===f||(multi&&r.instruments.some(i=>i.layer===f)))&&(!q||(exact?namesOf(r).some(t=>normalize(t)===q):normalize(r.title+' '+namesOf(r).join(' ')).split(/[^a-z0-9]+/).some((_,i,a)=>a.slice(i).join(' ').startsWith(q))))
   })
   for(let b of $('families').children)b.setAttribute('aria-pressed',b.textContent===(f||'All'))
   $('mapList').textContent='Map '+fmt(result.length)+' records →';$('mapList').disabled=!result.length
-  $('iline').innerHTML=result.slice(0,limit).map((r,i)=>'<button class="row" data-num="'+i+'"><span><small>'+esc(r.date+' · '+r.status)+'</small><strong>'+esc(r.title)+'</strong><small>'+esc(r.tags[0]+' · '+r.sources[0].label)+'</small></span></button>').join('')+(result.length>limit?'<button class="quiet" id="further">More records</button>':'')
+  $('iline').innerHTML=result.slice(0,limit).map((r,i)=>'<button class="row" data-num="'+i+'"><span><small>'+esc(r.date+' · '+evidenceLabel(r))+'</small><strong>'+esc(r.title)+'</strong><small>'+esc(namesOf(r).join(', ')+' · '+r.sources[0].label)+'</small></span></button>').join('')+(result.length>limit?'<button class="quiet" id="further">More records</button>':'')
   if($('further'))$('further').onclick=()=>{limit+=50;draw()}
  }
  function mapIt(i){
@@ -54,7 +54,7 @@ show=()=>{
  if(card.hidden){card.querySelector('audio')?.pause();render();return}
  originalShow()
  if(families.includes(selected.layer)){
-  const n=selected.tags[0]
+  const n=namesOf(selected)[0]
   const jump=$('jump')
   if(jump&&!tour)jump.remove()
   card.querySelector('.copy p').insertAdjacentHTML('afterend','<button id="trace" class="quiet">Trace '+esc(n)+' →</button>')
@@ -134,7 +134,8 @@ function timeline(){
 }
 
 const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim()
-const namesOf=r=>r.status==='Performance record'?[r.tags[0],...r.tags.slice(1,-3).filter((_,i)=>i%2===1)]:[r.tags[0]]
+const namesOf=r=>r.instruments?r.instruments.map(i=>i.name):[r.tags[0]]
+const evidenceLabel=r=>r.objectKind||r.status
 const story=r=>!['Performance record','Catalog year','Object date'].includes(r.status)
 const paths=[
  ['Oud','Lute','Pipa'],['Harpsichord','Piano'],['Tuba','Ophicleide','Trumpet'],['Tabla','Sitar','Sarod'],['Theremin','Synthesizer'],['Shamisen','Sanxian','Koto'],['Guitar','Steel guitar'],['Clarinet','Saxophone','Oboe','Flute'],['Violin','Viola','Cello','Double bass'],['Steelpan','Angklung','Marimba']
@@ -144,7 +145,8 @@ let dictionary
 function catalogue(start=''){
  if(!dictionary){
   const datesByName=new Map()
-  for(const r of rows.filter(r=>families.includes(r.layer)))for(const n of new Set(namesOf(r))){
+  for(const r of rows.filter(r=>families.includes(r.layer)||r.layer==='Museum objects'&&!r.objectKind))for(const n of new Set(namesOf(r))){
+   if(r.unresolvedTerm===n)continue
    const k=fold(n)
    if(!datesByName.has(k))datesByName.set(k,[])
    datesByName.get(k).push(r)
@@ -154,7 +156,7 @@ function catalogue(start=''){
    const key=fold(n)
    const ambiguous=Object.hasOwn(conceptLinks.candidates,key)
    const records=group==='Names'?(datesByName.get(key)||[]).filter(r=>!ambiguous||conceptLinks.assignments[key]?.[r.id]===id):[]
-   const family=/idiophone|membranophone|percussion/i.test(f)?'Percussion':/string|chordophone/i.test(f)?'Strings':/wind|aerophone/i.test(f)?'Winds':/brass/i.test(f)?'Brass':/keyboard/i.test(f)?'Keyboards':/electro/i.test(f)?'Electronic':'Other'
+   const family=/idiophone|membranophone|percussion|mirliton/i.test(f)?'Percussion':/string|chordophone/i.test(f)?'Strings':/wind|aerophone/i.test(f)?'Winds':/brass/i.test(f)?'Brass':/keyboard/i.test(f)?'Keyboards':/electro/i.test(f)?'Electronic':'Other'
    const url=id.startsWith('https:')?id:'https://vocabulary.mimo-international.com/'+(id[0]==='m'?'InstrumentsKeywords':'HornbostelAndSachs')+'/en/page/'+id.slice(1)
    return {n,key,alt,f,path,codes,url,type,group,family,ambiguous,records,stories:records.filter(story),search:fold([n,...alt,...codes].join(' '))}
   })
@@ -185,7 +187,7 @@ function catalogue(start=''){
    const lead=near.find(y=>y.stories.length)
    const connected=a.find(r=>edgeFor(r.id).length)
    const context=(!x.stories.length&&lead)?'<p>In the same museum category · '+esc(x.path)+'</p><button class="row" data-id="'+lead.stories[0].id+'"><span><small>'+esc(lead.n+' · '+lead.stories[0].date)+'</small>'+esc(lead.stories[0].summary)+'</span></button>':''
-   box.innerHTML=(a.length?'<button class="primary" data-go="'+esc(x.n)+'">Trace '+fmt(a.length)+(a.length===1?' record':' records')+' →</button>'+samples.map(r=>'<button class="row" data-id="'+esc(r.id)+'"><span><small>'+esc(r.status+' · '+r.date)+'</small><strong>'+esc(r.title)+'</strong>'+esc(r.summary)+'</span></button>').join(''):x.group==='Names'?(x.ambiguous?'<p>Shared name. No dated record has been assigned to this meaning yet.</p>':'<p>No dated match yet.</p>'):'')+
+   box.innerHTML=(a.length?'<button class="primary" data-go="'+esc(x.n)+'">Trace '+fmt(a.length)+(a.length===1?' record':' records')+' →</button>'+samples.map(r=>'<button class="row" data-id="'+esc(r.id)+'"><span><small>'+esc(evidenceLabel(r)+' · '+r.date)+'</small><strong>'+esc(r.title)+'</strong>'+esc(r.summary)+'</span></button>').join(''):x.group==='Names'?(x.ambiguous?'<p>Shared name. No dated record has been assigned to this meaning yet.</p>':'<p>No dated match yet.</p>'):'')+
     (pending.length?'<button class="quiet" data-unassigned="yes">Unclassified name matches · '+pending.length+'</button>':'')+
     context+(links.length?'<p>Compare instruments</p>'+links.filter(n=>n!==x.n).map(n=>'<button class="quiet" data-compare="'+esc(n)+'">'+esc(n)+'</button>').join(''):'')+
     (x.alt.length?'<p>Other labels · '+esc(x.alt.join(' · '))+'</p>':'')+(x.codes.length?'<p>'+esc(x.codes.join(' · '))+'</p>':'')+'<p><a target="_blank" rel="noopener noreferrer" href="'+esc(x.url)+'">'+({Supplement:'Wikipedia contributors',Atlas:'Atlas source',Classification:'Hornbostel–Sachs'}[x.type]||'MIMO')+' ↗</a></p>'

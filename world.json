@@ -1482,7 +1482,7 @@
     1
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 300–1000 CE. Materials: Ceramic, pigment. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 300–1000 CE. Materials: Ceramic, pigment. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -2213,7 +2213,7 @@
     2
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 8th–mid-16th century. Materials: Silver (hammered), gilt. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 8th–mid-16th century. Materials: Silver (hammered), gilt. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -2239,7 +2239,7 @@
     2
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 8th–mid-16th century. Materials: Silver (hammered), gilt. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 8th–mid-16th century. Materials: Silver (hammered), gilt. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -2265,7 +2265,7 @@
     2
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 8th–mid-16th century. Materials: Silver (hammered), gilt. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 8th–mid-16th century. Materials: Silver (hammered), gilt. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -2291,7 +2291,7 @@
     2
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 8th–mid-16th century. Materials: Silver (hammered), gilt. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 8th–mid-16th century. Materials: Silver (hammered), gilt. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -2317,7 +2317,7 @@
     2
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 8th–mid-16th century. Materials: Silver (hammered), gilt. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 8th–mid-16th century. Materials: Silver (hammered), gilt. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -3981,7 +3981,7 @@
     3
    ],
    "layer": "Brass & lip reeds",
-   "summary": "The Met dates this example to 11th–14th century. Materials: Ceramic. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 11th–14th century. Materials: Ceramic. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -5539,7 +5539,7 @@
     3
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to 15th–mid-16th century. Materials: Bronze (cast). This date refers to the surviving object.",
+   "summary": "The Met dates this example to 15th–mid-16th century. Materials: Bronze (cast). This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -5565,7 +5565,7 @@
     3
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to 15th–mid-16th century. Materials: Bronze (cast) (?). This date refers to the surviving object.",
+   "summary": "The Met dates this example to 15th–mid-16th century. Materials: Bronze (cast) (?). This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -5964,6 +5964,10 @@
     {
      "label": "Füssen · guild history",
      "url": "https://www.fuessen.de/en/culture/music-city/lutes-violins/"
+    },
+    {
+     "url": "https://www.stadt-fuessen.de/Kultur/Museen-und-Kunst/Museum-der-Stadt",
+     "label": "Füssen city museum · guild formation in 1562"
     }
    ]
   },
@@ -6538,7 +6542,7 @@
    ],
    "sources": [
     {
-     "url": "https://ich.unesco.org/en/RL/samba-de-roda-of-the-reconcavo-of-bahia-00101",
+     "url": "https://ich.unesco.org/en/RL/samba-de-roda-of-reconcavo-of-bahia-00101",
      "label": "UNESCO · Samba de roda"
     }
    ],
@@ -7260,13 +7264,15 @@
    "periods": [
     4
    ],
-   "layer": "Keyboards",
-   "summary": "The Met dates this example to ca. 1625. Maker: Veit Langenbucher. Maker: Samuel Bidermann. Materials: Ebony, gliding, brass, silver gilt, gilt brass, iron, various wood and metals, wire, parchment and leather. This date refers to the surviving object.",
+   "layer": "Museum objects",
+   "summary": "The Met dates this example to ca. 1625. Maker: Veit Langenbucher. Maker: Samuel Bidermann. Materials: Ebony, gliding, brass, silver gilt, gilt brass, iron, various wood and metals, wire, parchment and leather. This date refers to the surviving object. This clock contains both a pipe organ and a spinet.",
    "status": "Object date",
    "precision": "City reference point",
    "tags": [
-    "Spinet",
-    "Chordophone"
+    "Musical Clock",
+    "Chordophone",
+    "Organ",
+    "Spinet"
    ],
    "sources": [
     {
@@ -10933,6 +10939,10 @@
     {
      "label": "Bach Museum Leipzig",
      "url": "https://www.bachmuseumleipzig.de/de/bach-museum/300-jahre-bach-leipzig"
+    },
+    {
+     "url": "https://www.bachmuseumleipzig.de/de/bach-museum/bach-als-vorbild-kuriosa-der-bach-rezeption",
+     "label": "Bach Museum Leipzig · appointment in 1723"
     }
    ],
    "periods": [
@@ -11478,11 +11488,11 @@
     5
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to mid-18th century. Maker: John Simcock?. Materials: Mahogany, iron. This date refers to the surviving object.",
+   "summary": "The Met dates this example to mid-18th century. Maker: John Simcock?. Materials: Mahogany, iron. This date refers to the surviving object. The bell harp belongs to the plucked zithers.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Harp",
+    "Bell harp",
     "Chordophone-Zither-plucked"
    ],
    "sources": [
@@ -14129,12 +14139,12 @@
    "periods": [
     5
    ],
-   "layer": "Keyboards",
-   "summary": "The Met dates this example to 1783–89. Maker: Christian Claus. Materials: Wood and various materials. This date refers to the surviving object.",
+   "layer": "Strings",
+   "summary": "The Met dates this example to 1783–89. Maker: Christian Claus. Materials: Wood and various materials. This date refers to the surviving object. The keys operate a fretted English cittern. The word “Pianoforte” in the title describes a feature of this instrument.",
    "status": "Object date",
    "precision": "City reference point",
    "tags": [
-    "Piano",
+    "Cittern",
     "Chordophone-Lute-plucked-fretted"
    ],
    "sources": [
@@ -14233,12 +14243,12 @@
    "periods": [
     5
    ],
-   "layer": "Keyboards",
-   "summary": "The Met dates this example to ca. 1785. Maker: Christian Claus. Materials: Various woods, bone, ivory, brass. This date refers to the surviving object.",
+   "layer": "Strings",
+   "summary": "The Met dates this example to ca. 1785. Maker: Christian Claus. Materials: Various woods, bone, ivory, brass. This date refers to the surviving object. The keys operate a fretted English cittern. The word “Pianoforte” in the title describes a feature of this instrument.",
    "status": "Object date",
    "precision": "City reference point",
    "tags": [
-    "Piano",
+    "Cittern",
     "Chordophone-Lute-plucked-fretted"
    ],
    "sources": [
@@ -15286,7 +15296,7 @@
     5
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to late 18th–early 19th century. Maker: F J Lendel. Materials: pine, glass, bone, brass, leather, felt. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 18th–early 19th century. Maker: F J Lendel. Materials: pine, glass, bone, brass, leather, felt. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -15962,11 +15972,11 @@
     6
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to ca. 1800. Maker: Edward Light. Materials: wood, metal, mother-of-pearl, ivory. This date refers to the surviving object.",
+   "summary": "The Met dates this example to ca. 1800. Maker: Edward Light. Materials: wood, metal, mother-of-pearl, ivory. This date refers to the surviving object. The museum classifies this harp guitar as a fretted, plucked lute.",
    "status": "Object date",
    "precision": "City reference point",
    "tags": [
-    "Harp",
+    "Harp guitar",
     "Chordophone-Lute-plucked-fretted"
    ],
    "sources": [
@@ -16014,11 +16024,11 @@
     6
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to ca. 1800. Maker: Edward Light. Materials: wood, various materials. This date refers to the surviving object.",
+   "summary": "The Met dates this example to ca. 1800. Maker: Edward Light. Materials: wood, various materials. This date refers to the surviving object. The museum places this instrument among fretted, plucked lutes.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Harp",
+    "Harp lute",
     "Chordophone-Lute-plucked-fretted"
    ],
    "sources": [
@@ -16144,11 +16154,11 @@
     6
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to ca. 1800. Maker: Levien. Materials: Wood, ebony, ivory, brass, pearl. This date refers to the surviving object.",
+   "summary": "The Met dates this example to ca. 1800. Maker: Levien. Materials: Wood, ebony, ivory, brass, pearl. This date refers to the surviving object. The museum classifies this harp guitar as a fretted, plucked lute.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Harp",
+    "Harp guitar",
     "Chordophone-Lute-plucked-fretted"
    ],
    "sources": [
@@ -17053,12 +17063,12 @@
    "periods": [
     6
    ],
-   "layer": "Keyboards",
-   "summary": "The Met dates this example to ca. 1800. Materials: Wood, various materials. This date refers to the surviving object.",
+   "layer": "Winds",
+   "summary": "The Met dates this example to ca. 1800. Materials: Wood, various materials. This date refers to the surviving object. A rotating barrel controls the notes mechanically.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Organ",
+    "Barrel organ",
     "Aerophone-Automatic"
    ],
    "sources": [
@@ -17315,9 +17325,9 @@
    "date": "Ireland · 19th century",
    "precision": "Regional reference point",
    "status": "Object date",
-   "summary": "The Met dates this example to 19th century. Materials: Wood, various materials. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Wood, various materials. This date refers to the surviving object. The museum classifies this example as a plucked lyre.",
    "tags": [
-    "Harp",
+    "Lyre",
     "Chordophone-Lyre-plucked"
    ],
    "sources": [
@@ -17419,7 +17429,7 @@
    "date": "Republic of the Philippines · 19th century",
    "precision": "Regional reference point",
    "status": "Object date",
-   "summary": "The Met dates this example to 19th century. Materials: Shell (triton tritonis). This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Shell (triton tritonis). This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "tags": [
     "Trumpet",
     "Aerophone-Lip Vibrated"
@@ -18855,7 +18865,7 @@
     6
    ],
    "layer": "Brass & lip reeds",
-   "summary": "The Met dates this example to 19th–mid-20th century. Artist: Mundari artist (?). Materials: Horn, leather, metal. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th–mid-20th century. Artist: Mundari artist (?). Materials: Horn, leather, metal. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -18881,7 +18891,7 @@
     6
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to 19th–20th century. Artist: Oyo-Yoruba or Ketu-Yoruba artist. Materials: Wood. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th–20th century. Artist: Oyo-Yoruba or Ketu-Yoruba artist. Materials: Wood. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -19505,7 +19515,7 @@
     6
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to 19th century or earlier. Materials: Bronze. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century or earlier. Materials: Bronze. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -28813,11 +28823,11 @@
     6
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to 19th century. Materials: Wood. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Wood. This date refers to the surviving object. The museum classifies this wind-sounded instrument as a zither.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Harp",
+    "Aeolian harp",
     "Chordophone-Zither-blown"
    ],
    "sources": [
@@ -29047,11 +29057,11 @@
     6
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to 19th century. Maker: J. F. Salomon. Materials: Wood, ebony, ivory, metal, mother of pearl. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Maker: J. F. Salomon. Materials: Wood, ebony, ivory, metal, mother of pearl. This date refers to the surviving object. The compound name is preserved. The exact catalogue concept remains open.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Harp",
+    "Harp lyre",
     "Chordophone"
    ],
    "sources": [
@@ -29073,11 +29083,11 @@
     6
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to 19th century. Materials: wood, various materials. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: wood, various materials. This date refers to the surviving object. The museum classifies this harp guitar as a fretted, plucked lute.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Harp",
+    "Harp guitar",
     "Chordophone-Lute-plucked-fretted"
    ],
    "sources": [
@@ -29099,11 +29109,11 @@
     6
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to 19th century. Maker: Pfeiffer & Brimmeyr. Materials: Wood, various materials. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Maker: Pfeiffer & Brimmeyr. Materials: Wood, various materials. This date refers to the surviving object. The compound name is preserved. The exact catalogue concept remains open.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Harp",
+    "Harp lyre",
     "Chordophone"
    ],
    "sources": [
@@ -30425,7 +30435,7 @@
     6
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to 19th century. Materials: Wood, hide, rope. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Wood, hide, rope. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -32427,7 +32437,7 @@
     6
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to 19th century. Materials: Wood, paint, sinew, pebbles. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Wood, paint, sinew, pebbles. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -32713,11 +32723,11 @@
     6
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to 19th century. Materials: Wood, metal. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Wood, metal. This date refers to the surviving object. The bell harp belongs to the plucked zithers.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Harp",
+    "Bell harp",
     "Chordophone-Zither-plucked"
    ],
    "sources": [
@@ -33493,7 +33503,7 @@
     6
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to 19th century. Maker: Possibly by Toro/Nyoro. Materials: Wood, skin, twine. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Maker: Possibly by Toro/Nyoro. Materials: Wood, skin, twine. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -34013,7 +34023,7 @@
     6
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 19th century. Materials: Bone, asphaltum (pitch). This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Bone, asphaltum (pitch). This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -34065,7 +34075,7 @@
     6
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 19th century. Materials: Bone (bird). This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Bone (bird). This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -34091,7 +34101,7 @@
     6
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 19th century. Materials: Bone (bird). This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Bone (bird). This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -34117,7 +34127,7 @@
     6
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 19th century. Materials: Bone (bird). This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Bone (bird). This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -34143,7 +34153,7 @@
     6
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 19th century. Materials: Bone, asphaltum. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Bone, asphaltum. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -34169,7 +34179,7 @@
     6
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 19th century. Materials: Bone (bird), asphaltum. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Bone (bird), asphaltum. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -34195,7 +34205,7 @@
     6
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 19th century. Materials: Bone (bird). This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Bone (bird). This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -34221,7 +34231,7 @@
     6
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 19th century. Materials: Bone (bird), asphaltum. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Bone (bird), asphaltum. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -34247,7 +34257,7 @@
     6
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 19th century. Materials: Bone (bird), asphaltum. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Bone (bird), asphaltum. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -36587,7 +36597,7 @@
     6
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to 19th century. Materials: Clay. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Clay. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -39447,7 +39457,7 @@
     6
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to 19th century. Materials: Wood, hide, pebble, polychrome. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Wood, hide, pebble, polychrome. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -40643,7 +40653,7 @@
     6
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to 19th century. Materials: Wood. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 19th century. Materials: Wood. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -46179,11 +46189,11 @@
     6
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to ca. 1815. Maker: Edward Light. Materials: Wood, lacquered and gilded. This date refers to the surviving object.",
+   "summary": "The Met dates this example to ca. 1815. Maker: Edward Light. Materials: Wood, lacquered and gilded. This date refers to the surviving object. The museum places this instrument among fretted, plucked lutes.",
    "status": "Object date",
    "precision": "City reference point",
    "tags": [
-    "Harp",
+    "Harp lute",
     "Chordophone-Lute-plucked-fretted"
    ],
    "sources": [
@@ -48336,11 +48346,11 @@
     6
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to 1827. Maker: Joseph Laurent Mast. Materials: Spruce, maple, iron, nickel silver. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 1827. Maker: Joseph Laurent Mast. Materials: Spruce, maple, iron, nickel silver. This date refers to the surviving object. The museum classifies this harp guitar as a fretted, plucked lute.",
    "status": "Object date",
    "precision": "City reference point",
    "tags": [
-    "Harp",
+    "Harp guitar",
     "Chordophone-Lute-plucked-fretted"
    ],
    "sources": [
@@ -48725,12 +48735,12 @@
    "periods": [
     6
    ],
-   "layer": "Keyboards",
-   "summary": "The Met dates this example to ca. 1830. Materials: Wood, various materials. This date refers to the surviving object.",
+   "layer": "Winds",
+   "summary": "The Met dates this example to ca. 1830. Materials: Wood, various materials. This date refers to the surviving object. A rotating barrel controls the notes mechanically.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Organ",
+    "Barrel organ",
     "Aerophone-Automatic"
    ],
    "sources": [
@@ -49272,11 +49282,11 @@
     6
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to after 1831. Maker: Emilius N. Scherr. Materials: Wood, ivory, metal. This date refers to the surviving object.",
+   "summary": "The Met dates this example to after 1831. Maker: Emilius N. Scherr. Materials: Wood, ivory, metal. This date refers to the surviving object. The museum classifies this harp guitar as a fretted, plucked lute.",
    "status": "Object date",
    "precision": "City reference point",
    "tags": [
-    "Harp",
+    "Harp guitar",
     "Chordophone-Lute-plucked-fretted"
    ],
    "sources": [
@@ -49402,11 +49412,11 @@
     6
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to after 1831. Maker: Emilius N. Scherr. Materials: Wood, metal. This date refers to the surviving object.",
+   "summary": "The Met dates this example to after 1831. Maker: Emilius N. Scherr. Materials: Wood, metal. This date refers to the surviving object. The museum classifies this harp guitar as a fretted, plucked lute.",
    "status": "Object date",
    "precision": "City reference point",
    "tags": [
-    "Harp",
+    "Harp guitar",
     "Chordophone-Lute-plucked-fretted"
    ],
    "sources": [
@@ -49922,11 +49932,11 @@
     6
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to mid-19th century. Materials: Wood, metal. This date refers to the surviving object.",
+   "summary": "The Met dates this example to mid-19th century. Materials: Wood, metal. This date refers to the surviving object. The compound name is preserved. The exact catalogue concept remains open.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Harp",
+    "Harp lyre",
     "Chordophone-Lute-plucked-fretted"
    ],
    "sources": [
@@ -50938,12 +50948,12 @@
    "periods": [
     6
    ],
-   "layer": "Keyboards",
-   "summary": "The Met dates this example to 1839. Maker: Ignaz Bruder. Materials: Wood, various materials. This date refers to the surviving object.",
+   "layer": "Winds",
+   "summary": "The Met dates this example to 1839. Maker: Ignaz Bruder. Materials: Wood, various materials. This date refers to the surviving object. A rotating barrel controls the notes mechanically.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Organ",
+    "Barrel organ",
     "Aerophone-Automatic"
    ],
    "sources": [
@@ -57649,7 +57659,7 @@
     7
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to late 19th–early 20th century. Materials: Wood, lime. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th–early 20th century. Materials: Wood, lime. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -57831,7 +57841,7 @@
     7
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to late 19th–early 20th century. Materials: Wood, paint, reptile skin. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th–early 20th century. Materials: Wood, paint, reptile skin. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -57883,7 +57893,7 @@
     7
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to late 19th–early 20th century. Materials: Wood, paint. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th–early 20th century. Materials: Wood, paint. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -59521,11 +59531,11 @@
     7
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to late 19th century. Materials: Water buffalo horn. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th century. Materials: Water buffalo horn. This date refers to the surviving object. A vibrating reed on the side of this horn produces its sound.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Horn",
+    "Reed horn",
     "Aerophone-Free Reed"
    ],
    "sources": [
@@ -59547,11 +59557,11 @@
     7
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to late 19th century. Materials: Horn?. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th century. Materials: Horn?. This date refers to the surviving object. A vibrating reed on the side of this horn produces its sound.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Horn",
+    "Reed horn",
     "Aerophone-Free Reed"
    ],
    "sources": [
@@ -61471,7 +61481,7 @@
     7
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to late 19th century. Materials: Wood; skin or parchment. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th century. Materials: Wood; skin or parchment. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -62641,7 +62651,7 @@
     7
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to late 19th century. Materials: Wood. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th century. Materials: Wood. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -64045,7 +64055,7 @@
     7
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to late 19th century. Materials: wood, hide, paint. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th century. Materials: wood, hide, paint. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -64461,7 +64471,7 @@
     7
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to late 19th century. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th century. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -64825,7 +64835,7 @@
     7
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to late 19th century. Materials: wood, lizard skin. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th century. Materials: wood, lizard skin. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -67581,7 +67591,7 @@
     7
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to late 19th century. Materials: Pottery, skin. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th century. Materials: Pottery, skin. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -69869,11 +69879,11 @@
     7
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to late 19th century. Materials: Wood, iron, gut strings. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th century. Materials: Wood, iron, gut strings. This date refers to the surviving object. The museum classifies this wind-sounded instrument as a zither.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Harp",
+    "Aeolian harp",
     "Chordophone-Zither-blown"
    ],
    "sources": [
@@ -71923,7 +71933,7 @@
     7
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to late 19th century. Materials: Bone (bird), asphaltum. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th century. Materials: Bone (bird), asphaltum. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -73015,7 +73025,7 @@
     7
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to late 19th century. Materials: Wicker, ribbon reed. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th century. Materials: Wicker, ribbon reed. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -76811,11 +76821,11 @@
     7
    ],
    "layer": "Keyboards",
-   "summary": "The Met dates this example to ca. 1870–96. Maker: J. B. Cramer & Co. Materials: Wood, various materials. This date refers to the surviving object.",
+   "summary": "The Met dates this example to ca. 1870–96. Maker: J. B. Cramer & Co. Materials: Wood, various materials. This date refers to the surviving object. A piano action strikes metal tongues. The keyboard controls the action, while the metal produces the sound.",
    "status": "Object date",
    "precision": "City reference point",
    "tags": [
-    "Piano",
+    "Metallophone",
     "Idiophone-Struck-bar-metal"
    ],
    "sources": [
@@ -78995,7 +79005,7 @@
     7
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to late 19th–early 20th century. Materials: Bone, cowrie shell, string. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th–early 20th century. Materials: Bone, cowrie shell, string. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -82250,7 +82260,7 @@
     7
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to before 1889. Materials: clay. This date refers to the surviving object.",
+   "summary": "The Met dates this example to before 1889. Materials: clay. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -83030,11 +83040,11 @@
     7
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to ca. 1890. Manufacturer: Theodore Berteling & Co. Materials: Silver. This date refers to the surviving object.",
+   "summary": "The Met dates this example to ca. 1890. Manufacturer: Theodore Berteling & Co. Materials: Silver. This date refers to the surviving object. The museum title and the panpipe classification conflict. The instrument type needs review.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Flute",
+    "Transverse flute",
     "Aerophone-Blow Hole-panpipe"
    ],
    "sources": [
@@ -84226,7 +84236,7 @@
     8
    ],
    "layer": "Brass & lip reeds",
-   "summary": "The Met dates this example to late 19th–early 20th century. Materials: Wood, nassa shells, hair, resin, fiber. This date refers to the surviving object.",
+   "summary": "The Met dates this example to late 19th–early 20th century. Materials: Wood, nassa shells, hair, resin, fiber. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -84382,11 +84392,11 @@
     8
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to ca. 1900. Maker: A. Shattinger. Materials: Wood, metal. This date refers to the surviving object.",
+   "summary": "The Met dates this example to ca. 1900. Maker: A. Shattinger. Materials: Wood, metal. This date refers to the surviving object. The museum classifies the Harp Celeste as a plucked zither.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Harp",
+    "Zither",
     "Chordophone-Zither-plucked"
    ],
    "sources": [
@@ -87658,7 +87668,7 @@
     8
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to 20th century. Materials: Wood, hide. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 20th century. Materials: Wood, hide. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -88178,7 +88188,7 @@
     8
    ],
    "layer": "Winds",
-   "summary": "The Met dates this example to early 20th century. Maker: Hausa people?. Materials: Wood, leather, metal, fabric. This date refers to the surviving object.",
+   "summary": "The Met dates this example to early 20th century. Maker: Hausa people?. Materials: Wood, leather, metal, fabric. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -88828,7 +88838,7 @@
     8
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to early 20th century. Materials: Wood, hide, fiber. This date refers to the surviving object.",
+   "summary": "The Met dates this example to early 20th century. Materials: Wood, hide, fiber. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -88880,7 +88890,7 @@
     8
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to 20th century. Materials: Iron. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 20th century. Materials: Iron. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -89114,7 +89124,7 @@
     8
    ],
    "layer": "Percussion",
-   "summary": "The Met dates this example to 20th century. Materials: Bronze. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 20th century. Materials: Bronze. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -89296,7 +89306,7 @@
     8
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to early 20th Century. Materials: Wood, hide, wire, rope. This date refers to the surviving object.",
+   "summary": "The Met dates this example to early 20th Century. Materials: Wood, hide, wire, rope. This date refers to the surviving object. The museum catalogue marks part of its cultural or regional attribution as uncertain.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
@@ -90310,11 +90320,11 @@
     8
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to early 20th century. Maker: A. F. Kochendorfer. Materials: Wood, wire. This date refers to the surviving object.",
+   "summary": "The Met dates this example to early 20th century. Maker: A. F. Kochendorfer. Materials: Wood, wire. This date refers to the surviving object. The museum classifies this instrument as a zither.",
    "status": "Object date",
    "precision": "City reference point",
    "tags": [
-    "Harp",
+    "Harp-zither",
     "Chordophone-Zither"
    ],
    "sources": [
@@ -92256,7 +92266,7 @@
     -74.0060152,
     40.7127281
    ],
-   "date": "New York · 1903-05-17",
+   "date": "New York · reported 1903-05-17 · session unconfirmed",
    "precision": "Recording city",
    "status": "Recorded",
    "summary": "Zélie de Lussan sings Bizet with piano accompaniment. A stage number becomes a voice-and-piano record.",
@@ -92271,6 +92281,10 @@
     {
      "url": "https://www.loc.gov/item/jukebox-117558/",
      "label": "Library of Congress · 117558"
+    },
+    {
+     "url": "https://adp-assets.library.ucsb.edu/AmericanCelebrityRecordings.pdf#page=74",
+     "label": "UCSB · American Celebrity Recordings"
     }
    ],
    "periods": [
@@ -92363,10 +92377,10 @@
     -75.1635262,
     39.9527237
    ],
-   "date": "Philadelphia · 1905-06-22",
+   "date": "Philadelphia · reported 1905-06-22 · session unconfirmed",
    "precision": "Recording city",
    "status": "Recorded",
-   "summary": "Victor Dance Orchestra records a quadrille by Carl Millöcker. Listen for the regular phrases that support group dancing.",
+   "summary": "The atlas attributes this excerpt to the Victor Dance Orchestra. A discography also lists a 1904 performance of the first two figures. Which session and figures are heard here remains unresolved.",
    "tags": [
     "dance",
     "Victor",
@@ -92376,6 +92390,10 @@
     {
      "url": "https://www.loc.gov/item/jukebox-209656/",
      "label": "Library of Congress · 209656"
+    },
+    {
+     "url": "https://adp-assets.library.ucsb.edu/BoligBlackLabelDiscography_12inch.pdf#page=41",
+     "label": "UCSB · Victor 12-inch discography, comparison only"
     }
    ],
    "periods": [
@@ -92497,7 +92515,7 @@
    "date": "Camden · 1908-09-15",
    "precision": "Recording city",
    "status": "Recorded",
-   "summary": "Arthur Pryor’s Band performs Justin Ring’s two-step. Compare the accents with the same band’s ragtime session two days later.",
+   "summary": "Arthur Pryor’s Band recorded “Virginia Two-Step” on September 15, 1908. Compare the accents with “That Rag,” recorded two days later.",
    "tags": [
     "ragtime",
     "Victor",
@@ -92511,6 +92529,10 @@
     {
      "label": "Library of Congress · alternate record",
      "url": "https://www.loc.gov/item/jukebox-126684/?embed=resources"
+    },
+    {
+     "url": "https://www.78discography.com/vic16000.html",
+     "label": "Victor 16003 · B6411 take 2"
     }
    ],
    "periods": [
@@ -92519,7 +92541,7 @@
   },
   {
    "id": "126696",
-   "title": "Ragtime two-step",
+   "title": "That Rag · Ragtime Two-Step",
    "layer": "Recordings",
    "point": [
     -75.1198911,
@@ -92538,6 +92560,10 @@
     {
      "url": "https://www.loc.gov/item/jukebox-126696/",
      "label": "Library of Congress · 126696"
+    },
+    {
+     "url": "https://adp-assets.library.ucsb.edu/RagtimeOnRecord-5th-edition.pdf#page=518",
+     "label": "UCSB · Ragtime on Record"
     }
    ],
    "periods": [
@@ -92730,6 +92756,10 @@
     {
      "url": "https://www.loc.gov/item/jukebox-128743/",
      "label": "Library of Congress · 128743"
+    },
+    {
+     "url": "https://adp-assets.library.ucsb.edu/RagtimeOnRecord-5th-edition.pdf#page=357",
+     "label": "UCSB · Ragtime on Record"
     }
    ],
    "periods": [
@@ -93051,6 +93081,10 @@
     {
      "label": "Library of Congress • 133091",
      "url": "https://www.loc.gov/item/jukebox-133091/"
+    },
+    {
+     "url": "https://amykstillman.wordpress.com/2017/10/05/hawaiian-recordings-in-the-national-jukebox-a-chronological-view/",
+     "label": "Amy K. Stillman · National Jukebox chronology"
     }
    ]
   },
@@ -93075,6 +93109,10 @@
     {
      "url": "https://www.loc.gov/item/jukebox-133016/",
      "label": "Library of Congress · 133016"
+    },
+    {
+     "url": "https://www.loc.gov/collections/national-jukebox/about-this-collection/jukebox-day-by-day/?date=april+01",
+     "label": "Library of Congress · April 1 sessions"
     }
    ],
    "periods": [
@@ -93451,6 +93489,14 @@
     {
      "label": "Library of Congress · resource",
      "url": "https://www.loc.gov/resource/jukebox-15050.0/?st=text"
+    },
+    {
+     "url": "https://www.78discography.com/vic17500.html",
+     "label": "Victor 17880 · published matrix and take listing"
+    },
+    {
+     "url": "https://amykstillman.wordpress.com/2017/10/05/hawaiian-recordings-in-the-national-jukebox-a-chronological-view/",
+     "label": "Amy K. Stillman · National Jukebox chronology"
     }
    ]
   },
@@ -93480,13 +93526,25 @@
     {
      "label": "Library of Congress • 15111",
      "url": "https://www.loc.gov/item/jukebox-15111/"
+    },
+    {
+     "url": "https://www.78discography.com/vic17500.html",
+     "label": "Victor 17880 · published matrix and take listing"
+    },
+    {
+     "url": "https://amykstillman.wordpress.com/2017/10/05/hawaiian-recordings-in-the-national-jukebox-a-chronological-view/",
+     "label": "Amy K. Stillman · National Jukebox chronology"
+    },
+    {
+     "url": "https://adp.library.ucsb.edu/index.php/mastertalent/detail/106996/Ferera_Frank",
+     "label": "UCSB · Victor matrix B-16633"
     }
    ]
   },
   {
    "id": "15113",
    "title": "On the beach at Waikiki · reported take 3",
-   "date": "New York · 11 Oct 1915",
+   "date": "New York · reported 11 Oct 1915 · unconfirmed",
    "periods": [
     8
    ],
@@ -93520,10 +93578,10 @@
     -75.1198911,
     39.9448402
    ],
-   "date": "Camden · 1915-01-27",
+   "date": "Camden · reported 1915-01-27 · session unconfirmed",
    "precision": "Recording city",
    "status": "Recorded",
-   "summary": "Walter B. Rogers conducts an arrangement of Mozart by Theodore Moses Tobani. Listen for the full ensemble compressed into an early disc recording.",
+   "summary": "The Victor catalogue credits Theodore Moses Tobani as arranger of this Mozart work. The excerpt has yet to be matched to a specific take.",
    "tags": [
     "orchestra",
     "Victor",
@@ -93533,6 +93591,10 @@
     {
      "url": "https://www.loc.gov/item/jukebox-132887/",
      "label": "Library of Congress · 132887"
+    },
+    {
+     "url": "https://adp.library.ucsb.edu/index.php/matrix/detail/200013178/B-13669-Jupiter_symphony",
+     "label": "UCSB · Jupiter symphony, comparison only"
     }
    ],
    "periods": [
@@ -93655,11 +93717,11 @@
     8
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to ca. 1915. Maker: Luigi Mozzani. Materials: Maple, spruce, ebony, metal. This date refers to the surviving object.",
+   "summary": "The Met dates this example to ca. 1915. Maker: Luigi Mozzani. Materials: Maple, spruce, ebony, metal. This date refers to the surviving object. The museum classifies this harp guitar as a fretted, plucked lute.",
    "status": "Object date",
    "precision": "City reference point",
    "tags": [
-    "Harp",
+    "Harp guitar",
     "Chordophone-Lute-plucked-fretted"
    ],
    "sources": [
@@ -93837,11 +93899,11 @@
     8
    ],
    "layer": "Strings",
-   "summary": "The Met dates this example to 1917. Maker: Gibson Mandolin-Guitar Manufacturing Co., Ltd. Materials: Spruce, maple, mahogany, ivoroid, mother-of-pearl, nickel silver. This date refers to the surviving object.",
+   "summary": "The Met dates this example to 1917. Maker: Gibson Mandolin-Guitar Manufacturing Co., Ltd. Materials: Spruce, maple, mahogany, ivoroid, mother-of-pearl, nickel silver. This date refers to the surviving object. The museum classifies this harp guitar as a fretted, plucked lute.",
    "status": "Object date",
    "precision": "City reference point",
    "tags": [
-    "Harp",
+    "Harp guitar",
     "Chordophone-Lute-plucked-fretted"
    ],
    "sources": [
@@ -94628,7 +94690,7 @@
   {
    "id": "song605",
    "title": "Country Blues",
-   "date": "West Norton Virginia [Recorded at Kentucky] · catalogue year 1928",
+   "date": "Country Blues · catalogue year 1928 · session disputed",
    "point": [
     -80.0,
     38.9
@@ -94637,12 +94699,10 @@
     9
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Male Voice, Guitar, Banjo for this performance. The catalogue gives the recording location as Kentucky.",
+   "summary": "The Global Jukebox lists Dock Boggs on vocals and banjo, gives Kentucky as the recording place and lists 1928. The Brunswick discography dates his recording of this title to March 10, 1927 in New York City. The exact archive copy remains unconfirmed.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session disputed",
    "tags": [
-    "Guitar",
-    "Strings",
     "Banjo",
     "North America",
     "Appalachia",
@@ -94652,6 +94712,10 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv",
      "label": "Global Jukebox · song_id 605"
+    },
+    {
+     "url": "https://adp.library.ucsb.edu/index.php/matrix/refer/2000223276",
+     "label": "UCSB · Brunswick matrices E21795 and E21796"
     }
    ]
   },
@@ -95128,7 +95192,7 @@
   {
    "id": "song3617",
    "title": "Pay Day at Coal Creek",
-   "date": "Woodbine Kentucky [Recorded at Hamilton Ohio] · catalogue year 1930",
+   "date": "Woodbine Kentucky · catalogue year 1930",
    "point": [
     -84.1,
     36.9
@@ -95137,9 +95201,9 @@
     9
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Male Voice, Banjo for this performance. The catalogue gives the recording location as Hamilton Ohio.",
+   "summary": "The Global Jukebox lists Male Voice, Banjo for this performance. The catalogue reports a recording in Hamilton Ohio.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Banjo",
     "North America",
@@ -95208,7 +95272,7 @@
   {
    "id": "song9441",
    "title": "Farmerska Kolomyjka",
-   "date": "Kiev Ukraine [Recorded at Canada] · catalogue year 1931",
+   "date": "Kiev Ukraine · catalogue year 1931",
    "point": [
     30.5,
     50.5
@@ -95217,9 +95281,9 @@
     9
    ],
    "layer": "Winds",
-   "summary": "The Global Jukebox lists Male Voices, Accordion, Wind Instruments, Tuba for this performance. The catalogue gives the recording location as Canada.",
+   "summary": "The Global Jukebox lists Male Voices, Accordion, Wind Instruments, Tuba for this performance. The catalogue reports a recording in Canada.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Accordion",
     "Brass & lip reeds",
@@ -97826,6 +97890,8 @@
    "precision": "Approximate locality",
    "tags": [
     "Xylophone",
+    "Percussion",
+    "Balafon",
     "Africa",
     "Bambara",
     "Men's Song"
@@ -97882,6 +97948,8 @@
    "precision": "Approximate locality",
    "tags": [
     "Drum",
+    "Percussion",
+    "Balafon",
     "Africa",
     "Bambara",
     "Dance Song"
@@ -97910,6 +97978,8 @@
    "precision": "Approximate locality",
    "tags": [
     "Drum",
+    "Percussion",
+    "Balafon",
     "Africa",
     "Bambara",
     "Begging Song; Song About Leadership; Chief's Song"
@@ -97938,6 +98008,8 @@
    "precision": "Approximate locality",
    "tags": [
     "Drum",
+    "Percussion",
+    "Balafon",
     "Africa",
     "Bambara",
     "Begging Song"
@@ -97966,6 +98038,8 @@
    "precision": "Approximate locality",
    "tags": [
     "Drum",
+    "Percussion",
+    "Balafon",
     "Africa",
     "Bambara",
     "Begging Song"
@@ -98225,12 +98299,12 @@
    "periods": [
     9
    ],
-   "layer": "Keyboards",
-   "summary": "The Met dates this example to 1936. Materials: Wood, paper, nickel-silver, various materials. This date refers to the surviving object.",
+   "layer": "Winds",
+   "summary": "The Met dates this example to 1936. Materials: Wood, paper, nickel-silver, various materials. This date refers to the surviving object. The Met places the Piano-Bandonian among free-reed concertinas and accordions.",
    "status": "Object date",
    "precision": "Regional reference point",
    "tags": [
-    "Piano",
+    "Bandoneon",
     "Aerophone-Free Reed-concertina / accordion"
    ],
    "sources": [
@@ -98349,7 +98423,7 @@
   {
    "id": "song3659",
    "title": "Lao-Tenh, Danse Ancienne; Thoum, Chant D'Amour",
-   "date": "Louangphabang Laos [Recorded at Paris France] · catalogue year 1937",
+   "date": "Louangphabang Laos · catalogue year 1937",
    "point": [
     102.6,
     20.1
@@ -98358,9 +98432,9 @@
     9
    ],
    "layer": "Winds",
-   "summary": "The Global Jukebox lists Female Voice, Flutes, Lutes for this performance. The catalogue gives the recording location as Paris France.",
+   "summary": "The Global Jukebox lists Female Voice, Flutes, Lutes for this performance. The catalogue reports a recording in Paris France.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Flute",
     "Strings",
@@ -98453,6 +98527,10 @@
     {
      "url": "https://ich.unesco.org/en/RL/angklung-00393",
      "label": "ich.unesco.org · Angklung"
+    },
+    {
+     "url": "https://ich.unesco.org/en/decisions/5.COM/6.18",
+     "label": "UNESCO · 1938 angklung change"
     }
    ]
   },
@@ -98566,7 +98644,7 @@
   {
    "id": "song4066",
    "title": "The Crow",
-   "date": "Chukotka Autonomous Okrug Russia [Recorded at Leningrad Russia] · catalogue year 1939",
+   "date": "Chukotka Autonomous Okrug Russia · catalogue year 1939",
    "point": [
     171.7,
     65.6
@@ -98575,9 +98653,9 @@
     9
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voice, Drum for this performance. The catalogue gives the recording location as Leningrad Russia.",
+   "summary": "The Global Jukebox lists Male Voice, Drum for this performance. The catalogue reports a recording in Leningrad Russia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "North Eurasia",
@@ -98594,7 +98672,7 @@
   {
    "id": "song4067",
    "title": "The Med-Corps Men",
-   "date": "Chukotka Autonomous Okrug Russia [Recorded at Leningrad Russia] · catalogue year 1939",
+   "date": "Chukotka Autonomous Okrug Russia · catalogue year 1939",
    "point": [
     171.7,
     65.6
@@ -98603,9 +98681,9 @@
     9
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voice, Drum for this performance. The catalogue gives the recording location as Leningrad Russia.",
+   "summary": "The Global Jukebox lists Male Voice, Drum for this performance. The catalogue reports a recording in Leningrad Russia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "North Eurasia",
@@ -98622,7 +98700,7 @@
   {
    "id": "song4068",
    "title": "Walrus Hunt",
-   "date": "Chukotka Autonomous Okrug Russia [Recorded at Leningrad Russia] · catalogue year 1939",
+   "date": "Chukotka Autonomous Okrug Russia · catalogue year 1939",
    "point": [
     171.7,
     65.6
@@ -98631,9 +98709,9 @@
     9
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists 2 Male Voices, Drum for this performance. The catalogue gives the recording location as Leningrad Russia.",
+   "summary": "The Global Jukebox lists 2 Male Voices, Drum for this performance. The catalogue reports a recording in Leningrad Russia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "North Eurasia",
@@ -98650,7 +98728,7 @@
   {
    "id": "song4069",
    "title": "Kayur",
-   "date": "Chukotka Autonomous Okrug Russia [Recorded at Leningrad Russia] · catalogue year 1939",
+   "date": "Chukotka Autonomous Okrug Russia · catalogue year 1939",
    "point": [
     171.7,
     65.6
@@ -98659,9 +98737,9 @@
     9
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voice, Drum for this performance. The catalogue gives the recording location as Leningrad Russia.",
+   "summary": "The Global Jukebox lists Male Voice, Drum for this performance. The catalogue reports a recording in Leningrad Russia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "North Eurasia",
@@ -98678,7 +98756,7 @@
   {
    "id": "song4071",
    "title": "Cheyutugrep and the Kayur",
-   "date": "Chukotka Autonomous Okrug Russia [Recorded at Leningrad Russia] · catalogue year 1939",
+   "date": "Chukotka Autonomous Okrug Russia · catalogue year 1939",
    "point": [
     171.7,
     65.6
@@ -98687,9 +98765,9 @@
     9
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voice, Drum for this performance. The catalogue gives the recording location as Leningrad Russia.",
+   "summary": "The Global Jukebox lists Male Voice, Drum for this performance. The catalogue reports a recording in Leningrad Russia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "North Eurasia",
@@ -99500,7 +99578,7 @@
   {
    "id": "song3306",
    "title": "Eagle Dance",
-   "date": "Navajo Nation Arizona [Recorded at New York New York] · catalogue year 1940",
+   "date": "Navajo Nation Arizona · catalogue year 1940",
    "point": [
     -109.2,
     36.1
@@ -99509,9 +99587,9 @@
     10
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voice, Male Voices, Drum for this performance. The catalogue gives the recording location as New York New York.",
+   "summary": "The Global Jukebox lists Male Voice, Male Voices, Drum for this performance. The catalogue reports a recording in New York New York.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "North America",
@@ -99528,7 +99606,7 @@
   {
    "id": "song3315",
    "title": "Snake Dance, excerpt",
-   "date": "Hopi Reservation Arizona [Recorded at New York New York] · catalogue year 1940",
+   "date": "Hopi Reservation Arizona · catalogue year 1940",
    "point": [
     -110.5,
     35.8
@@ -99537,9 +99615,9 @@
     10
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voices, Drums, Rattles for this performance. The catalogue gives the recording location as New York New York.",
+   "summary": "The Global Jukebox lists Male Voices, Drums, Rattles for this performance. The catalogue reports a recording in New York New York.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Percussion",
@@ -100191,7 +100269,7 @@
   {
    "id": "song899",
    "title": "Deer Dance",
-   "date": "Yaqui Valley Sonora Mexico [Recorded at Tlaxcala Mexico] · catalogue year 1941",
+   "date": "Yaqui Valley Sonora Mexico · catalogue year 1941",
    "point": [
     -110.2,
     27.4
@@ -100200,9 +100278,9 @@
     10
    ],
    "layer": "Winds",
-   "summary": "The Global Jukebox lists Male Voice, Gourd Rasps, Flute, Shakers, Water Drum for this performance. The catalogue gives the recording location as Tlaxcala Mexico. Catalogue entry 899. Archive reference 1A13.A5. Listed duration 0:01:02.",
+   "summary": "The Global Jukebox lists Male Voice, Gourd Rasps, Flute, Shakers, Water Drum for this performance. Catalogue entry 899. Archive reference 1A13.A5. Listed duration 0:01:02. The catalogue reports a recording in Tlaxcala Mexico.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Flute",
     "Percussion",
@@ -100232,7 +100310,7 @@
     10
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voice, Scraper, Drums, Rattles, Flutes for this performance.",
+   "summary": "The Global Jukebox lists Male Voice, Scraper, Drums, Rattles, Flutes for this performance. Catalogue entry 3026. Archive reference T1496 .2; beginning and end dubbed from General 5011A. Listed duration 0:01:10.",
    "status": "Performance record",
    "precision": "Approximate locality",
    "tags": [
@@ -100283,7 +100361,7 @@
   {
    "id": "song898",
    "title": "Deer Dance",
-   "date": "Yaqui Valley Sonora Mexico [Recorded at Tlaxcala Mexico] · catalogue year 1941",
+   "date": "Yaqui Valley Sonora Mexico · catalogue year 1941",
    "point": [
     -110.2,
     27.4
@@ -100292,9 +100370,9 @@
     10
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voices, Gourd Rasps, Rattles, Cocoon Shakers, Flute, Water Drum for this performance. The catalogue gives the recording location as Tlaxcala Mexico. Catalogue entry 898. Archive reference 1A13.B2. Listed duration 0:02:24.",
+   "summary": "The Global Jukebox lists Male Voices, Gourd Rasps, Rattles, Cocoon Shakers, Flute, Water Drum for this performance. Catalogue entry 898. Archive reference 1A13.B2. Listed duration 0:02:24. The catalogue reports a recording in Tlaxcala Mexico.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Rattle",
     "Percussion",
@@ -105877,6 +105955,8 @@
     "Rattle",
     "Percussion",
     "Xylophone",
+    "Percussion",
+    "Marimba",
     "Africa",
     "Zanzibar Swahili",
     "Dance Song; Men's Song"
@@ -108621,7 +108701,7 @@
    "date": "Port-au-Prince S Haiti · catalogue year 1952",
    "precision": "Approximate locality",
    "status": "Performance record",
-   "summary": "The Global Jukebox lists Male Voice, Guitar, Marimba for this performance.",
+   "summary": "The Global Jukebox lists Male Voice, Guitar, Marimba for this performance. Smithsonian Folkways dates the release of “Paulette” to 1951. The Global Jukebox gives 1952. The session date and the type of marimba remain open.",
    "tags": [
     "Guitar",
     "Percussion",
@@ -108634,6 +108714,10 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv",
      "label": "Global Jukebox · song_id 3048"
+    },
+    {
+     "url": "https://folkways.si.edu/sigbrien-bellis-and-veneise-macelise/paulette-romantic-song/caribbean-world/music/track/smithsonian",
+     "label": "Smithsonian Folkways · FW04407_209"
     }
    ],
    "periods": [
@@ -109504,7 +109588,7 @@
    "status": "Performance record",
    "precision": "Approximate locality",
    "tags": [
-    "Harp",
+    "Harp lute",
     "Africa",
     "Malinke",
     "Hunting Song"
@@ -109727,12 +109811,12 @@
    "periods": [
     11
    ],
-   "layer": "Keyboards",
+   "layer": "Percussion",
    "summary": "The Global Jukebox lists Male Voices, Mbira (Thumb Piano), Basket Rattle for this performance.",
    "status": "Performance record",
    "precision": "Approximate locality",
    "tags": [
-    "Piano",
+    "Mbira",
     "Percussion",
     "Rattle",
     "Africa",
@@ -110203,6 +110287,8 @@
    "precision": "Approximate locality",
    "tags": [
     "Guitar",
+    "Percussion",
+    "Castanet",
     "Europe",
     "Cadiz",
     "Fandango- Chacarrá"
@@ -110305,7 +110391,7 @@
   {
    "id": "song977",
    "title": "Para Lou Loup",
-   "date": "Auvergne France [Recorded at Paris France] · catalogue year 1952",
+   "date": "Auvergne France · catalogue year 1952",
    "point": [
     3.3,
     45.7
@@ -110314,9 +110400,9 @@
     11
    ],
    "layer": "Winds",
-   "summary": "The Global Jukebox lists Male Voice, Accordion for this performance. The catalogue gives the recording location as Paris France.",
+   "summary": "The Global Jukebox lists Male Voice, Accordion for this performance. The catalogue reports a recording in Paris France.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Accordion",
     "Europe",
@@ -113708,6 +113794,8 @@
     "Rattle",
     "Percussion",
     "Drum",
+    "Percussion",
+    "Kazoo",
     "Africa",
     "Acoli",
     "Spirit Song; Dance Song; Cult Song"
@@ -113918,6 +114006,8 @@
     "Drum",
     "Percussion",
     "Rattle",
+    "Percussion",
+    "Kazoo",
     "Africa",
     "Basoga",
     "Cult Song"
@@ -113948,6 +114038,8 @@
     "Drum",
     "Percussion",
     "Rattle",
+    "Percussion",
+    "Kazoo",
     "Africa",
     "Basoga",
     "Cult Song"
@@ -114496,6 +114588,8 @@
    "precision": "Approximate locality",
    "tags": [
     "Rattle",
+    "Percussion",
+    "Balafon",
     "Africa",
     "Malinke",
     "Praise Song; Feast Song; Festival Song"
@@ -115050,8 +115144,8 @@
    "precision": "Approximate locality",
    "tags": [
     "Guitar",
-    "Strings",
-    "Harp",
+    "Percussion",
+    "Jew's harp",
     "Europe",
     "Catania",
     "Alla Carrettiera; Carter's Song; Serenade"
@@ -115080,8 +115174,8 @@
    "precision": "Approximate locality",
    "tags": [
     "Guitar",
-    "Strings",
-    "Harp",
+    "Percussion",
+    "Jew's harp",
     "Winds",
     "Flute",
     "Percussion",
@@ -115136,12 +115230,12 @@
    "periods": [
     11
    ],
-   "layer": "Strings",
+   "layer": "Percussion",
    "summary": "The Global Jukebox lists Male Voice, Marranzano (Mouth Harp) for this performance.",
    "status": "Performance record",
    "precision": "Approximate locality",
    "tags": [
-    "Harp",
+    "Jew's harp",
     "Europe",
     "Canicattì",
     "Canto Dei Minatori Di Zolfo; Sulphur Miner's Song; Miner's Song; Work Song; Solfatara"
@@ -115580,7 +115674,7 @@
   {
    "id": "song2042",
    "title": "Love Song",
-   "date": "Afar Region Ethiopia [Recorded at Addis Ababa Ethiopia] · catalogue year 1955",
+   "date": "Afar Region Ethiopia · catalogue year 1955",
    "point": [
     41.0,
     11.8
@@ -115589,9 +115683,9 @@
     11
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voice, Drum for this performance. The catalogue gives the recording location as Addis Ababa Ethiopia.",
+   "summary": "The Global Jukebox lists Male Voice, Drum for this performance. The catalogue reports a recording in Addis Ababa Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Africa",
@@ -117616,10 +117710,10 @@
     -81.5,
     35.3
    ],
-   "date": "Shelby North Carolina [Recorded at New York New York] · catalogue year 1957",
-   "precision": "Catalogue locality · recording place listed separately",
+   "date": "Shelby North Carolina · catalogue year 1957",
+   "precision": "Catalogue point · session listed separately",
    "status": "Catalog year",
-   "summary": "The Global Jukebox catalogs this Piedmont Black entry under “Narrative Song; Hunting Song”. Listed voices and instruments include Male Voices.  Recorded by Harold Leventhal. The catalogue gives the recording location as New York New York.",
+   "summary": "The Global Jukebox catalogs this Piedmont Black entry under “Narrative Song; Hunting Song”. Listed voices and instruments include Male Voices.  Recorded by Harold Leventhal. The catalogue reports a recording in New York New York.",
    "tags": [
     "Narrative Song",
     "Piedmont Black",
@@ -117749,7 +117843,7 @@
   {
    "id": "song1955",
    "title": "Tondwe Kasobele Ku Bulaya",
-   "date": "Kasama District Zambia [Recorded at Mufulira Copper Mine Zambia] · catalogue year 1957",
+   "date": "Kasama District Zambia · catalogue year 1957",
    "point": [
     31.1,
     -10.5
@@ -117758,9 +117852,9 @@
     11
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists 2 Mixed Voices, Mumamba Mbira, Bell, Percussion Sticks, Male Voice for this performance. The catalogue gives the recording location as Mufulira Copper Mine Zambia.",
+   "summary": "The Global Jukebox lists 2 Mixed Voices, Mumamba Mbira, Bell, Percussion Sticks, Male Voice for this performance. The catalogue reports a recording in Mufulira Copper Mine Zambia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Mbira",
     "Percussion",
@@ -118273,7 +118367,7 @@
   {
    "id": "song2412",
    "title": "Chinjilile mwalyanjo",
-   "date": "Mongu District Zambia [Recorded at Wankie Colliery Hwange Zimbabwe] · catalogue year 1957",
+   "date": "Mongu District Zambia · catalogue year 1957",
    "point": [
     23.5,
     -15.2
@@ -118282,9 +118376,9 @@
     11
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Male Voices, Guitar, Bottle Struck with Nail for this performance. The catalogue gives the recording location as Wankie Colliery Hwange Zimbabwe.",
+   "summary": "The Global Jukebox lists Male Voices, Guitar, Bottle Struck with Nail for this performance. The catalogue reports a recording in Wankie Colliery Hwange Zimbabwe.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Guitar",
     "Africa",
@@ -118301,7 +118395,7 @@
   {
    "id": "song2413",
    "title": "Kwimbo Layetu Ngwe Tylinga",
-   "date": "Mongu District Zambia [Recorded at Wankie Colliery Hwange Zimbabwe] · catalogue year 1957",
+   "date": "Mongu District Zambia · catalogue year 1957",
    "point": [
     23.5,
     -15.2
@@ -118310,9 +118404,9 @@
     11
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Mixed Voices, Xylophone, Milupa Drums Conical Pegged for this performance. The catalogue gives the recording location as Wankie Colliery Hwange Zimbabwe.",
+   "summary": "The Global Jukebox lists Mixed Voices, Xylophone, Milupa Drums Conical Pegged for this performance. The catalogue reports a recording in Wankie Colliery Hwange Zimbabwe.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Xylophone",
     "Percussion",
@@ -118331,7 +118425,7 @@
   {
    "id": "song2414",
    "title": "Linyalo Laka Le Kimonem Libonela,",
-   "date": "Mongu District Zambia [Recorded at Wankie Colliery Hwange Zimbabwe] · catalogue year 1957",
+   "date": "Mongu District Zambia · catalogue year 1957",
    "point": [
     23.5,
     -15.2
@@ -118340,9 +118434,9 @@
     11
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Mixed Voices, Gourd Rattle, Xylophone, Beaten Stick, Struck Percussion for this performance. The catalogue gives the recording location as Wankie Colliery Hwange Zimbabwe.",
+   "summary": "The Global Jukebox lists Mixed Voices, Gourd Rattle, Xylophone, Beaten Stick, Struck Percussion for this performance. The catalogue reports a recording in Wankie Colliery Hwange Zimbabwe.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Rattle",
     "Percussion",
@@ -118361,7 +118455,7 @@
   {
    "id": "song2415",
    "title": "Nisoya Na Chingola Niyoleka Moskito",
-   "date": "Mongu District Zambia [Recorded at Nkana Mine Kitwe Zambia] · catalogue year 1957",
+   "date": "Mongu District Zambia · catalogue year 1957",
    "point": [
     23.5,
     -15.2
@@ -118370,9 +118464,9 @@
     11
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Mixed Voices, Milupa Conical Drums Pegged Hand-Beaten for this performance. The catalogue gives the recording location as Nkana Mine Kitwe Zambia.",
+   "summary": "The Global Jukebox lists Mixed Voices, Milupa Conical Drums Pegged Hand-Beaten for this performance. The catalogue reports a recording in Nkana Mine Kitwe Zambia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Africa",
@@ -118389,7 +118483,7 @@
   {
    "id": "song2418",
    "title": "Fulai Sinali Meya",
-   "date": "Mongu District Zambia [Recorded at Nchanga Mine Chingola Zambia] · catalogue year 1957",
+   "date": "Mongu District Zambia · catalogue year 1957",
    "point": [
     23.5,
     -15.2
@@ -118398,9 +118492,9 @@
     11
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voices, Silimba Xylophone for this performance. The catalogue gives the recording location as Nchanga Mine Chingola Zambia.",
+   "summary": "The Global Jukebox lists Male Voices, Silimba Xylophone for this performance. The catalogue reports a recording in Nchanga Mine Chingola Zambia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Xylophone",
     "Africa",
@@ -118417,7 +118511,7 @@
   {
    "id": "song2417",
    "title": "Naliba Kaboma",
-   "date": "Mongu District Zambia [Recorded at Nchanga Mine Chingola Zambia] · catalogue year 1957",
+   "date": "Mongu District Zambia · catalogue year 1957",
    "point": [
     23.5,
     -15.2
@@ -118426,9 +118520,9 @@
     11
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voices, Xylophone, Silimba for this performance. The catalogue gives the recording location as Nchanga Mine Chingola Zambia.",
+   "summary": "The Global Jukebox lists Male Voices, Xylophone, Silimba for this performance. The catalogue reports a recording in Nchanga Mine Chingola Zambia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Xylophone",
     "Africa",
@@ -118445,7 +118539,7 @@
   {
    "id": "song2420",
    "title": "Nkoya",
-   "date": "Mongu District Zambia [Recorded at Livingstone Zambia] · catalogue year 1957",
+   "date": "Mongu District Zambia · catalogue year 1957",
    "point": [
     23.5,
     -15.2
@@ -118454,9 +118548,9 @@
     11
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voice, 14 Note Kangombio (Mbira) With Gourd Resonator for this performance. The catalogue gives the recording location as Livingstone Zambia.",
+   "summary": "The Global Jukebox lists Male Voice, 14 Note Kangombio (Mbira) With Gourd Resonator for this performance. The catalogue reports a recording in Livingstone Zambia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Mbira",
     "Africa",
@@ -118473,7 +118567,7 @@
   {
    "id": "song2419",
    "title": "Kwaile Muhiana ni' yema",
-   "date": "Kalabo District Zambia [Recorded at Wankie Colliery Hwange Zimbabwe] · catalogue year 1957",
+   "date": "Kalabo District Zambia · catalogue year 1957",
    "point": [
     22.5,
     -15.0
@@ -118482,9 +118576,9 @@
     11
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists 2 Male Voices, Kangombio, Mbira for this performance. The catalogue gives the recording location as Wankie Colliery Hwange Zimbabwe.",
+   "summary": "The Global Jukebox lists 2 Male Voices, Kangombio, Mbira for this performance. The catalogue reports a recording in Wankie Colliery Hwange Zimbabwe.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Mbira",
     "Africa",
@@ -118501,7 +118595,7 @@
   {
    "id": "song2411",
    "title": "Shendamundale banana",
-   "date": "Kalabo District Zambia [Recorded at Wankie Colliery Hwange Zimbabwe] · catalogue year 1957",
+   "date": "Kalabo District Zambia · catalogue year 1957",
    "point": [
     22.5,
     -15.0
@@ -118510,9 +118604,9 @@
     11
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists 2 Male Voices, Kangombio, Mbira for this performance. The catalogue gives the recording location as Wankie Colliery Hwange Zimbabwe.",
+   "summary": "The Global Jukebox lists 2 Male Voices, Kangombio, Mbira for this performance. The catalogue reports a recording in Wankie Colliery Hwange Zimbabwe.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Mbira",
     "Africa",
@@ -118714,7 +118808,7 @@
    "status": "Performance record",
    "precision": "Approximate locality",
    "tags": [
-    "Harp",
+    "Harp/lyre",
     "Africa",
     "Mahafaly",
     "Genre not specified"
@@ -120236,6 +120330,8 @@
     "Piano",
     "Percussion",
     "Drum",
+    "Winds",
+    "Saxophone",
     "North America",
     "Harlem 1900s",
     "Blues; Bop"
@@ -120250,7 +120346,7 @@
   {
    "id": "song1613",
    "title": "I Got A Woman",
-   "date": "Greenville FL [Recorded at Newport RI] · catalogue year 1958",
+   "date": "Greenville FL · catalogue year 1958",
    "point": [
     -83.6,
     30.5
@@ -120259,9 +120355,9 @@
     11
    ],
    "layer": "Keyboards",
-   "summary": "The Global Jukebox lists Male Voice, Piano, Trumpet, Tenor Saxophone, Baritone Saxophone, Bass, Drums for this performance. The catalogue gives the recording location as Newport RI.",
+   "summary": "The Global Jukebox lists Male Voice, Piano, Trumpet, Tenor Saxophone, Baritone Saxophone, Bass, Drums for this performance. The catalogue reports a recording in Newport RI.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Piano",
     "Brass & lip reeds",
@@ -120771,10 +120867,10 @@
     -81.8,
     36.9
    ],
-   "date": "Saltville Virginia [Recorded at Bluefield Virginia] · catalogue year 1959",
-   "precision": "Catalogue locality · recording place listed separately",
+   "date": "Saltville Virginia · catalogue year 1959",
+   "precision": "Catalogue point · session listed separately",
    "status": "Performance record",
-   "summary": "The Global Jukebox lists Male Voice, Voices, Guitar for this performance. The catalogue gives the recording location as Bluefield Virginia.",
+   "summary": "The Global Jukebox lists Male Voice, Voices, Guitar for this performance. The catalogue reports a recording in Bluefield Virginia.",
    "tags": [
     "Guitar",
     "North America",
@@ -121681,7 +121777,7 @@
   {
    "id": "song4161",
    "title": "How Long",
-   "date": "Memphis TN [Recorded at New York New York] · catalogue year 1959",
+   "date": "Memphis TN · catalogue year 1959",
    "point": [
     -90.0,
     35.1
@@ -121690,9 +121786,9 @@
     11
    ],
    "layer": "Keyboards",
-   "summary": "The Global Jukebox lists Piano, Guitar for this performance. The catalogue gives the recording location as New York New York.",
+   "summary": "The Global Jukebox lists Piano, Guitar for this performance. The catalogue reports a recording in New York New York.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Piano",
     "Strings",
@@ -121993,10 +122089,10 @@
     24.9,
     35.2
    ],
-   "date": "Crete Greece [Recorded at Imbros Turkey] · catalogue year 1960",
-   "precision": "Catalogue locality · recording place listed separately",
+   "date": "Crete Greece · catalogue year 1960",
+   "precision": "Catalogue point · session listed separately",
    "status": "Catalog year",
-   "summary": "The Global Jukebox catalogs this Crete entry under “Improvised Song”. Listed voices and instruments include Male Voice.  Recorded by Michael Llewellyn-Smith; Brian Saperia. The catalogue gives the recording location as Imbros Turkey.",
+   "summary": "The Global Jukebox catalogs this Crete entry under “Improvised Song”. Listed voices and instruments include Male Voice.  Recorded by Michael Llewellyn-Smith; Brian Saperia. The catalogue reports a recording in Imbros Turkey.",
    "tags": [
     "Improvised Song",
     "Crete",
@@ -122509,7 +122605,7 @@
   {
    "id": "song4163",
    "title": "No More Doggin'",
-   "date": "Clarksdale MS [Recorded at New York New York] · catalogue year 1960",
+   "date": "Clarksdale MS · catalogue year 1960",
    "point": [
     -90.6,
     34.2
@@ -122518,9 +122614,9 @@
     12
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Guitar for this performance. The catalogue gives the recording location as New York New York.",
+   "summary": "The Global Jukebox lists Guitar for this performance. The catalogue reports a recording in New York New York.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Guitar",
     "North America",
@@ -123444,12 +123540,12 @@
    "periods": [
     12
    ],
-   "layer": "Strings",
+   "layer": "Percussion",
    "summary": "The Global Jukebox lists Female Voice, Jew's Harp for this performance.",
    "status": "Performance record",
    "precision": "Approximate locality",
    "tags": [
-    "Harp",
+    "Jew's harp",
     "Oceania",
     "Choiseul",
     "Wordless Singing"
@@ -123774,7 +123870,7 @@
   {
    "id": "song126",
    "title": "Taruquita Vicuñita",
-   "date": "Huarocondo Peru [Recorded at New York New York] · catalogue year 1961",
+   "date": "Huarocondo Peru · catalogue year 1961",
    "point": [
     -72.2,
     -13.4
@@ -123783,9 +123879,9 @@
     12
    ],
    "layer": "Winds",
-   "summary": "The Global Jukebox lists Mixed Voices, Male Voice, Female Voice, Flute, Guitar for this performance. The catalogue gives the recording location as New York New York.",
+   "summary": "The Global Jukebox lists Mixed Voices, Male Voice, Female Voice, Flute, Guitar for this performance. The catalogue reports a recording in New York New York.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Flute",
     "Strings",
@@ -124662,12 +124758,12 @@
    "periods": [
     12
    ],
-   "layer": "Strings",
+   "layer": "Percussion",
    "summary": "The Global Jukebox lists Male Voice, Mixed Voices, Clapping, Ululations, Thumb Harp, Rattle for this performance.",
    "status": "Performance record",
    "precision": "Approximate locality",
    "tags": [
-    "Harp",
+    "Thumb harp",
     "Percussion",
     "Rattle",
     "Africa",
@@ -127270,7 +127366,7 @@
   {
    "id": "song2862",
    "title": "Sailing Under Sails",
-   "date": "Chukotka Autonomous Okrug Russia [Recorded at Leningrad Russia] · catalogue year 1962",
+   "date": "Chukotka Autonomous Okrug Russia · catalogue year 1962",
    "point": [
     171.7,
     65.6
@@ -127279,9 +127375,9 @@
     12
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Female Voices, Drum for this performance. The catalogue gives the recording location as Leningrad Russia.",
+   "summary": "The Global Jukebox lists Female Voices, Drum for this performance. The catalogue reports a recording in Leningrad Russia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "North Eurasia",
@@ -127298,7 +127394,7 @@
   {
    "id": "song2864",
    "title": "The Girls Are Sewing",
-   "date": "Chukotka Autonomous Okrug Russia [Recorded at Leningrad Russia] · catalogue year 1962",
+   "date": "Chukotka Autonomous Okrug Russia · catalogue year 1962",
    "point": [
     171.7,
     65.6
@@ -127307,9 +127403,9 @@
     12
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Female Voices, Drum for this performance. The catalogue gives the recording location as Leningrad Russia.",
+   "summary": "The Global Jukebox lists Female Voices, Drum for this performance. The catalogue reports a recording in Leningrad Russia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "North Eurasia",
@@ -127326,7 +127422,7 @@
   {
    "id": "song2863",
    "title": "The Dog's Harness",
-   "date": "Chukotka Autonomous Okrug Russia [Recorded at Leningrad Russia] · catalogue year 1962",
+   "date": "Chukotka Autonomous Okrug Russia · catalogue year 1962",
    "point": [
     171.7,
     65.6
@@ -127335,9 +127431,9 @@
     12
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Mixed Voices, Drum for this performance. The catalogue gives the recording location as Leningrad Russia.",
+   "summary": "The Global Jukebox lists Mixed Voices, Drum for this performance. The catalogue reports a recording in Leningrad Russia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "North Eurasia",
@@ -130348,7 +130444,7 @@
   {
    "id": "song2825",
    "title": "Amuri, Amuri 'N Suonnu Mi Vinisti",
-   "date": "Reggio Calabria Italy [Recorded at Brooklyn New York] · catalogue year 1964",
+   "date": "Brooklyn, New York · catalogue year 1964",
    "point": [
     -74.0,
     40.7
@@ -130357,9 +130453,9 @@
     12
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Male Voice, Guitar for this performance. The catalogue gives the recording location as Brooklyn New York.",
+   "summary": "The Global Jukebox lists Male Voice, Guitar for this performance. The catalogue associates the performers with Reggio Calabria, Italy, and places the recording in Brooklyn, New York.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Brooklyn · approximate recording locality",
    "tags": [
     "Guitar",
     "North America",
@@ -130376,7 +130472,7 @@
   {
    "id": "song2826",
    "title": "Riggitana A Sdegno",
-   "date": "Reggio Calabria Italy [Recorded at Brooklyn New York] · catalogue year 1964",
+   "date": "Brooklyn, New York · catalogue year 1964",
    "point": [
     -74.0,
     40.7
@@ -130385,9 +130481,9 @@
     12
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Male Voice, Guitar for this performance. The catalogue gives the recording location as Brooklyn New York.",
+   "summary": "The Global Jukebox lists Male Voice, Guitar for this performance. The catalogue associates the performers with Reggio Calabria, Italy, and places the recording in Brooklyn, New York.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Brooklyn · approximate recording locality",
    "tags": [
     "Guitar",
     "North America",
@@ -133067,7 +133163,7 @@
    "status": "Performance record",
    "precision": "Approximate locality",
    "tags": [
-    "Harp",
+    "Harp-zither",
     "Africa",
     "Fang",
     "Epic Song"
@@ -133392,12 +133488,12 @@
    "periods": [
     12
    ],
-   "layer": "Strings",
+   "layer": "Percussion",
    "summary": "The Global Jukebox lists Female Voice, Jaw Harp for this performance. Catalogue entry 3867. Archive reference T3076.6. Listed duration 0:01:14.",
    "status": "Performance record",
    "precision": "Approximate locality",
    "tags": [
-    "Harp",
+    "Jew's harp",
     "Southeast Asia",
     "Miao (Thailand)",
     "Genre not specified"
@@ -133448,12 +133544,12 @@
    "periods": [
     12
    ],
-   "layer": "Strings",
+   "layer": "Percussion",
    "summary": "The Global Jukebox lists Female Voice, Jaw Harp for this performance. Catalogue entry 3868. Archive reference T3076.3. Listed duration 0:01:26.",
    "status": "Performance record",
    "precision": "Approximate locality",
    "tags": [
-    "Harp",
+    "Jew's harp",
     "Southeast Asia",
     "Miao (Thailand)",
     "Genre not specified"
@@ -133831,10 +133927,10 @@
     38.7,
     14.1
    ],
-   "date": "Aksum Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
-   "precision": "Catalogue locality · recording place listed separately",
+   "date": "Aksum Ethiopia · catalogue year 1972",
+   "precision": "Catalogue point · session listed separately",
    "status": "Performance record",
-   "summary": "The Global Jukebox lists Male Voices, Fiddle, Percussion for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Male Voices, Fiddle, Percussion for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "tags": [
     "Fiddle",
     "Africa",
@@ -133958,7 +134054,7 @@
   {
    "id": "song4428",
    "title": "Dance Song with Fiddle and Drums",
-   "date": "Vihiga County Western Province Kenya [Recorded at Nairobi Kenya] · catalogue year 1972",
+   "date": "Vihiga County Western Province Kenya · catalogue year 1972",
    "point": [
     34.7,
     0.1
@@ -133967,9 +134063,9 @@
     13
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Dancers, Male Voices, Fiddle, Gourd, Drum for this performance. The catalogue gives the recording location as Nairobi Kenya.",
+   "summary": "The Global Jukebox lists Dancers, Male Voices, Fiddle, Gourd, Drum for this performance. The catalogue reports a recording in Nairobi Kenya.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Fiddle",
     "Percussion",
@@ -133988,7 +134084,7 @@
   {
    "id": "song4429",
    "title": "Abaluhya Traditional Dancers",
-   "date": "Vihiga County Western Province Kenya [Recorded at Nairobi Kenya] · catalogue year 1972",
+   "date": "Vihiga County Western Province Kenya · catalogue year 1972",
    "point": [
     34.7,
     0.1
@@ -133997,9 +134093,9 @@
     13
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Dancers, 2 Male Voices, Fiddle Gourd, Azfufuri Shigoli Drum, Bells for this performance. The catalogue gives the recording location as Nairobi Kenya.",
+   "summary": "The Global Jukebox lists Dancers, 2 Male Voices, Fiddle Gourd, Azfufuri Shigoli Drum, Bells for this performance. The catalogue reports a recording in Nairobi Kenya.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Fiddle",
     "Percussion",
@@ -134020,7 +134116,7 @@
   {
    "id": "song4430",
    "title": "Dance Song with Fiddle, Drum, Bells, and Gourd",
-   "date": "Vihiga County Western Province Kenya [Recorded at Nairobi Kenya] · catalogue year 1972",
+   "date": "Vihiga County Western Province Kenya · catalogue year 1972",
    "point": [
     34.7,
     0.1
@@ -134029,9 +134125,9 @@
     13
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Dancers, 2 Male Voices, Fiddle Gourd, Azfufuri Shigoli Drum, Bells for this performance. The catalogue gives the recording location as Nairobi Kenya.",
+   "summary": "The Global Jukebox lists Dancers, 2 Male Voices, Fiddle Gourd, Azfufuri Shigoli Drum, Bells for this performance. The catalogue reports a recording in Nairobi Kenya.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Fiddle",
     "Percussion",
@@ -134052,7 +134148,7 @@
   {
    "id": "song4431",
    "title": "Abaluhya Traditional Dancers 2",
-   "date": "Vihiga County Western Province Kenya [Recorded at Nairobi Kenya] · catalogue year 1972",
+   "date": "Vihiga County Western Province Kenya · catalogue year 1972",
    "point": [
     34.7,
     0.1
@@ -134061,9 +134157,9 @@
     13
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Dancers, 2 Male Voices, Fiddle Gourd, Azfufuri Shigoli Drum, Bells for this performance. The catalogue gives the recording location as Nairobi Kenya.",
+   "summary": "The Global Jukebox lists Dancers, 2 Male Voices, Fiddle Gourd, Azfufuri Shigoli Drum, Bells for this performance. The catalogue reports a recording in Nairobi Kenya.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Fiddle",
     "Percussion",
@@ -134084,7 +134180,7 @@
   {
    "id": "song9991",
    "title": "Song for Haile Selassie's Birthday",
-   "date": "Amhara Region Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "Amhara Region Ethiopia · catalogue year 1972",
    "point": [
     38.0,
     11.3
@@ -134093,9 +134189,9 @@
     13
    ],
    "layer": "Winds",
-   "summary": "The Global Jukebox lists Mixed Voices, Flute, Fiddle, Clapping for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Mixed Voices, Flute, Fiddle, Clapping for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Flute",
     "Strings",
@@ -134114,7 +134210,7 @@
   {
    "id": "song9998",
    "title": "Sikere",
-   "date": "Bale Zone Oromia Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "Bale Zone Oromia Ethiopia · catalogue year 1972",
    "point": [
     40.3,
     6.8
@@ -134123,9 +134219,9 @@
     13
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voice, Drums for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Male Voice, Drums for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Africa",
@@ -134142,7 +134238,7 @@
   {
    "id": "song9999",
    "title": "Celebratory song",
-   "date": "South of Lake Chamo Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "South of Lake Chamo Ethiopia · catalogue year 1972",
    "point": [
     37.6,
     5.8
@@ -134151,9 +134247,9 @@
     13
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voices, Mixed Voices, Sticks, Drum, Holdudwa, Whooping, Ululations for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Male Voices, Mixed Voices, Sticks, Drum, Holdudwa, Whooping, Ululations for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Africa",
@@ -134170,7 +134266,7 @@
   {
    "id": "song4348",
    "title": "Burji Song",
-   "date": "South of Lake Chamo Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "South of Lake Chamo Ethiopia · catalogue year 1972",
    "point": [
     37.6,
     5.8
@@ -134179,9 +134275,9 @@
     13
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Female Voice, Female Voices, Clapping, Drum for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Female Voice, Female Voices, Clapping, Drum for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Africa",
@@ -134198,7 +134294,7 @@
   {
    "id": "song4353",
    "title": "Oken Song",
-   "date": "Gamo Gofa Zone SNNPR Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "Gamo Gofa Zone SNNPR Ethiopia · catalogue year 1972",
    "point": [
     37.0,
     6.2
@@ -134207,9 +134303,9 @@
     13
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Male Voice, Male Voices, Lyre, Clapping, Grunting for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Male Voice, Male Voices, Lyre, Clapping, Grunting for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Lyre",
     "Africa",
@@ -134226,7 +134322,7 @@
   {
    "id": "song4395",
    "title": "Mixed Chorus with Lyre",
-   "date": "Gamo Gofa Zone SNNPR Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "Gamo Gofa Zone SNNPR Ethiopia · catalogue year 1972",
    "point": [
     37.0,
     6.2
@@ -134235,9 +134331,9 @@
     13
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Mixed Voices, Shrieks, Inhaling, Lyre, Shaker, Clapping for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Mixed Voices, Shrieks, Inhaling, Lyre, Shaker, Clapping for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Lyre",
     "Percussion",
@@ -134256,7 +134352,7 @@
   {
    "id": "song4438",
    "title": "Group Celebration Song",
-   "date": "Oromia Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "Oromia Ethiopia · catalogue year 1972",
    "point": [
     40.6,
     7.5
@@ -134265,9 +134361,9 @@
     13
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Mixed Leads, Mixed Voices, Drum, Clapping for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Mixed Leads, Mixed Voices, Drum, Clapping for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Africa",
@@ -134284,7 +134380,7 @@
   {
    "id": "song4439",
    "title": "Ahello",
-   "date": "Oromia Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "Oromia Ethiopia · catalogue year 1972",
    "point": [
     40.6,
     7.5
@@ -134293,9 +134389,9 @@
     13
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Female Voice, Female Voices, Drum, Clapping, Ululation for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Female Voice, Female Voices, Drum, Clapping, Ululation for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Africa",
@@ -134312,7 +134408,7 @@
   {
    "id": "song4440",
    "title": "Hoby, Hoby",
-   "date": "Oromia Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "Oromia Ethiopia · catalogue year 1972",
    "point": [
     40.6,
     7.5
@@ -134321,9 +134417,9 @@
     13
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Female Voices, Drum, Clapping, Ululation for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Female Voices, Drum, Clapping, Ululation for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Africa",
@@ -134340,7 +134436,7 @@
   {
    "id": "song9992",
    "title": "Tigre Song 1",
-   "date": "Aksum Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "Aksum Ethiopia · catalogue year 1972",
    "point": [
     38.7,
     14.1
@@ -134349,9 +134445,9 @@
     13
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Male Voices, Fiddle, Percussion for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Male Voices, Fiddle, Percussion for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Fiddle",
     "Africa",
@@ -134368,7 +134464,7 @@
   {
    "id": "song9993",
    "title": "Tigre Song 2",
-   "date": "Aksum Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "Aksum Ethiopia · catalogue year 1972",
    "point": [
     38.7,
     14.1
@@ -134377,9 +134473,9 @@
     13
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Male Voice, Fiddle for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Male Voice, Fiddle for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Fiddle",
     "Africa",
@@ -134396,7 +134492,7 @@
   {
    "id": "song9994",
    "title": "Tigre Song 3",
-   "date": "Aksum Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "Aksum Ethiopia · catalogue year 1972",
    "point": [
     38.7,
     14.1
@@ -134405,9 +134501,9 @@
     13
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Male Voices, Fiddle, Percussion for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Male Voices, Fiddle, Percussion for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Fiddle",
     "Africa",
@@ -134424,7 +134520,7 @@
   {
    "id": "song9990",
    "title": "Tigrinya Song",
-   "date": "Tigray Region Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "Tigray Region Ethiopia · catalogue year 1972",
    "point": [
     38.3,
     14.0
@@ -134433,9 +134529,9 @@
     13
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Male Voice, Lyre for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Male Voice, Lyre for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Lyre",
     "Africa",
@@ -134452,7 +134548,7 @@
   {
    "id": "song9982",
    "title": "Wolamo Song 3",
-   "date": "Wolayita Zone Lake Abaya area SNNPR Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "Wolayita Zone Lake Abaya area SNNPR Ethiopia · catalogue year 1972",
    "point": [
     37.7,
     6.8
@@ -134461,9 +134557,9 @@
     13
    ],
    "layer": "Brass & lip reeds",
-   "summary": "The Global Jukebox lists Male Voices, Kebero, 4 Zaya Bamboo Trumpet for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Male Voices, Kebero, 4 Zaya Bamboo Trumpet for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Trumpet",
     "Africa",
@@ -134480,7 +134576,7 @@
   {
    "id": "song4435",
    "title": "Male Chorus with Trumpets",
-   "date": "Wolayita Zone Lake Abaya area SNNPR Ethiopia [Recorded at Moyale Ethiopia] · catalogue year 1972",
+   "date": "Wolayita Zone Lake Abaya area SNNPR Ethiopia · catalogue year 1972",
    "point": [
     37.7,
     6.8
@@ -134489,9 +134585,9 @@
     13
    ],
    "layer": "Brass & lip reeds",
-   "summary": "The Global Jukebox lists Male Voice, Male Voices, Kebero, Clapping, 4 Zaya (Bamboo Trumpet) for this performance. The catalogue gives the recording location as Moyale Ethiopia.",
+   "summary": "The Global Jukebox lists Male Voice, Male Voices, Kebero, Clapping, 4 Zaya (Bamboo Trumpet) for this performance. The catalogue reports a recording in Moyale Ethiopia.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Trumpet",
     "Africa",
@@ -135356,12 +135452,12 @@
    "periods": [
     13
    ],
-   "layer": "Strings",
+   "layer": "Percussion",
    "summary": "The Global Jukebox lists Female Voice, Kubiz (Jew's Harp) for this performance.",
    "status": "Performance record",
    "precision": "Approximate locality",
    "tags": [
-    "Harp",
+    "Jew's harp",
     "Europe",
     "Volga Tatars",
     "River Song"
@@ -135519,7 +135615,7 @@
     13
    ],
    "layer": "Winds",
-   "summary": "The Global Jukebox lists Leader, Mixed Voices, Tummude Rubbed With Sticks, Flute, Drums for this performance.",
+   "summary": "The Global Jukebox lists Leader, Mixed Voices, Tummude Rubbed With Sticks, Flute, Drums for this performance. The source notes deny streaming permission.",
    "status": "Performance record",
    "precision": "Approximate locality",
    "tags": [
@@ -135549,7 +135645,7 @@
     13
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Female Voice, Mixed Voices, Drums for this performance.",
+   "summary": "The Global Jukebox lists Female Voice, Mixed Voices, Drums for this performance. The source notes deny streaming permission.",
    "status": "Performance record",
    "precision": "Approximate locality",
    "tags": [
@@ -138382,7 +138478,7 @@
   {
    "id": "song9068",
    "title": "Raining for Nine Days, Clear for Nine Days",
-   "date": "Guizhou China [Recorded at Nanning Guangxi Province China] · catalogue year 1983",
+   "date": "Guizhou China · catalogue year 1983",
    "point": [
     106.8,
     26.8
@@ -138391,9 +138487,9 @@
     13
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Female Voices, Sixianhu (Fiddle) for this performance. The catalogue gives the recording location as Nanning Guangxi Province China.",
+   "summary": "The Global Jukebox lists Female Voices, Sixianhu (Fiddle) for this performance. The catalogue reports a recording in Nanning Guangxi Province China.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Fiddle",
     "East Asia",
@@ -138890,7 +138986,7 @@
    "tags": [
     "Rattle",
     "Strings",
-    "Harp",
+    "Harp/lute",
     "Winds",
     "Flute",
     "Africa",
@@ -138922,7 +139018,7 @@
    "tags": [
     "Rattle",
     "Strings",
-    "Harp",
+    "Harp/lute",
     "Winds",
     "Flute",
     "Africa",
@@ -138954,7 +139050,7 @@
    "tags": [
     "Rattle",
     "Strings",
-    "Harp",
+    "Harp/lute",
     "Winds",
     "Flute",
     "Africa",
@@ -139575,10 +139671,10 @@
     -140.1,
     -8.9
    ],
-   "date": "Taiohae Marquesas [Recorded at Raratonga Cook Islands] · catalogue year 1992",
-   "precision": "Catalogue locality · recording place listed separately",
+   "date": "Taiohae Marquesas · catalogue year 1992",
+   "precision": "Catalogue point · session listed separately",
    "status": "Performance record",
-   "summary": "The Global Jukebox lists Mixed Voices, Drum, Clapping, Stamping for this performance. The catalogue gives the recording location as Raratonga Cook Islands.",
+   "summary": "The Global Jukebox lists Mixed Voices, Drum, Clapping, Stamping for this performance. The catalogue places the recording at the 1992 Festival of Pacific Arts in Rarotonga, Cook Islands. The source notes deny streaming permission.",
    "tags": [
     "Drum",
     "Oceania",
@@ -139589,6 +139685,10 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv",
      "label": "Global Jukebox · song_id 4363"
+    },
+    {
+     "url": "https://hawaii.edu/oceanic/film/filmdb/2923.html",
+     "label": "University of Hawaiʻi · 1992 festival location"
     }
    ],
    "periods": [
@@ -139603,10 +139703,10 @@
     -159.8,
     -21.2
    ],
-   "date": "Raratonga Cook Islands · catalogue year 1992",
-   "precision": "Approximate locality",
+   "date": "Rarotonga Cook Islands · catalogue year 1992",
+   "precision": "Approximate festival locality",
    "status": "Catalog year",
-   "summary": "The Global Jukebox catalogs this Cook Islands Maori entry under “Men's Song”. Listed voices and instruments include Male Voices, String Band.  Recorded by Jane Freeman Moulin.",
+   "summary": "The Global Jukebox catalogs this Cook Islands Maori entry under “Men's Song”. Listed voices and instruments include Male Voices, String Band.  Recorded by Jane Freeman Moulin. The catalogue places the recording at the 1992 Festival of Pacific Arts in Rarotonga, Cook Islands. The source notes deny streaming permission.",
    "tags": [
     "Men's Song",
     "Cook Islands Maori",
@@ -139616,6 +139716,10 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv",
      "label": "Global Jukebox · search song_id 4367"
+    },
+    {
+     "url": "https://hawaii.edu/oceanic/film/filmdb/2923.html",
+     "label": "University of Hawaiʻi · 1992 festival location"
     }
    ],
    "periods": [
@@ -139678,7 +139782,7 @@
   {
    "id": "song4355",
    "title": "Hula Palui",
-   "date": "Honolulu Hawaii [Recorded at Raratonga Cook Islands] · catalogue year 1992",
+   "date": "Honolulu Hawaii · catalogue year 1992",
    "point": [
     -157.8,
     21.3
@@ -139687,9 +139791,9 @@
     14
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voice, Female Voice, Drum for this performance. The catalogue gives the recording location as Raratonga Cook Islands.",
+   "summary": "The Global Jukebox lists Male Voice, Female Voice, Drum for this performance. The catalogue places the recording at the 1992 Festival of Pacific Arts in Rarotonga, Cook Islands. The source notes deny streaming permission.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Oceania",
@@ -139700,13 +139804,17 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv",
      "label": "Global Jukebox · song_id 4355"
+    },
+    {
+     "url": "https://hawaii.edu/oceanic/film/filmdb/2923.html",
+     "label": "University of Hawaiʻi · 1992 festival location"
     }
    ]
   },
   {
    "id": "song4356",
    "title": "Hula Pu'ili",
-   "date": "Honolulu Hawaii [Recorded at Raratonga Cook Islands] · catalogue year 1992",
+   "date": "Honolulu Hawaii · catalogue year 1992",
    "point": [
     -157.8,
     21.3
@@ -139715,9 +139823,9 @@
     14
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Female Voice, Rattle for this performance. The catalogue gives the recording location as Raratonga Cook Islands.",
+   "summary": "The Global Jukebox lists Female Voice, Rattle for this performance. The catalogue places the recording at the 1992 Festival of Pacific Arts in Rarotonga, Cook Islands. The source notes deny streaming permission.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Rattle",
     "Oceania",
@@ -139728,13 +139836,17 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv",
      "label": "Global Jukebox · song_id 4356"
+    },
+    {
+     "url": "https://hawaii.edu/oceanic/film/filmdb/2923.html",
+     "label": "University of Hawaiʻi · 1992 festival location"
     }
    ]
   },
   {
    "id": "song4365",
    "title": "Putu",
-   "date": "Taiohae Marquesas [Recorded at Raratonga Cook Islands] · catalogue year 1992",
+   "date": "Taiohae Marquesas · catalogue year 1992",
    "point": [
     -140.1,
     -8.9
@@ -139743,9 +139855,9 @@
     14
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voices, Clapping, Drum for this performance. The catalogue gives the recording location as Raratonga Cook Islands.",
+   "summary": "The Global Jukebox lists Male Voices, Clapping, Drum for this performance. The catalogue places the recording at the 1992 Festival of Pacific Arts in Rarotonga, Cook Islands. The source notes deny streaming permission.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Oceania",
@@ -139756,13 +139868,17 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv",
      "label": "Global Jukebox · song_id 4365"
+    },
+    {
+     "url": "https://hawaii.edu/oceanic/film/filmdb/2923.html",
+     "label": "University of Hawaiʻi · 1992 festival location"
     }
    ]
   },
   {
    "id": "song4361",
    "title": "Hahi",
-   "date": "Taiohae Marquesas [Recorded at Raratonga Cook Islands] · catalogue year 1992",
+   "date": "Taiohae Marquesas · catalogue year 1992",
    "point": [
     -140.1,
     -8.9
@@ -139771,9 +139887,9 @@
     14
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Female Voice, Conch, Drum for this performance. The catalogue gives the recording location as Raratonga Cook Islands.",
+   "summary": "The Global Jukebox lists Female Voice, Conch, Drum for this performance. The catalogue places the recording at the 1992 Festival of Pacific Arts in Rarotonga, Cook Islands. The source notes deny streaming permission.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Oceania",
@@ -139784,13 +139900,17 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv",
      "label": "Global Jukebox · song_id 4361"
+    },
+    {
+     "url": "https://hawaii.edu/oceanic/film/filmdb/2923.html",
+     "label": "University of Hawaiʻi · 1992 festival location"
     }
    ]
   },
   {
    "id": "song4362",
    "title": "Maha'u, Mahohe",
-   "date": "Taiohae Marquesas [Recorded at Raratonga Cook Islands] · catalogue year 1992",
+   "date": "Taiohae Marquesas · catalogue year 1992",
    "point": [
     -140.1,
     -8.9
@@ -139799,9 +139919,9 @@
     14
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Female Voices, Male Voices, Mixed Voices, Drum for this performance. The catalogue gives the recording location as Raratonga Cook Islands.",
+   "summary": "The Global Jukebox lists Female Voices, Male Voices, Mixed Voices, Drum for this performance. The catalogue places the recording at the 1992 Festival of Pacific Arts in Rarotonga, Cook Islands. The source notes deny streaming permission.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Oceania",
@@ -139812,13 +139932,17 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv",
      "label": "Global Jukebox · song_id 4362"
+    },
+    {
+     "url": "https://hawaii.edu/oceanic/film/filmdb/2923.html",
+     "label": "University of Hawaiʻi · 1992 festival location"
     }
    ]
   },
   {
    "id": "song4376",
    "title": "Men's Praise Song",
-   "date": "Apia Samoa [Recorded at Raratonga Cook Islands] · catalogue year 1992",
+   "date": "Apia Samoa · catalogue year 1992",
    "point": [
     -171.8,
     -13.8
@@ -139827,9 +139951,9 @@
     14
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Male Voice, Male Voices, Drums for this performance. The catalogue gives the recording location as Raratonga Cook Islands.",
+   "summary": "The Global Jukebox lists Male Voice, Male Voices, Drums for this performance. The catalogue places the recording at the 1992 Festival of Pacific Arts in Rarotonga, Cook Islands. The source notes deny streaming permission.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Oceania",
@@ -139840,13 +139964,17 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv",
      "label": "Global Jukebox · song_id 4376"
+    },
+    {
+     "url": "https://hawaii.edu/oceanic/film/filmdb/2923.html",
+     "label": "University of Hawaiʻi · 1992 festival location"
     }
    ]
   },
   {
    "id": "song4375",
    "title": "Siva",
-   "date": "Apia Samoa [Recorded at Raratonga Cook Islands] · catalogue year 1992",
+   "date": "Apia Samoa · catalogue year 1992",
    "point": [
     -171.8,
     -13.8
@@ -139855,9 +139983,9 @@
     14
    ],
    "layer": "Percussion",
-   "summary": "The Global Jukebox lists Mixed Voices, Drums, Clapping, Whooping, Applause for this performance. The catalogue gives the recording location as Raratonga Cook Islands.",
+   "summary": "The Global Jukebox lists Mixed Voices, Drums, Clapping, Whooping, Applause for this performance. The catalogue places the recording at the 1992 Festival of Pacific Arts in Rarotonga, Cook Islands. The source notes deny streaming permission.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Drum",
     "Oceania",
@@ -139868,13 +139996,17 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv",
      "label": "Global Jukebox · song_id 4375"
+    },
+    {
+     "url": "https://hawaii.edu/oceanic/film/filmdb/2923.html",
+     "label": "University of Hawaiʻi · 1992 festival location"
     }
    ]
   },
   {
    "id": "song4380",
    "title": "Tau' Olunga",
-   "date": "Nukuʻalofa Tonga [Recorded at Raratonga Cook Islands] · catalogue year 1992",
+   "date": "Nukuʻalofa Tonga · catalogue year 1992",
    "point": [
     -175.2,
     -21.1
@@ -139883,9 +140015,9 @@
     14
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Mixed Voices, Guitar, Sticks for this performance. The catalogue gives the recording location as Raratonga Cook Islands.",
+   "summary": "The Global Jukebox lists Mixed Voices, Guitar, Sticks for this performance. The catalogue places the recording at the 1992 Festival of Pacific Arts in Rarotonga, Cook Islands. The source notes deny streaming permission.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Guitar",
     "Oceania",
@@ -139896,13 +140028,17 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv",
      "label": "Global Jukebox · song_id 4380"
+    },
+    {
+     "url": "https://hawaii.edu/oceanic/film/filmdb/2923.html",
+     "label": "University of Hawaiʻi · 1992 festival location"
     }
    ]
   },
   {
    "id": "song4381",
    "title": "Tokelau",
-   "date": "Nukuʻalofa Tonga [Recorded at Raratonga Cook Islands] · catalogue year 1992",
+   "date": "Nukuʻalofa Tonga · catalogue year 1992",
    "point": [
     -175.2,
     -21.1
@@ -139911,9 +140047,9 @@
     14
    ],
    "layer": "Strings",
-   "summary": "The Global Jukebox lists Mixed Voices, Guitars, Slit Drum for this performance. The catalogue gives the recording location as Raratonga Cook Islands.",
+   "summary": "The Global Jukebox lists Mixed Voices, Guitars, Slit Drum for this performance. The catalogue places the recording at the 1992 Festival of Pacific Arts in Rarotonga, Cook Islands. The source notes deny streaming permission.",
    "status": "Performance record",
-   "precision": "Catalogue locality · recording place listed separately",
+   "precision": "Catalogue point · session listed separately",
    "tags": [
     "Guitar",
     "Percussion",
@@ -139926,6 +140062,10 @@
     {
      "url": "https://github.com/theglobaljukebox/cantometrics/blob/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv",
      "label": "Global Jukebox · song_id 4381"
+    },
+    {
+     "url": "https://hawaii.edu/oceanic/film/filmdb/2923.html",
+     "label": "University of Hawaiʻi · 1992 festival location"
     }
    ]
   },
@@ -141472,7 +141612,7 @@
    ],
    "sources": [
     {
-     "url": "https://ich.unesco.org/en/RL/samba-de-roda-of-the-reconcavo-of-bahia-00101",
+     "url": "https://ich.unesco.org/en/RL/samba-de-roda-of-reconcavo-of-bahia-00101",
      "label": "UNESCO · Samba moves to Rio"
     }
    ],
