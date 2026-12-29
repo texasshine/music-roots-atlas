@@ -29,6 +29,12 @@ def reject(row,key,value,reason):
 with patch.object(gate,'load',cached):
     gate.validate_bundle(world)
     reject(cached('evidence-metadata')['records']['met503176']['museum_credits'][0],'role','Maker','Museum credit mismatch')
+    entries=cached('evidence-metadata')['records']
+    reject(entries['song3095']['recording'],'audio_id','PENDING','Invalid audio reference')
+    reject(entries['song3605']['recording'],'archive','T1636.4','Recording display mismatch')
+    reject(entries['song2648']['recording'],'duration','0:01:46','Invalid duration')
+    reject(entries['song755'],'source_id','8005','Recording identity mismatch')
+    reject(entries['song755'],'source_url','https://example.org','Recording citation mismatch')
     reject(cached('chronology'),'ur',0,'Invalid anchor')
     reject(cached('interop')['entities'][0],'display_name','stale','Regenerate manifest')
     reject(cached('discovery')['relationships'][0],'target','missing','Invalid endpoints')

@@ -19,6 +19,7 @@ def validate_bundle(world):
     exported = {item['id']:item for item in export['entities']}
     require(len(exported)==len(export['entities'])==len(rows), 'Incorrect export size')
     require(rows.keys()==years.keys()==meta['records'].keys(), 'Record IDs differ')
+    song_ids=set()
     for key, row in rows.items():
         year = years[key]
         info = meta['records'][key]
@@ -39,6 +40,21 @@ def validate_bundle(world):
                 and item['evidence']['status']==row['status']
                 and [item['geo']['longitude'],item['geo']['latitude']]==row['point'], 'Regenerate manifest for '+key)
         if info['source_type']=='global-jukebox-song':
+            from recording_audit import SOURCE, NOTES
+            import re
+            sid=info['source_id']
+            require(key=='song'+sid and sid not in song_ids, 'Recording identity mismatch '+key)
+            song_ids.add(sid)
+            rec=info['recording']
+            require(info['source_url']==SOURCE and any(s['url']==SOURCE and s['label'].endswith(' '+sid) for s in row['sources']), 'Recording citation mismatch '+key)
+            require((rec['audio_kind']=='identifier')==(rec['audio_id'] is not None)
+                    and (rec['audio_id'] is None or (rec['audio_id'].lower() not in ('pending','nan') and re.fullmatch(r'[A-Za-z0-9_.-]+',rec['audio_id']))), 'Invalid audio reference '+key)
+            raw=rec['duration_raw'] or ''
+            require(rec['duration']==(raw if re.fullmatch(r'[0-9]+:[0-5][0-9]:[0-5][0-9]',raw) else None),'Invalid duration '+key)
+            if ' Catalogue entry ' in row['summary'] or sid in NOTES:
+                require(' Catalogue entry '+sid+'.' in row['summary'] and NOTES.get(sid,'') in row['summary']
+                        and (sid=='30077' or 'Archive reference '+str(rec['archive'])+'.' in row['summary'])
+                        and (not rec['duration'] or 'Listed duration '+rec['duration']+'.' in row['summary']), 'Recording display mismatch '+key)
             require(str(year)==str(info['source_year']), 'Field year mismatch '+key)
             require('catalog year documents use' not in row['summary'].lower(), 'Overstated date '+key)
     for category in ('media','relationships','makers'):

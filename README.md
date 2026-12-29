@@ -1,12 +1,12 @@
-# Music Roots 007
-Open index.html for the staged atlas. See Music-Roots-Audit-007.md for the audit summary. Extract assets.zip here for engine and clips. Create the audit directory before running audit_duplicates.py. Use Python 3.10+ and Node 18+ from this directory.
+# Music Roots 008
+Open index.html for the atlas. For source builds, extract assets.zip here and create an audit directory. Use Python 3.10+ and Node 18+ from this directory.
 
     python3 manifest.py
     python3 test_evidence.py
     python3 build_atlas.py
     node smoke_release.cjs
 
-For real browser tests install Playwright and Chromium and run python3 test_release.py with CHROMIUM_PATH set if necessary. Use a current browser. Edit the JSON sources directly, preserve IDs and update matching evidence. Do not run the legacy release_data.py generator. It overwrites reviewed data. The full audit archive is maintained separately.
+For real browser tests install Playwright and Chromium and run python3 test_release.py with CHROMIUM_PATH set if necessary. Use a current browser. Edit the JSON sources directly, preserve IDs and update matching evidence. Do not run the legacy release_data.py generator. It overwrites reviewed data. Keep the audit package private pending rights and publication review.
 ## Evidence
 
 - [The Met Open Access](https://github.com/metmuseum/openaccess), CC0 object data. Distinct accession numbers can describe similar objects. Country or region anchors are approximate. The displayed date takes priority over the sorting year. Early, mid and late centuries use approximate anchors.
@@ -22,3 +22,7 @@ For real browser tests install Playwright and Chromium and run python3 test_rele
 - [MIMO vocabulary files](https://github.com/philharmoniedeparis/mimo) from Philharmonie de Paris, Instrument Keywords and Hornbostel–Sachs. Labels, hierarchy and cross-references are adapted from the published SKOS data.
 - Supplemental names and links adapted from [List of musical instruments](https://en.wikipedia.org/wiki/List_of_musical_instruments) by Wikipedia contributors, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The selected, regrouped supplemental list in catalogue.json is available under the same license.
 - Additional labels come from mapped records. Each source link identifies the evidence for that entry. Coverage is incomplete. The Needs dates view flags entries with no direct dated matches.
+
+## Recording audit 008
+
+The standard build runs offline. To reproduce the source comparison, download the [pinned Global Jukebox CSV](https://github.com/theglobaljukebox/cantometrics/raw/50f58b0689568e6bd993f4dd7a6a6d06f98bf314/cldf/songs.csv) unchanged and run `python3 recording_audit.py /path/to/songs.csv` before regenerating the manifest and build. This refreshes the evidence, selected summaries and pair table. The script checks the Git blob ID first. The earlier audit_duplicates.py regenerates the historical 007 collision list only. See Music-Roots-Audit-008.md for interpretation. The full audit package remains separate from the public website.
